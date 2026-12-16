@@ -1,0 +1,24 @@
+{
+  "config_version": 1,
+  "frozen": true,
+  "frozen_at": "2026-10-28T08:16:29Z",
+  "_README": "Eligibility rule for the SOCIAL arm (implements proposal gate G3). Change values ONLY before 'python eligibility.py freeze'. After freezing, any edit is detected (hash) and 'run' refuses. Freeze BEFORE any FAERS flag or social flag file exists.",
+  "min_docs_per_quarter_for_coverage": 100,
+  "_M": "ASSUMED (not derived). A platform counts as 'observed' in a quarter only with >= this many docs. Window = longest contiguous run of such quarters.",
+  "min_pre_action_quarters": 4,
+  "_W": "ASSUMED. The action quarter must be >= window start + W quarters, so a cumulative rule-based flag had at least a year (full seasonal cycle) to accumulate.",
+  "min_drug_docs_pre_action": 30,
+  "min_a_for_derivation": 3,
+  "p_min_for_derivation": 0.1,
+  "k_override_reason": "",
+  "_K": "DERIVED: the flag rule needs count a >= 3 (proposal 5.6). If an event makes up >= p_min = 10% of a drug's reports, a drug needs >= 3/0.10 = 30 docs before a flag is even possible. 'run' checks K == ceil(min_a/p_min) unless k_override_reason is filled. K counts ALL docs mentioning the drug in the covered quarters strictly before the action quarter (any event, any content), pooled over covering sources: it never looks at the specific PT, so it cannot condition on the outcome, and it does not depend on NLP recall.",
+  "_E": "Fixed rule (not a parameter): the source must be OBSERVED through the action quarter (action quarter <= window end), otherwise 'not flagged before the action' would mean 'could not see'.",
+  "min_eligible_for_inference": 30,
+  "_G1": "If fewer eligible pairs remain, 'run' prints a G1/G3 warning: social arms are descriptive only (proposal G1 judgement threshold).",
+  "reason_order": [
+    "after_coverage",
+    "before_pre_window",
+    "no_drug_in_data",
+    "low_drug_volume"
+  ]
+}

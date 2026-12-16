@@ -1,0 +1,11 @@
+analysis_id,H,min_count,role,match,detector,n_eligible,n_social_flags,faers_flagged,faers_pct,faers_median_lead,social_flagged,social_pct,social_median_lead,union_flagged,union_pct,union_median_lead,agreement_flagged,agreement_pct,agreement_median_lead
+H8_mc3_PS_HLT_prr,8,3,PS,HLT,prr,64,1551,50,0.7812,18.0,3,0.0469,17,50,0.7812,18.0,3,0.0469,17
+H4_mc3_PS_HLT_prr,4,3,PS,HLT,prr,64,1551,50,0.7812,18.0,3,0.0469,17,50,0.7812,18.0,3,0.0469,17
+H12_mc3_PS_HLT_prr,12,3,PS,HLT,prr,64,1551,50,0.7812,18.0,3,0.0469,17,50,0.7812,18.0,3,0.0469,17
+H8_mc5_PS_HLT_prr,8,5,PS,HLT,prr,64,969,50,0.7812,18.0,1,0.0156,6,50,0.7812,18.0,1,0.0156,6
+H8_mc10_PS_HLT_prr,8,10,PS,HLT,prr,64,450,50,0.7812,18.0,0,0.0,NA,50,0.7812,18.0,0,0.0,NA
+H8_mc3_PSplusSS_HLT_prr,8,3,PS+SS,HLT,prr,64,1551,50,0.7812,18.0,3,0.0469,17,50,0.7812,18.0,3,0.0469,17
+H8_mc3_PS_PT_prr,8,3,PS,PT,prr,64,1609,50,0.7812,18.0,0,0.0,NA,50,0.7812,18.0,0,0.0,NA
+H8_mc3_PS_HLT_ror,8,3,PS,HLT,ror,64,1551,50,0.7812,18.0,3,0.0469,17,50,0.7812,18.0,3,0.0469,17
+H8_mc3_PS_HLT_bcpnn,8,3,PS,HLT,bcpnn,64,1551,50,0.7812,18.0,3,0.0469,17,50,0.7812,18.0,3,0.0469,17
+H8_mc3_PS_HLT_ebgm,8,3,PS,HLT,ebgm,64,1551,50,0.7812,18.0,3,0.0469,17,50,0.7812,18.0,3,0.0469,17

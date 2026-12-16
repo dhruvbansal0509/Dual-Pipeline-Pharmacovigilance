@@ -1,0 +1,316 @@
+lay_term,pt_name,pt_key,source,status
+suicid,suicidal ideation,10042458,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+kill myself,suicidal ideation,10042458,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+ending my life,suicidal ideation,10042458,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+end my life,suicidal ideation,10042458,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+thoughts of death,suicidal ideation,10042458,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+kill me,suicidal ideation,10042458,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+suicidal thoughts,suicidal ideation,10042458,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+depress,depression,10012378,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+hopeless,depression,10012378,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+crying spell,depression,10012378,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+despair,depression,10012378,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+feeling down,depression,10012378,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+gloomy,depression,10012378,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+nightmare,nightmare,10029412,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+bad dream,nightmare,10029412,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+vivid dream,nightmare,10029412,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+night terror,nightmare,10029412,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+disturbing dream,nightmare,10029412,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+scary dream,nightmare,10029412,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+drows,somnolence,10041349,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+sleepy,somnolence,10041349,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+somnolen,somnolence,10041349,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+excessive sleep,somnolence,10041349,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+can't stay awake,somnolence,10041349,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+groggy,somnolence,10041349,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+sleepwalk,somnambulism,10041347,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+sleep-walk,somnambulism,10041347,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+sleep driving,somnambulism,10041347,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+sleep-eat,somnambulism,10041347,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+complex sleep,somnambulism,10041347,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+insomnia,insomnia,10022437,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+sleepless,insomnia,10022437,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+could not sleep,insomnia,10022437,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+can't sleep,insomnia,10022437,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+unable to sleep,insomnia,10022437,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+awake all night,insomnia,10022437,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+hallucinat,hallucination,10019063,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+hearing voices,hallucination,10019063,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+seeing things,hallucination,10019063,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+panic attack,panic attack,10033664,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+severe panic,panic attack,10033664,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+intense fear,panic attack,10033664,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+anxiety,anxiety,10002855,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+anxious,anxiety,10002855,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+nervousness,anxiety,10002855,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+panic,anxiety,10002855,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+agitation,anxiety,10002855,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+tremor,tremor,10044565,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+shak,tremor,10044565,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+twitch,tremor,10044565,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+trembl,tremor,10044565,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+seizure,seizure,10039906,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+convuls,seizure,10039906,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+fit,seizure,10039906,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+epilep,seizure,10039906,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+priapism,priapism,10036661,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+painful erection,priapism,10036661,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+prolonged erection,priapism,10036661,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+erection lasting,priapism,10036661,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+compulsive gambl,impulse-control disorder,10061215,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+gambling,impulse-control disorder,10061215,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+binge eat,impulse-control disorder,10061215,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+compulsive shop,impulse-control disorder,10061215,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+sedat,sedation,10039897,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+heavily drugged,sedation,10039897,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+drugged feeling,sedation,10039897,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+stupef,sedation,10039897,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+memory loss,amnesia,10001949,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+amnesia,amnesia,10001949,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+can't remember,amnesia,10001949,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+blackout,amnesia,10001949,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+forgot everything,amnesia,10001949,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+dizzy,dizziness,10013573,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+lightheaded,dizziness,10013573,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+light-headed,dizziness,10013573,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+vertigo,dizziness,10013573,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+spinning,dizziness,10013573,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+headache,headache,10019211,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+migraine,headache,10019211,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+head throbbing,headache,10019211,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+head ache,headache,10019211,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+tingling in hands,peripheral neuropathy,S:hiv peripheral neuropathy,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+tingling in feet,peripheral neuropathy,S:hiv peripheral neuropathy,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+numbness in feet,peripheral neuropathy,S:hiv peripheral neuropathy,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+neuropathy,peripheral neuropathy,S:hiv peripheral neuropathy,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+pins and needles,peripheral neuropathy,S:hiv peripheral neuropathy,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+confusion,encephalopathy,10014625,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+disoriented,encephalopathy,10014625,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+delirium,encephalopathy,10014625,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+brain fog,encephalopathy,10014625,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+hallucinations and confusion,encephalopathy,10014625,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+aseptic meningitis,meningitis aseptic,10027201,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+stiff neck fever,meningitis aseptic,10027201,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+heart attack,myocardial infarction,10028596,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+myocardial infarct,myocardial infarction,10028596,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+cardiac arrest,myocardial infarction,10028596,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+heart failure,cardiac failure,10007554,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+congestive heart,cardiac failure,10007554,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+swollen ankles breathing,cardiac failure,10007554,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+qt prolong,electrocardiogram qt prolonged,10014387,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+prolonged qt,electrocardiogram qt prolonged,10014387,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+irregular heartbeat,electrocardiogram qt prolonged,10014387,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+palpitation,electrocardiogram qt prolonged,10014387,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+heart flutter,electrocardiogram qt prolonged,10014387,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+skipped beat,electrocardiogram qt prolonged,10014387,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+ventricular tachy,ventricular tachycardia,10047302,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+torsade,ventricular tachycardia,10047302,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+v-tach,ventricular tachycardia,10047302,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+high blood pressure,hypertension,10020772,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+hypertension,hypertension,10020772,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+bp spiked,hypertension,10020772,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+blood pressure increased,hypertension,10020772,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+low blood pressure,hypotension,10021097,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+hypotension,hypotension,10021097,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+dizziness standing up,hypotension,10021097,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+orthostatic,hypotension,10021097,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+stomach bleed,gastrointestinal haemorrhage,10017955,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+bloody stool,gastrointestinal haemorrhage,10017955,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+black stool,gastrointestinal haemorrhage,10017955,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+vomiting blood,gastrointestinal haemorrhage,10017955,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+rectal bleed,gastrointestinal haemorrhage,10017955,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+gi bleed,gastrointestinal haemorrhage,10017955,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+blood in stool,gastrointestinal haemorrhage,10017955,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+bleed,haemorrhage,10055798,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+bruis,haemorrhage,10055798,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+blood clot,haemorrhage,10055798,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+haemorrhag,haemorrhage,10055798,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+hemorrhag,haemorrhage,10055798,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+brain bleed,haemorrhage intracranial,10018985,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+intracranial bleed,haemorrhage intracranial,10018985,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+cerebral hemorrhage,haemorrhage intracranial,10018985,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+stroke,cerebrovascular accident,10008190,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+cva,cerebrovascular accident,10008190,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+transient ischemic,cerebrovascular accident,10008190,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+mini-stroke,cerebrovascular accident,10008190,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+dvt,deep vein thrombosis,10051055,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+deep vein,deep vein thrombosis,10051055,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+blood clot in leg,deep vein thrombosis,10051055,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+blood clot in calf,deep vein thrombosis,10051055,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+pulmonary embol,pulmonary embolism,10037377,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+clot in lung,pulmonary embolism,10037377,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+pe,pulmonary embolism,10037377,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+blood clot,thrombosis,10043607,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+thrombo,thrombosis,10043607,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+clotting,thrombosis,10043607,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+diabetic ketoacidosis,diabetic ketoacidosis,10012671,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+dka,diabetic ketoacidosis,10012671,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+ketoacidosis,diabetic ketoacidosis,10012671,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+ketones high,diabetic ketoacidosis,10012671,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+amputat,amputation,S:amputation,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+lost my toe,amputation,S:amputation,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+lost my foot,amputation,S:amputation,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+toe removed,amputation,S:amputation,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+foot removed,amputation,S:amputation,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+kidney failure,acute kidney injury,10069339,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+renal failure,acute kidney injury,10069339,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+kidney damage,acute kidney injury,10069339,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+kidney injury,acute kidney injury,10069339,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+acute kidney,acute kidney injury,10069339,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+pancreatitis,pancreatitis acute,10033647,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+inflamed pancreas,pancreatitis acute,10033647,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+severe abdominal pain back,pancreatitis acute,10033647,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+lactic acidosis,lactic acidosis,10023676,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+hypoglycemia,hypoglycaemia,10020993,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+low blood sugar,hypoglycaemia,10020993,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+sugar dropped,hypoglycaemia,10020993,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+hypoglycemic,hypoglycaemia,10020993,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+passed out low sugar,hypoglycaemic coma,10021000,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+hypoglycemic coma,hypoglycaemic coma,10021000,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+sugar blackout,hypoglycaemic coma,10021000,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+high blood sugar,hyperglycaemia,10020635,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+hyperglycemia,hyperglycaemia,10020635,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+sugar spiked,hyperglycaemia,10020635,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+joint pain,arthralgia,10003239,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+pain in joints,arthralgia,10003239,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+aching joints,arthralgia,10003239,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+severe joint pain,arthralgia,10003239,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+fracture,fracture,10017076,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+broken bone,fracture,10017076,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+bone fracture,fracture,10017076,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+broken hip,fracture,10017076,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+broken femur,fracture,10017076,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+broken femur,femur fracture,10016454,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+femur fracture,femur fracture,10016454,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+thigh fracture,femur fracture,10016454,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+osteonecrosis,osteonecrosis of jaw,10064658,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+jaw bone dead,osteonecrosis of jaw,10064658,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+jaw necrosis,osteonecrosis of jaw,10064658,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+dead bone in jaw,osteonecrosis of jaw,10064658,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+onj,osteonecrosis of jaw,10064658,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+low calcium,hypocalcaemia,10020947,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+hypocalcemia,hypocalcaemia,10020947,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+severe calcium drop,hypocalcaemia,10020947,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+high potassium,hyperkalaemia,10020646,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+hyperkalemia,hyperkalaemia,10020646,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+bone density,bone density decreased,10049470,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+osteoporosis,bone density decreased,10049470,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+osteopenia,bone density decreased,10049470,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+bone thinning,bone density decreased,10049470,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+tendon rupture,tendon rupture,10043248,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+ruptured tendon,tendon rupture,10043248,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+achilles tendon,tendon rupture,10043248,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+torn tendon,tendon rupture,10043248,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+tendon snap,tendon rupture,10043248,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+rhabdo,rhabdomyolysis,10039020,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+muscle breakdown,rhabdomyolysis,10039020,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+dark urine muscle pain,rhabdomyolysis,10039020,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+muscle pain,myopathy,10028641,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+muscle weak,myopathy,10028641,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+myopathy,myopathy,10028641,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+severe muscle ache,myopathy,10028641,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+stevens johnson,stevens-johnson syndrome,10042033,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+stevens-johnson,stevens-johnson syndrome,10042033,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+sjs,stevens-johnson syndrome,10042033,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+skin peeling,stevens-johnson syndrome,10042033,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+skin fell off,stevens-johnson syndrome,10042033,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+toxic epidermal,stevens-johnson syndrome,10042033,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+toxic epidermal,toxic epidermal necrolysis,10044223,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+ten syndrome,toxic epidermal necrolysis,10044223,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+dress syndrome,drug reaction with eosinophilia and systemic symptoms,10073508,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+drug reaction eosinophilia,drug reaction with eosinophilia and systemic symptoms,10073508,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+erythema multiforme,erythema multiforme,10015218,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+target lesions,erythema multiforme,10015218,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+hair loss,alopecia,10001760,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+hair fell out,alopecia,10001760,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+balding,alopecia,10001760,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+alopecia,alopecia,10001760,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+thinning hair,alopecia,10001760,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+itch,pruritus,10037087,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+itching,pruritus,10037087,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+pruritus,pruritus,10037087,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+scratching,pruritus,10037087,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+rash,rash,10037844,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+hives,rash,10037844,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+welts,rash,10037844,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+urticaria,rash,10037844,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+red bumps,rash,10037844,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+liver failure,acute hepatic failure,10000804,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+jaundice,acute hepatic failure,10000804,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+yellow skin,acute hepatic failure,10000804,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+yellow eyes,acute hepatic failure,10000804,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+liver damage,acute hepatic failure,10000804,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+elevated liver,acute hepatic failure,10000804,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+hepatotox,hepatotoxicity,10019851,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+liver injury,hepatotoxicity,10019851,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+liver toxicity,hepatotoxicity,10019851,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+liver enzymes high,hepatotoxicity,10019851,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+c diff,clostridium difficile colitis,10009657,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+c. diff,clostridium difficile colitis,10009657,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+clostridium difficile,clostridium difficile colitis,10009657,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+severe colitis,clostridium difficile colitis,10009657,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+nausea,nausea,10028813,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+queasy,nausea,10028813,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+sick to my stomach,nausea,10028813,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+upset stomach,nausea,10028813,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+vomit,vomiting,10047700,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+throwing up,vomiting,10047700,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+threw up,vomiting,10047700,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+diarrhea,diarrhoea,10012735,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+diarrhoea,diarrhoea,10012735,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+loose stool,diarrhoea,10012735,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+watery stool,diarrhoea,10012735,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+constipat,constipation,10010774,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+hard stool,constipation,10010774,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+blocked up,constipation,10010774,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+pml,progressive multifocal leukoencephalopathy,10036807,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+progressive multifocal,progressive multifocal leukoencephalopathy,10036807,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+brain infection virus,progressive multifocal leukoencephalopathy,10036807,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+tuberculosis,tuberculosis,10044755,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+tb positive,tuberculosis,10044755,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+histoplasmosis,histoplasmosis,10020141,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+fungal infection lung,histoplasmosis,10020141,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+stopped breathing,respiratory depression,10038678,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+hard to breathe,respiratory depression,10038678,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+shallow breathing,respiratory depression,10038678,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+slow breathing,respiratory depression,10038678,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+respiratory depress,respiratory depression,10038678,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+respiratory arrest,respiratory arrest,10038669,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+resuscitation breathing,respiratory arrest,10038669,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+eosinophilic pneumonia,eosinophilic pneumonia,10014962,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+pulmonary fibrosis,pulmonary toxicity,10061924,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+lung toxicity,pulmonary toxicity,10061924,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+lung damage,pulmonary toxicity,10061924,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+vision loss,optic neuropathy,10061323,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+blindness,optic neuropathy,10061323,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+lost vision,optic neuropathy,10061323,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+optic nerve,optic neuropathy,10061323,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+naion,optic neuropathy,10061323,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+sudden vision loss,optic neuropathy,10061323,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+hearing loss,sudden hearing loss,10061373,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+lost hearing,sudden hearing loss,10061373,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+sudden deafness,sudden hearing loss,10061373,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+deaf in one ear,sudden hearing loss,10061373,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+tinnitus,tinnitus,10043882,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+ringing in ear,tinnitus,10043882,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+buzzing in ear,tinnitus,10043882,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+cataract,cataract,10007739,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+cloudy lens,cataract,10007739,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+glaucoma,glaucoma,10018304,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+eye pressure high,glaucoma,10018304,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+kidney stone,nephrolithiasis,10029148,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+passed stone,nephrolithiasis,10029148,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+gout,gout,10018627,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+gout attack,gout,10018627,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+toe swollen gout,gout,10018627,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+cancer,malignant neoplasm,10026426,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+malignancy,malignant neoplasm,10026426,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+tumor,malignant neoplasm,10026426,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+carcinoma,malignant neoplasm,10026426,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+prostate cancer,prostate cancer,10060862,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+bladder cancer,bladder cancer,10005003,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+lymphoma,malignant lymphoma,S:malignant lymphoma unclassifiable high grade,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+passed away,death,10011906,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+fatal,death,10011906,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM
+died,death,10011906,hand-built lay-term dictionary (agent-compiled),VALIDATED_PT_DIM

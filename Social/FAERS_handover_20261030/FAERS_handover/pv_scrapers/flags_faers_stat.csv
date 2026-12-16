@@ -1,0 +1,150 @@
+arm,drug,hlt,first_flag_quarter
+faers_stat,adalimumab,demyelinating disorders nec,2005Q1
+faers_stat,adalimumab,histoplasma infections,2006Q1
+faers_stat,adalimumab,tuberculous infections,2004Q3
+faers_stat,alendronate,limb fractures,2004Q1
+faers_stat,alendronate,musculoskeletal necrosis and vascular insufficiency,2010Q2
+faers_stat,aliskiren,potassium imbalance,2008Q1
+faers_stat,aliskiren,renal failure and impairment,2009Q2
+faers_stat,alogliptin,heart failures nec,2013Q4
+faers_stat,amiodarone,parenchymal lung disorders nec,2004Q1
+faers_stat,amiodarone,poisoning and toxicity,2004Q2
+faers_stat,apixaban,nervous system haemorrhagic disorders,2017Q1
+faers_stat,aripiprazole,impulse control disorders,2015Q2
+faers_stat,atomoxetine,suicidal and self-injurious behaviour,2004Q2
+faers_stat,azithromycin,ecg investigations,2005Q4
+faers_stat,azithromycin,ventricular arrhythmias and cardiac arrest,2005Q2
+faers_stat,baricitinib,non-site specific embolism and thrombosis,2021Q3
+faers_stat,bevacizumab,"gastrointestinal ulcers and perforation, site unspecified",2004Q2
+faers_stat,bevacizumab,haemorrhages nec,2006Q1
+faers_stat,canagliflozin,amputation,2016Q2
+faers_stat,canagliflozin,diabetic complications nec,2013Q3
+faers_stat,carbamazepine,bullous conditions,2004Q4
+faers_stat,carbamazepine,marrow depression and hypoplastic anaemias,2004Q1
+faers_stat,cefepime,encephalopathies nec,2004Q1
+faers_stat,celecoxib,coronary necrosis and vascular insufficiency,2004Q1
+faers_stat,ciprofloxacin,aortic aneurysms and dissections,2006Q2
+faers_stat,ciprofloxacin,hypoglycaemic conditions nec,2006Q1
+faers_stat,ciprofloxacin,tendon disorders,2004Q2
+faers_stat,citalopram,ecg investigations,2004Q2
+faers_stat,citalopram,ventricular arrhythmias and cardiac arrest,2005Q2
+faers_stat,clarithromycin,coronary necrosis and vascular insufficiency,2009Q3
+faers_stat,clopidogrel,interactions,2008Q1
+faers_stat,codeine,breathing abnormalities,2012Q1
+faers_stat,dabigatran,gastrointestinal haemorrhages,2010Q4
+faers_stat,dabigatran,nervous system haemorrhagic disorders,2011Q1
+faers_stat,dapagliflozin,diabetic complications nec,2014Q2
+faers_stat,dapagliflozin,musculoskeletal and connective tissue infections and inflammations nec,2015Q3
+faers_stat,dapagliflozin,renal failure and impairment,2015Q2
+faers_stat,daptomycin,lower respiratory tract inflammatory and immunologic conditions,2007Q2
+faers_stat,denosumab,calcium metabolism disorders,2010Q3
+faers_stat,denosumab,musculoskeletal necrosis and vascular insufficiency,2010Q2
+faers_stat,diclofenac,coronary necrosis and vascular insufficiency,2005Q1
+faers_stat,dimethyl fumarate,demyelinating disorders nec,2015Q2
+faers_stat,dronedarone,heart failures nec,2009Q3
+faers_stat,dronedarone,hepatic failure and associated disorders,2011Q1
+faers_stat,drospirenone,non-site specific embolism and thrombosis,2010Q1
+faers_stat,duloxetine,hepatic failure and associated disorders,2017Q1
+faers_stat,empagliflozin,diabetic complications nec,2015Q1
+faers_stat,empagliflozin,musculoskeletal and connective tissue infections and inflammations nec,2017Q3
+faers_stat,escitalopram,ecg investigations,2004Q1
+faers_stat,esomeprazole,fractures nec,2012Q2
+faers_stat,eszopiclone,parasomnias,2005Q4
+faers_stat,etanercept,demyelinating disorders nec,2004Q1
+faers_stat,etanercept,tuberculous infections,2004Q4
+faers_stat,exenatide,acute and chronic pancreatitis,2005Q3
+faers_stat,exenatide,renal failure and impairment,2005Q4
+faers_stat,fentanyl,breathing abnormalities,2004Q1
+faers_stat,finasteride,prostatic neoplasms and hypertrophy,2004Q2
+faers_stat,fingolimod,demyelinating disorders nec,2012Q3
+faers_stat,fingolimod,rate and rhythm disorders nec,2011Q2
+faers_stat,gabapentin,breathing abnormalities,2004Q1
+faers_stat,haloperidol,ecg investigations,2004Q3
+faers_stat,hydrochlorothiazide,skin neoplasms malignant and unspecified (excl melanoma),2018Q4
+faers_stat,infliximab,adult t-cell lymphomas/leukaemias,2008Q1
+faers_stat,infliximab,tuberculous infections,2004Q1
+faers_stat,ipilimumab,gastrointestinal inflammatory disorders nec,2012Q1
+faers_stat,ipilimumab,immune and associated conditions nec,2011Q2
+faers_stat,isotretinoin,congenital disorders nec,2004Q1
+faers_stat,ketoconazole,poisoning and toxicity,2010Q1
+faers_stat,lamotrigine,bullous conditions,2004Q1
+faers_stat,lamotrigine,meningitis nec,2004Q1
+faers_stat,lamotrigine,rate and rhythm disorders nec,2005Q1
+faers_stat,lapatinib,poisoning and toxicity,2007Q4
+faers_stat,lenalidomide,peripheral embolism and thrombosis,2006Q3
+faers_stat,lenalidomide,pulmonary embolism and thrombosis,2006Q1
+faers_stat,levetiracetam,dermatitis ascribed to specific agent,2009Q3
+faers_stat,levofloxacin,coma states,2010Q2
+faers_stat,levofloxacin,tendon disorders,2004Q1
+faers_stat,linezolid,muscle tone abnormal,2004Q1
+faers_stat,liraglutide,thyroid neoplasms malignant,2011Q3
+faers_stat,medroxyprogesterone,musculoskeletal and soft tissue imaging procedures,2005Q4
+faers_stat,meloxicam,gastrointestinal haemorrhages,2004Q1
+faers_stat,metformin,metabolic acidoses (excl diabetic acidoses),2004Q1
+faers_stat,methadone,ecg investigations,2004Q1
+faers_stat,methylphenidate,reproductive system necrosis and vascular insufficiency,2006Q2
+faers_stat,metoclopramide,dyskinesias and movement disorders nec,2004Q1
+faers_stat,modafinil,bullous conditions,2006Q1
+faers_stat,montelukast,depressive disorders,2008Q1
+faers_stat,montelukast,parasomnias,2004Q2
+faers_stat,montelukast,suicidal and self-injurious behaviour,2008Q1
+faers_stat,moxifloxacin,ecg investigations,2004Q1
+faers_stat,moxifloxacin,tendon disorders,2004Q1
+faers_stat,natalizumab,demyelinating disorders nec,2005Q2
+faers_stat,nivolumab,lower respiratory tract inflammatory and immunologic conditions,2013Q3
+faers_stat,nivolumab,noninfectious myocarditis,2015Q3
+faers_stat,olanzapine,disturbances in consciousness nec,2004Q3
+faers_stat,omeprazole,clostridia infections,2010Q1
+faers_stat,omeprazole,magnesium metabolism disorders,2006Q4
+faers_stat,omeprazole,nephritis nec,2004Q2
+faers_stat,oxycodone,breathing abnormalities,2004Q1
+faers_stat,pantoprazole,nephritis nec,2004Q4
+faers_stat,pembrolizumab,colitis (excl infective),2014Q4
+faers_stat,pembrolizumab,hepatocellular damage and hepatitis nec,2014Q4
+faers_stat,pembrolizumab,lower respiratory tract inflammatory and immunologic conditions,2014Q4
+faers_stat,pioglitazone,bladder neoplasms,2004Q3
+faers_stat,pioglitazone,heart failures nec,2004Q1
+faers_stat,pomalidomide,peripheral embolism and thrombosis,2014Q2
+faers_stat,ponatinib,non-site specific embolism and thrombosis,2014Q2
+faers_stat,prasugrel,haemorrhages nec,2009Q4
+faers_stat,pregabalin,breathing abnormalities,2006Q2
+faers_stat,quetiapine,hyperglycaemic conditions nec,2004Q4
+faers_stat,regorafenib,hepatic failure and associated disorders,2013Q2
+faers_stat,risperidone,cerebrovascular and spinal vascular disorders nec,2004Q1
+faers_stat,rivaroxaban,gastrointestinal haemorrhages,2011Q4
+faers_stat,rivaroxaban,nervous system haemorrhagic disorders,2015Q2
+faers_stat,rosiglitazone,coronary necrosis and vascular insufficiency,2004Q3
+faers_stat,rosiglitazone,heart failures nec,2004Q1
+faers_stat,saxagliptin,acute and chronic pancreatitis,2010Q1
+faers_stat,saxagliptin,heart failures nec,2015Q2
+faers_stat,sibutramine,coronary necrosis and vascular insufficiency,2007Q4
+faers_stat,sildenafil,optic nerve disorders nec,2005Q3
+faers_stat,sitagliptin,acute and chronic pancreatitis,2009Q4
+faers_stat,sitagliptin,joint related signs and symptoms,2007Q4
+faers_stat,sorafenib,coronary necrosis and vascular insufficiency,2006Q3
+faers_stat,sunitinib,heart failures nec,2007Q2
+faers_stat,sunitinib,hepatic failure and associated disorders,2006Q2
+faers_stat,tadalafil,hearing losses,2006Q4
+faers_stat,telithromycin,hepatic failure and associated disorders,2008Q4
+faers_stat,terbinafine,hepatic failure and associated disorders,2006Q4
+faers_stat,thalidomide,peripheral embolism and thrombosis,2004Q1
+faers_stat,ticagrelor,haemorrhages nec,2011Q4
+faers_stat,tigecycline,death and sudden death,2007Q1
+faers_stat,tofacitinib,coronary necrosis and vascular insufficiency,2013Q2
+faers_stat,tofacitinib,pulmonary embolism and thrombosis,2014Q3
+faers_stat,topiramate,cleft lip and cleft palate disorders,2006Q2
+faers_stat,topiramate,metabolic acidoses (excl diabetic acidoses),2004Q1
+faers_stat,tramadol,breathing abnormalities,2004Q4
+faers_stat,upadacitinib,non-site specific embolism and thrombosis,2020Q1
+faers_stat,valproate,acute and chronic pancreatitis,2004Q1
+faers_stat,valproate,congenital disorders nec,2004Q1
+faers_stat,valproate,hepatic failure and associated disorders,2004Q1
+faers_stat,valproate,poisoning and toxicity,2006Q2
+faers_stat,varenicline,depressive disorders,2006Q4
+faers_stat,varenicline,suicidal and self-injurious behaviour,2007Q2
+faers_stat,venlafaxine,vascular hypertensive disorders nec,2004Q1
+faers_stat,zaleplon,parasomnias,2009Q3
+faers_stat,zoledronic acid,musculoskeletal necrosis and vascular insufficiency,2010Q2
+faers_stat,zoledronic acid,renal failure and impairment,2004Q1
+faers_stat,zolpidem,dyssomnias,2004Q3
+faers_stat,zolpidem,parasomnias,2004Q2

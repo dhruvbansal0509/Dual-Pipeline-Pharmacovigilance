@@ -1,0 +1,444 @@
+[
+  {
+    "method": "PRR",
+    "n_caught": 117,
+    "total_benchmark_actions": 159,
+    "recall_pct": 73.6,
+    "median_lead_q": 12.0,
+    "median_lead_years": 3.0,
+    "ci_lead_q": [
+      9.0,
+      14.0
+    ],
+    "total_flagged_volume": 687746,
+    "negative_control_false_alarms": 6,
+    "negative_control_far": 11.3,
+    "benchmark_precision": 95.1,
+    "global_precision_lower_bound": 0.017
+  },
+  {
+    "method": "ROR",
+    "n_caught": 121,
+    "total_benchmark_actions": 159,
+    "recall_pct": 76.1,
+    "median_lead_q": 12.0,
+    "median_lead_years": 3.0,
+    "ci_lead_q": [
+      9.0,
+      14.0
+    ],
+    "total_flagged_volume": 719705,
+    "negative_control_false_alarms": 7,
+    "negative_control_far": 13.2,
+    "benchmark_precision": 94.5,
+    "global_precision_lower_bound": 0.0168
+  },
+  {
+    "method": "BCPNN",
+    "n_caught": 122,
+    "total_benchmark_actions": 159,
+    "recall_pct": 76.7,
+    "median_lead_q": 12.5,
+    "median_lead_years": 3.12,
+    "ci_lead_q": [
+      9.5,
+      14.0
+    ],
+    "total_flagged_volume": 764583,
+    "negative_control_false_alarms": 9,
+    "negative_control_far": 17.0,
+    "benchmark_precision": 93.1,
+    "global_precision_lower_bound": 0.016
+  },
+  {
+    "method": "EBGM",
+    "n_caught": 101,
+    "total_benchmark_actions": 159,
+    "recall_pct": 63.5,
+    "median_lead_q": 10.0,
+    "median_lead_years": 2.5,
+    "ci_lead_q": [
+      7.0,
+      15.0
+    ],
+    "total_flagged_volume": 345289,
+    "negative_control_false_alarms": 4,
+    "negative_control_far": 7.5,
+    "benchmark_precision": 96.2,
+    "global_precision_lower_bound": 0.0293
+  },
+  {
+    "method": "LRT",
+    "n_caught": 129,
+    "total_benchmark_actions": 159,
+    "recall_pct": 81.1,
+    "median_lead_q": 12.0,
+    "median_lead_years": 3.0,
+    "ci_lead_q": [
+      9.0,
+      14.0
+    ],
+    "total_flagged_volume": 1020630,
+    "negative_control_false_alarms": 21,
+    "negative_control_far": 39.6,
+    "benchmark_precision": 86.0,
+    "global_precision_lower_bound": 0.0126
+  },
+  {
+    "method": "ML (XGBoost Alone)",
+    "n_caught": 50,
+    "total_benchmark_actions": 159,
+    "recall_pct": 31.4,
+    "median_lead_q": 13.0,
+    "median_lead_years": 3.25,
+    "ci_lead_q": [
+      9.0,
+      17.5
+    ],
+    "total_flagged_volume": 2871,
+    "negative_control_false_alarms": 0,
+    "negative_control_far": 0.0,
+    "benchmark_precision": 100.0,
+    "global_precision_lower_bound": 1.7416
+  },
+  {
+    "method": "ML (Isolation Forest Alone)",
+    "n_caught": 26,
+    "total_benchmark_actions": 159,
+    "recall_pct": 16.4,
+    "median_lead_q": 12.0,
+    "median_lead_years": 3.0,
+    "ci_lead_q": [
+      8.0,
+      24.0
+    ],
+    "total_flagged_volume": 32598,
+    "negative_control_false_alarms": 0,
+    "negative_control_far": 0.0,
+    "benchmark_precision": 100.0,
+    "global_precision_lower_bound": 0.0798
+  },
+  {
+    "method": "ML (Both XGB + IF)",
+    "n_caught": 22,
+    "total_benchmark_actions": 159,
+    "recall_pct": 13.8,
+    "median_lead_q": 12.0,
+    "median_lead_years": 3.0,
+    "ci_lead_q": [
+      7.0,
+      25.5
+    ],
+    "total_flagged_volume": 508,
+    "negative_control_false_alarms": 0,
+    "negative_control_far": 0.0,
+    "benchmark_precision": 100.0,
+    "global_precision_lower_bound": 4.3307
+  },
+  {
+    "method": "PRR + XGBoost",
+    "n_caught": 47,
+    "total_benchmark_actions": 159,
+    "recall_pct": 29.6,
+    "median_lead_q": 12.0,
+    "median_lead_years": 3.0,
+    "ci_lead_q": [
+      7.0,
+      18.0
+    ],
+    "total_flagged_volume": 2842,
+    "negative_control_false_alarms": 0,
+    "negative_control_far": 0.0,
+    "benchmark_precision": 100.0,
+    "global_precision_lower_bound": 1.6538
+  },
+  {
+    "method": "PRR + Isolation Forest",
+    "n_caught": 24,
+    "total_benchmark_actions": 159,
+    "recall_pct": 15.1,
+    "median_lead_q": 10.5,
+    "median_lead_years": 2.62,
+    "ci_lead_q": [
+      7.0,
+      27.0
+    ],
+    "total_flagged_volume": 31852,
+    "negative_control_false_alarms": 0,
+    "negative_control_far": 0.0,
+    "benchmark_precision": 100.0,
+    "global_precision_lower_bound": 0.0753
+  },
+  {
+    "method": "PRR + Both ML (XGB+IF)",
+    "n_caught": 20,
+    "total_benchmark_actions": 159,
+    "recall_pct": 12.6,
+    "median_lead_q": 10.0,
+    "median_lead_years": 2.5,
+    "ci_lead_q": [
+      5.5,
+      27.0
+    ],
+    "total_flagged_volume": 500,
+    "negative_control_false_alarms": 0,
+    "negative_control_far": 0.0,
+    "benchmark_precision": 100.0,
+    "global_precision_lower_bound": 4.0
+  },
+  {
+    "method": "ROR + XGBoost",
+    "n_caught": 49,
+    "total_benchmark_actions": 159,
+    "recall_pct": 30.8,
+    "median_lead_q": 12.0,
+    "median_lead_years": 3.0,
+    "ci_lead_q": [
+      7.0,
+      17.0
+    ],
+    "total_flagged_volume": 2856,
+    "negative_control_false_alarms": 0,
+    "negative_control_far": 0.0,
+    "benchmark_precision": 100.0,
+    "global_precision_lower_bound": 1.7157
+  },
+  {
+    "method": "ROR + Isolation Forest",
+    "n_caught": 26,
+    "total_benchmark_actions": 159,
+    "recall_pct": 16.4,
+    "median_lead_q": 10.5,
+    "median_lead_years": 2.62,
+    "ci_lead_q": [
+      7.0,
+      22.5
+    ],
+    "total_flagged_volume": 31894,
+    "negative_control_false_alarms": 0,
+    "negative_control_far": 0.0,
+    "benchmark_precision": 100.0,
+    "global_precision_lower_bound": 0.0815
+  },
+  {
+    "method": "ROR + Both ML (XGB+IF)",
+    "n_caught": 22,
+    "total_benchmark_actions": 159,
+    "recall_pct": 13.8,
+    "median_lead_q": 10.0,
+    "median_lead_years": 2.5,
+    "ci_lead_q": [
+      5.5,
+      22.6
+    ],
+    "total_flagged_volume": 503,
+    "negative_control_false_alarms": 0,
+    "negative_control_far": 0.0,
+    "benchmark_precision": 100.0,
+    "global_precision_lower_bound": 4.3738
+  },
+  {
+    "method": "BCPNN + XGBoost",
+    "n_caught": 49,
+    "total_benchmark_actions": 159,
+    "recall_pct": 30.8,
+    "median_lead_q": 13.0,
+    "median_lead_years": 3.25,
+    "ci_lead_q": [
+      7.0,
+      18.0
+    ],
+    "total_flagged_volume": 2857,
+    "negative_control_false_alarms": 0,
+    "negative_control_far": 0.0,
+    "benchmark_precision": 100.0,
+    "global_precision_lower_bound": 1.7151
+  },
+  {
+    "method": "BCPNN + Isolation Forest",
+    "n_caught": 26,
+    "total_benchmark_actions": 159,
+    "recall_pct": 16.4,
+    "median_lead_q": 10.5,
+    "median_lead_years": 2.62,
+    "ci_lead_q": [
+      7.0,
+      23.0
+    ],
+    "total_flagged_volume": 31961,
+    "negative_control_false_alarms": 0,
+    "negative_control_far": 0.0,
+    "benchmark_precision": 100.0,
+    "global_precision_lower_bound": 0.0813
+  },
+  {
+    "method": "BCPNN + Both ML (XGB+IF)",
+    "n_caught": 22,
+    "total_benchmark_actions": 159,
+    "recall_pct": 13.8,
+    "median_lead_q": 10.0,
+    "median_lead_years": 2.5,
+    "ci_lead_q": [
+      5.5,
+      23.1
+    ],
+    "total_flagged_volume": 503,
+    "negative_control_false_alarms": 0,
+    "negative_control_far": 0.0,
+    "benchmark_precision": 100.0,
+    "global_precision_lower_bound": 4.3738
+  },
+  {
+    "method": "EBGM + XGBoost",
+    "n_caught": 43,
+    "total_benchmark_actions": 159,
+    "recall_pct": 27.0,
+    "median_lead_q": 9.0,
+    "median_lead_years": 2.25,
+    "ci_lead_q": [
+      5.0,
+      17.0
+    ],
+    "total_flagged_volume": 2480,
+    "negative_control_false_alarms": 0,
+    "negative_control_far": 0.0,
+    "benchmark_precision": 100.0,
+    "global_precision_lower_bound": 1.7339
+  },
+  {
+    "method": "EBGM + Isolation Forest",
+    "n_caught": 22,
+    "total_benchmark_actions": 159,
+    "recall_pct": 13.8,
+    "median_lead_q": 11.5,
+    "median_lead_years": 2.88,
+    "ci_lead_q": [
+      8.0,
+      27.0
+    ],
+    "total_flagged_volume": 30339,
+    "negative_control_false_alarms": 0,
+    "negative_control_far": 0.0,
+    "benchmark_precision": 100.0,
+    "global_precision_lower_bound": 0.0725
+  },
+  {
+    "method": "EBGM + Both ML (XGB+IF)",
+    "n_caught": 18,
+    "total_benchmark_actions": 159,
+    "recall_pct": 11.3,
+    "median_lead_q": 11.0,
+    "median_lead_years": 2.75,
+    "ci_lead_q": [
+      6.5,
+      33.5
+    ],
+    "total_flagged_volume": 495,
+    "negative_control_false_alarms": 0,
+    "negative_control_far": 0.0,
+    "benchmark_precision": 100.0,
+    "global_precision_lower_bound": 3.6364
+  },
+  {
+    "method": "LRT + XGBoost",
+    "n_caught": 49,
+    "total_benchmark_actions": 159,
+    "recall_pct": 30.8,
+    "median_lead_q": 12.0,
+    "median_lead_years": 3.0,
+    "ci_lead_q": [
+      8.0,
+      17.0
+    ],
+    "total_flagged_volume": 2866,
+    "negative_control_false_alarms": 0,
+    "negative_control_far": 0.0,
+    "benchmark_precision": 100.0,
+    "global_precision_lower_bound": 1.7097
+  },
+  {
+    "method": "LRT + Isolation Forest",
+    "n_caught": 26,
+    "total_benchmark_actions": 159,
+    "recall_pct": 16.4,
+    "median_lead_q": 10.5,
+    "median_lead_years": 2.62,
+    "ci_lead_q": [
+      8.0,
+      22.5
+    ],
+    "total_flagged_volume": 32063,
+    "negative_control_false_alarms": 0,
+    "negative_control_far": 0.0,
+    "benchmark_precision": 100.0,
+    "global_precision_lower_bound": 0.0811
+  },
+  {
+    "method": "LRT + Both ML (XGB+IF)",
+    "n_caught": 22,
+    "total_benchmark_actions": 159,
+    "recall_pct": 13.8,
+    "median_lead_q": 10.0,
+    "median_lead_years": 2.5,
+    "ci_lead_q": [
+      7.0,
+      22.6
+    ],
+    "total_flagged_volume": 508,
+    "negative_control_false_alarms": 0,
+    "negative_control_far": 0.0,
+    "benchmark_precision": 100.0,
+    "global_precision_lower_bound": 4.3307
+  },
+  {
+    "method": "Social Media Alone (Drugs.com)",
+    "n_caught": 9,
+    "total_benchmark_actions": 159,
+    "recall_pct": 5.7,
+    "median_lead_q": 19.0,
+    "median_lead_years": 4.75,
+    "ci_lead_q": [
+      10.0,
+      37.0
+    ],
+    "total_flagged_volume": 3551,
+    "negative_control_false_alarms": 0,
+    "negative_control_far": 0.0,
+    "benchmark_precision": 100.0,
+    "global_precision_lower_bound": 0.2534
+  },
+  {
+    "method": "Combined Pipeline (Union: FAERS + Social)",
+    "n_caught": 53,
+    "total_benchmark_actions": 159,
+    "recall_pct": 33.3,
+    "median_lead_q": 13.0,
+    "median_lead_years": 3.25,
+    "ci_lead_q": [
+      9.0,
+      18.0
+    ],
+    "total_flagged_volume": 6300,
+    "negative_control_false_alarms": 0,
+    "negative_control_far": 0.0,
+    "benchmark_precision": 100.0,
+    "global_precision_lower_bound": 0.8413
+  },
+  {
+    "method": "Combined Pipeline (Agreement: FAERS + Social)",
+    "n_caught": 5,
+    "total_benchmark_actions": 159,
+    "recall_pct": 3.1,
+    "median_lead_q": 19.0,
+    "median_lead_years": 4.75,
+    "ci_lead_q": [
+      2.0,
+      37.0
+    ],
+    "total_flagged_volume": 108,
+    "negative_control_false_alarms": 0,
+    "negative_control_far": 0.0,
+    "benchmark_precision": 100.0,
+    "global_precision_lower_bound": 4.6296
+  }
+]

@@ -1,0 +1,317 @@
+method,min_a,drug,pt,first_flag_quarter,a_at_flag,prr,chi2,ic025,unit,report_share_a
+prr,10,acetaminophen,constipation,2010Q3,10,2.9535,12.8773,0.3023,reports,1.0
+prr,10,acetaminophen,somnolence,2009Q4,10,3.1617,14.6544,0.3712,reports,1.0
+prr,10,adalimumab,fatigue,2016Q3,10,4.1012,24.4845,0.7495,reports,1.0
+prr,10,adalimumab,rash,2017Q2,10,9.9353,79.3065,1.6973,reports,1.0
+prr,10,alprazolam,anxiety,2011Q2,12,5.2608,45.1677,1.1597,reports,1.0
+prr,10,aluminum chloride,hyperhidrosis,2011Q3,10,28.8943,273.3576,2.5432,reports,1.0
+prr,10,aluminum chloride hexahydrate,hyperhidrosis,2011Q3,10,28.8943,273.3576,2.5432,reports,1.0
+prr,10,amitriptyline,dry mouth,2010Q3,12,4.4931,34.2734,0.9531,reports,1.0
+prr,10,amitriptyline,weight increased,2012Q1,13,2.1051,8.5189,0.0631,reports,1.0
+prr,10,amlodipine,dizziness,2017Q1,11,2.2177,8.0818,0.0457,reports,1.0
+prr,10,amoxicillin,diarrhoea,2011Q2,13,12.8997,134.5651,2.1350,reports,1.0
+prr,10,amoxicillin,nausea,2010Q1,10,2.7564,13.1983,0.2467,reports,1.0
+prr,10,amoxicillin,vomiting,2017Q1,11,3.4426,19.2148,0.5947,reports,1.0
+prr,10,amphetamine,dry mouth,2009Q4,10,6.1623,44.8390,1.1703,reports,1.0
+prr,10,amphetamine,insomnia,2011Q3,10,5.4379,37.1160,1.0513,reports,1.0
+prr,10,anastrozole,arthralgia,2015Q2,10,74.0580,656.6000,2.9378,reports,1.0
+prr,10,anastrozole,insomnia,2017Q3,10,6.8376,52.6659,1.3350,reports,1.0
+prr,10,apremilast,diarrhoea,2016Q4,12,5.6468,47.4124,1.2582,reports,1.0
+prr,10,apremilast,headache,2016Q2,14,2.5642,16.2577,0.3757,reports,1.0
+prr,10,apremilast,nausea,2015Q4,10,2.8540,14.9024,0.3103,reports,1.0
+prr,10,aripiprazole,insomnia,2011Q2,12,4.1502,28.9482,0.8512,reports,1.0
+prr,10,aripiprazole,weight increased,2009Q4,10,3.8879,22.5623,0.6436,reports,1.0
+prr,10,armodafinil,dry mouth,2011Q4,10,2.5058,9.6660,0.1280,reports,1.0
+prr,10,armodafinil,fatigue,2013Q1,10,4.2678,25.2996,0.7746,reports,1.0
+prr,10,armodafinil,headache,2010Q3,10,2.8852,14.6144,0.3090,reports,1.0
+prr,10,asenapine,somnolence,2016Q4,10,3.7322,20.9715,0.6370,reports,1.0
+prr,10,asenapine,weight increased,2015Q1,10,2.7718,12.9041,0.2701,reports,1.0
+prr,10,atomoxetine,depression,2017Q2,12,2.1332,7.5568,0.0424,reports,1.0
+prr,10,atomoxetine,dizziness,2014Q4,10,2.3782,8.7332,0.0722,reports,1.0
+prr,10,atomoxetine,dry mouth,2013Q2,10,3.3444,17.6108,0.4957,reports,1.0
+prr,10,atomoxetine,insomnia,2016Q3,12,2.0310,6.6301,-0.0227,reports,1.0
+prr,10,aviane,weight increased,2014Q2,11,5.0507,40.6008,1.0680,reports,1.0
+prr,10,azithromycin,diarrhoea,2013Q1,10,11.9563,101.8234,1.8676,reports,1.0
+prr,10,bisacodyl,constipation,2014Q4,11,13.2754,129.3920,2.0706,reports,1.0
+prr,10,bisacodyl,diarrhoea,2016Q4,11,3.5449,20.7918,0.6375,reports,1.0
+prr,10,bisacodyl,hyperhidrosis,2017Q2,10,5.2768,34.8154,1.0357,reports,1.0
+prr,10,buprenorphine,constipation,2011Q2,10,9.1274,73.7883,1.6002,reports,1.0
+prr,10,bupropion,constipation,2015Q4,38,2.2225,25.6482,0.5471,reports,1.0
+prr,10,bupropion,depression,2010Q4,10,3.5486,17.7198,0.5154,reports,1.0
+prr,10,bupropion,dry mouth,2010Q1,14,3.1605,21.1848,0.5872,reports,1.0
+prr,10,bupropion,hyperhidrosis,2015Q1,11,2.0113,5.5317,-0.1052,reports,1.0
+prr,10,bupropion,insomnia,2014Q4,22,2.0001,11.3479,0.2279,reports,1.0
+prr,10,bupropion,palpitations,2017Q1,10,2.0780,5.3523,-0.1306,reports,1.0
+prr,10,bupropion / naltrexone,constipation,2015Q3,10,3.2533,16.2817,0.4641,reports,1.0
+prr,10,bupropion / naltrexone,dizziness,2015Q3,11,2.1009,6.9462,-0.0279,reports,1.0
+prr,10,bupropion / naltrexone,dry mouth,2015Q4,19,2.5626,19.4307,0.5154,reports,1.0
+prr,10,bupropion / naltrexone,nausea,2015Q2,14,2.4895,15.2582,0.3350,reports,1.0
+prr,10,buspirone,anxiety,2009Q4,11,4.7784,34.7442,0.9560,reports,1.0
+prr,10,buspirone,dizziness,2010Q1,13,4.6326,39.3658,1.0350,reports,1.0
+prr,10,buspirone,paraesthesia,2016Q1,10,21.7009,155.9952,2.2066,reports,1.0
+prr,10,carbamazepine,somnolence,2012Q3,10,9.2146,76.1605,1.6253,reports,1.0
+prr,10,cariprazine,nausea,2017Q3,10,2.4980,11.3590,0.1424,reports,1.0
+prr,10,cefdinir,diarrhoea,2012Q4,11,15.5401,151.1335,2.1946,reports,1.0
+prr,10,ceftriaxone,nausea,2017Q2,10,4.5853,37.9654,0.9446,reports,1.0
+prr,10,cetirizine,somnolence,2016Q2,11,11.9502,115.6940,1.9817,reports,1.0
+prr,10,ciprofloxacin,headache,2014Q2,11,2.1852,8.5628,0.0254,reports,1.0
+prr,10,ciprofloxacin,nausea,2015Q3,15,2.1377,11.1399,0.1681,reports,1.0
+prr,10,citalopram,anxiety,2010Q2,10,2.1468,6.6154,-0.0796,reports,1.0
+prr,10,citalopram,fatigue,2011Q4,13,3.4066,21.4824,0.6423,reports,1.0
+prr,10,citalopram,hyperhidrosis,2011Q1,10,5.2654,32.6193,0.9662,reports,1.0
+prr,10,clarithromycin,diarrhoea,2016Q4,10,5.1419,34.5613,1.0137,reports,1.0
+prr,10,clarithromycin,nausea,2014Q1,10,3.2454,18.8578,0.4684,reports,1.0
+prr,10,clindamycin,diarrhoea,2016Q2,10,8.3413,66.6370,1.5370,reports,1.0
+prr,10,clomipramine,constipation,2017Q1,11,4.5969,32.5565,0.9570,reports,1.0
+prr,10,clomipramine,dry mouth,2015Q4,11,4.1985,28.9925,0.8479,reports,1.0
+prr,10,clomipramine,hyperhidrosis,2017Q3,10,8.9536,71.0570,1.6043,reports,1.0
+prr,10,clonazepam,anxiety,2011Q2,10,3.9794,24.4598,0.7006,reports,1.0
+prr,10,clonazepam,depression,2015Q1,11,3.6096,21.2124,0.6496,reports,1.0
+prr,10,clonazepam,somnolence,2015Q4,11,2.0874,6.5212,-0.0398,reports,1.0
+prr,10,clonidine,anxiety,2016Q1,10,2.0029,5.7284,-0.1462,reports,1.0
+prr,10,clonidine,dry mouth,2014Q4,10,4.2456,26.7539,0.7892,reports,1.0
+prr,10,clonidine,somnolence,2017Q2,10,3.4870,18.5812,0.5550,reports,1.0
+prr,10,copper,weight increased,2017Q1,10,2.6424,11.5283,0.2123,reports,1.0
+prr,10,cyclobenzaprine,dry mouth,2011Q4,10,6.4450,49.1409,1.2542,reports,1.0
+prr,10,cyclobenzaprine,somnolence,2015Q3,11,7.3874,63.6116,1.4919,reports,1.0
+prr,10,desogestrel,depression,2013Q4,11,7.2378,60.2376,1.4554,reports,1.0
+prr,10,desogestrel,weight increased,2014Q2,12,2.3975,11.0946,0.1955,reports,1.0
+prr,10,desvenlafaxine,anxiety,2013Q2,40,2.0139,21.7415,0.4259,reports,1.0
+prr,10,desvenlafaxine,constipation,2010Q3,12,2.1380,7.1454,-0.0021,reports,1.0
+prr,10,desvenlafaxine,hyperhidrosis,2015Q2,12,2.0103,6.0038,-0.0569,reports,1.0
+prr,10,desvenlafaxine,insomnia,2016Q3,31,2.0022,16.1066,0.3580,reports,1.0
+prr,10,desvenlafaxine,night sweats,2010Q2,10,8.0772,48.8611,1.2824,reports,1.0
+prr,10,dexlansoprazole,diarrhoea,2016Q1,12,12.2200,126.9889,2.0804,reports,1.0
+prr,10,dextromethorphan,diarrhoea,2015Q3,11,22.3724,240.7846,2.5268,reports,1.0
+prr,10,diazepam,anxiety,2015Q1,10,5.4564,41.1457,1.0851,reports,1.0
+prr,10,doxycycline,nausea,2012Q3,10,2.9277,15.3399,0.3374,reports,1.0
+prr,10,doxycycline,vomiting,2017Q4,10,4.7078,29.5775,0.9079,reports,1.0
+prr,10,drospirenone,depression,2011Q4,12,2.9906,15.7461,0.4414,reports,1.0
+prr,10,drospirenone,weight increased,2009Q4,10,2.9589,13.6406,0.3109,reports,1.0
+prr,10,dulaglutide,diarrhoea,2016Q4,13,8.0555,82.9000,1.7207,reports,1.0
+prr,10,dulaglutide,nausea,2016Q2,10,2.7531,13.9463,0.2655,reports,1.0
+prr,10,dulaglutide,vomiting,2017Q2,13,7.3202,71.3267,1.6069,reports,1.0
+prr,10,duloxetine,anxiety,2008Q4,10,7.3225,45.2632,1.1427,reports,1.0
+prr,10,duloxetine,hyperhidrosis,2009Q4,10,4.7260,27.1598,0.8102,reports,1.0
+prr,10,duloxetine,night sweats,2011Q4,11,5.7097,36.9089,1.0662,reports,1.0
+prr,10,duloxetine,suicidal ideation,2015Q2,10,6.2488,38.8066,1.1193,reports,1.0
+prr,10,erlotinib,rash,2015Q4,10,55.2154,544.5418,2.8705,reports,1.0
+prr,10,escitalopram,anxiety,2009Q3,13,2.1215,7.8760,0.0216,reports,1.0
+prr,10,escitalopram,hyperhidrosis,2009Q4,10,3.1050,13.1941,0.3126,reports,1.0
+prr,10,escitalopram,insomnia,2010Q3,14,2.0109,6.9868,-0.0018,reports,1.0
+prr,10,escitalopram,night sweats,2013Q4,11,3.4875,17.5886,0.5263,reports,1.0
+prr,10,escitalopram,somnolence,2010Q3,16,2.0831,8.8897,0.1082,reports,1.0
+prr,10,escitalopram,suicidal ideation,2016Q1,10,2.8364,10.9587,0.2331,reports,1.0
+prr,10,escitalopram,weight increased,2009Q1,11,4.8214,29.5114,0.8160,reports,1.0
+prr,10,estradiol,headache,2015Q4,10,2.0367,6.4243,-0.1234,reports,1.0
+prr,10,eszopiclone,anxiety,2016Q3,11,3.0935,17.8641,0.4747,reports,1.0
+prr,10,eszopiclone,insomnia,2016Q2,11,7.0376,60.1003,1.4433,reports,1.0
+prr,10,ethinyl estradiol,alopecia,2011Q3,11,3.5738,17.4452,0.5074,reports,1.0
+prr,10,ethinyl estradiol,depression,2010Q4,10,2.2089,6.4052,-0.0701,reports,1.0
+prr,10,ethinyl estradiol,headache,2009Q4,12,2.8767,17.1764,0.4077,reports,1.0
+prr,10,ethinyl estradiol,libido decreased,2016Q3,10,3.5797,14.9935,0.4070,reports,1.0
+prr,10,ethinyl estradiol,weight increased,2010Q1,17,3.5780,32.4545,0.8425,reports,1.0
+prr,10,ethinyl estradiol / etonogestrel,headache,2012Q1,10,2.2993,8.7950,0.0287,reports,1.0
+prr,10,ethinyl estradiol / etonogestrel,weight increased,2013Q1,11,2.4833,11.0642,0.1869,reports,1.0
+prr,10,ethinyl estradiol / norelgestromin,nausea,2015Q1,12,2.9897,19.3205,0.4849,reports,1.0
+prr,10,ethinyl estradiol / norgestimate,depression,2013Q4,11,2.7048,12.0401,0.2825,reports,1.0
+prr,10,ethinyl estradiol / norgestimate,nausea,2012Q1,15,2.0261,9.3142,0.0886,reports,1.0
+prr,10,ethinyl estradiol / norgestimate,weight increased,2011Q4,10,2.1537,6.9497,-0.0601,reports,1.0
+prr,10,etonogestrel,alopecia,2015Q2,12,3.8435,23.7781,0.7389,reports,1.0
+prr,10,etonogestrel,depression,2016Q1,38,2.2937,27.6607,0.5900,reports,1.0
+prr,10,etonogestrel,weight increased,2010Q2,10,4.2181,26.5290,0.7571,reports,1.0
+prr,10,exenatide,nausea,2015Q3,11,3.4117,23.0428,0.5977,reports,1.0
+prr,10,fentanyl,constipation,2013Q4,10,11.4236,98.2689,1.8343,reports,1.0
+prr,10,fluconazole,nausea,2017Q1,10,2.4164,10.4446,0.0995,reports,1.0
+prr,10,fluoxetine,anxiety,2013Q1,12,2.1218,7.8944,0.0311,reports,1.0
+prr,10,fluoxetine,depression,2013Q4,10,2.8596,12.3542,0.2928,reports,1.0
+prr,10,fluoxetine,somnolence,2014Q1,10,2.0378,5.5210,-0.1338,reports,1.0
+prr,10,gabapentin,dizziness,2013Q2,10,2.5338,10.1505,0.1502,reports,1.0
+prr,10,gabapentin,somnolence,2014Q2,10,3.3549,17.2896,0.4983,reports,1.0
+prr,10,hydrochlorothiazide,dizziness,2011Q4,10,4.2877,27.6552,0.7937,reports,1.0
+prr,10,hydrocodone,headache,2016Q3,10,2.1838,7.8323,-0.0319,reports,1.0
+prr,10,hydromorphone,nausea,2015Q3,10,2.2901,8.9348,0.0288,reports,1.0
+prr,10,hydroxyzine,anxiety,2013Q2,10,4.4776,30.0246,0.8517,reports,1.0
+prr,10,hydroxyzine,somnolence,2015Q3,12,4.9144,39.1178,1.0916,reports,1.0
+prr,10,isotretinoin,arthralgia,2014Q3,11,32.6127,297.5497,2.6764,reports,1.0
+prr,10,isotretinoin,depression,2016Q1,10,3.3632,17.2630,0.5064,reports,1.0
+prr,10,ketorolac,headache,2016Q4,10,2.8952,15.1209,0.3292,reports,1.0
+prr,10,lacosamide,dizziness,2016Q1,10,5.8074,43.6986,1.1562,reports,1.0
+prr,10,lamotrigine,headache,2011Q3,11,2.1563,8.0987,0.0018,reports,1.0
+prr,10,lamotrigine,rash,2013Q1,10,13.2319,105.5531,1.9146,reports,1.0
+prr,10,lamotrigine,weight increased,2013Q2,13,2.1810,9.4143,0.1135,reports,1.0
+prr,10,ledipasvir,fatigue,2016Q2,11,6.4153,52.3212,1.3386,reports,1.0
+prr,10,ledipasvir,headache,2015Q4,10,3.6697,23.6444,0.6218,reports,1.0
+prr,10,ledipasvir,insomnia,2016Q3,11,4.4503,31.0941,0.9177,reports,1.0
+prr,10,ledipasvir / sofosbuvir,fatigue,2016Q2,11,6.4153,52.3212,1.3386,reports,1.0
+prr,10,ledipasvir / sofosbuvir,headache,2015Q4,10,3.6697,23.6444,0.6218,reports,1.0
+prr,10,ledipasvir / sofosbuvir,insomnia,2016Q3,11,4.4503,31.0941,0.9177,reports,1.0
+prr,10,leuprolide,fatigue,2016Q3,10,5.9007,42.4963,1.1702,reports,1.0
+prr,10,leuprolide,night sweats,2014Q1,10,43.3162,380.1227,2.7224,reports,1.0
+prr,10,leuprolide,weight increased,2017Q1,10,2.3483,8.7421,0.0612,reports,1.0
+prr,10,levetiracetam,fatigue,2017Q1,10,4.0274,23.8230,0.7292,reports,1.0
+prr,10,levetiracetam,somnolence,2016Q1,10,4.7549,31.1177,0.9233,reports,1.0
+prr,10,levofloxacin,diarrhoea,2017Q3,10,2.7958,12.0421,0.2798,reports,1.0
+prr,10,levofloxacin,dizziness,2010Q1,10,4.5826,30.1905,0.8506,reports,1.0
+prr,10,levofloxacin,insomnia,2014Q3,10,3.7021,20.7546,0.6205,reports,1.0
+prr,10,levomilnacipran,anxiety,2015Q4,10,3.6290,21.6464,0.6065,reports,1.0
+prr,10,levomilnacipran,hyperhidrosis,2017Q1,11,9.8325,87.3280,1.7822,reports,1.0
+prr,10,levonorgestrel,alopecia,2011Q3,10,17.8287,138.2542,2.1138,reports,1.0
+prr,10,levonorgestrel,fatigue,2013Q1,11,2.7052,11.9112,0.2759,reports,1.0
+prr,10,levonorgestrel,weight increased,2011Q2,11,2.8972,15.0638,0.3733,reports,1.0
+prr,10,levothyroxine,fatigue,2016Q3,10,4.9671,33.0816,0.9747,reports,1.0
+prr,10,levothyroxine,weight increased,2016Q2,10,2.4217,9.4516,0.1001,reports,1.0
+prr,10,linaclotide,constipation,2015Q3,18,8.5982,124.4800,2.0127,reports,1.0
+prr,10,linaclotide,diarrhoea,2015Q2,10,9.7807,80.5601,1.6889,reports,1.0
+prr,10,liraglutide,constipation,2016Q1,18,2.5287,17.2841,0.4692,reports,1.0
+prr,10,liraglutide,diarrhoea,2016Q1,11,2.0018,5.6741,-0.0965,reports,1.0
+prr,10,liraglutide,headache,2011Q1,13,3.4906,27.5419,0.7169,reports,1.0
+prr,10,liraglutide,nausea,2011Q2,10,2.4195,10.0129,0.0912,reports,1.0
+prr,10,liraglutide,vomiting,2015Q4,10,3.8196,20.7621,0.6475,reports,1.0
+prr,10,lisdexamfetamine,depression,2016Q1,10,2.9538,13.4352,0.3451,reports,1.0
+prr,10,lisdexamfetamine,dry mouth,2013Q1,10,2.8753,13.0879,0.3068,reports,1.0
+prr,10,lisdexamfetamine,insomnia,2013Q3,10,2.9956,13.9535,0.3566,reports,1.0
+prr,10,lisinopril,dizziness,2015Q4,11,4.7808,36.0681,1.0046,reports,1.0
+prr,10,loratadine,insomnia,2016Q1,10,8.7891,72.8869,1.5931,reports,1.0
+prr,10,lorazepam,anxiety,2009Q4,10,7.3490,58.3172,1.3690,reports,1.0
+prr,10,lorazepam,somnolence,2012Q3,11,5.2213,38.9296,1.0873,reports,1.0
+prr,10,lorcaserin,constipation,2015Q4,18,2.0237,9.6366,0.1675,reports,1.0
+prr,10,lorcaserin,dry mouth,2013Q4,10,9.8934,86.0068,1.7057,reports,1.0
+prr,10,lorcaserin,headache,2014Q3,26,2.1060,18.1748,0.3766,reports,1.0
+prr,10,lubiprostone,constipation,2013Q1,10,6.8887,51.8525,1.3235,reports,1.0
+prr,10,lubiprostone,headache,2013Q2,10,2.0389,6.3673,-0.1250,reports,1.0
+prr,10,lurasidone,anxiety,2013Q4,12,3.4035,22.7892,0.6435,reports,1.0
+prr,10,lurasidone,depression,2016Q2,11,2.3665,9.0329,0.1244,reports,1.0
+prr,10,lurasidone,somnolence,2015Q4,10,2.3077,7.7664,0.0320,reports,1.0
+prr,10,lurasidone,weight increased,2013Q4,10,2.5644,10.8646,0.1695,reports,1.0
+prr,10,magnesium hydroxide,constipation,2016Q2,12,11.3983,119.3379,2.0180,reports,1.0
+prr,10,magnesium sulfate / potassium sulfate / sodium sulfate,nausea,2016Q1,12,4.0211,33.8792,0.8602,reports,1.0
+prr,10,medroxyprogesterone,alopecia,2015Q3,10,7.7550,56.6099,1.4254,reports,1.0
+prr,10,medroxyprogesterone,depression,2015Q1,10,4.6769,29.6158,0.8943,reports,1.0
+prr,10,medroxyprogesterone,fatigue,2015Q3,10,2.4726,9.0663,0.1174,reports,1.0
+prr,10,medroxyprogesterone,weight increased,2013Q2,11,3.3985,21.1383,0.5858,reports,1.0
+prr,10,melatonin,insomnia,2017Q1,10,9.9978,85.6708,1.7224,reports,1.0
+prr,10,metformin,diarrhoea,2014Q4,10,9.2995,75.4843,1.6365,reports,1.0
+prr,10,methylphenidate,anxiety,2014Q4,11,2.8503,14.8838,0.3665,reports,1.0
+prr,10,methylphenidate,headache,2014Q2,11,2.0390,7.0525,-0.0654,reports,1.0
+prr,10,methylphenidate,insomnia,2015Q3,12,3.8925,27.1349,0.8089,reports,1.0
+prr,10,metoclopramide,nausea,2015Q1,10,2.6072,12.0613,0.1944,reports,1.0
+prr,10,metoclopramide,vomiting,2016Q2,10,11.2098,93.2907,1.8169,reports,1.0
+prr,10,metronidazole,diarrhoea,2013Q1,11,7.9037,67.0328,1.5435,reports,1.0
+prr,10,metronidazole,dizziness,2016Q1,19,2.2104,13.7329,0.3188,reports,1.0
+prr,10,metronidazole,fatigue,2017Q4,22,2.1861,14.6972,0.3619,reports,1.0
+prr,10,metronidazole,nausea,2015Q3,30,2.0890,20.7401,0.4177,reports,1.0
+prr,10,microgestin fe 1 / 20,headache,2015Q1,10,2.0373,6.4212,-0.1240,reports,1.0
+prr,10,microgestin fe 1 / 20,nausea,2014Q4,10,2.1296,7.2716,-0.0666,reports,1.0
+prr,10,microgestin fe 1 / 20,weight increased,2016Q3,12,2.0764,7.5688,0.0104,reports,1.0
+prr,10,milnacipran,constipation,2009Q4,10,3.7239,19.3332,0.5587,reports,1.0
+prr,10,milnacipran,hyperhidrosis,2009Q4,10,5.0502,30.0317,0.8865,reports,1.0
+prr,10,milnacipran,nausea,2010Q2,20,2.0180,11.8838,0.1926,reports,1.0
+prr,10,milnacipran,palpitations,2012Q3,10,10.6412,74.5808,1.6418,reports,1.0
+prr,10,milnacipran,vision blurred,2011Q4,11,11.0902,85.1587,1.7573,reports,1.0
+prr,10,minocycline,dizziness,2016Q2,10,3.6482,21.0896,0.6123,reports,1.0
+prr,10,mirtazapine,anxiety,2011Q4,12,3.5442,24.0500,0.6845,reports,1.0
+prr,10,mirtazapine,depression,2014Q1,10,3.5930,19.1456,0.5760,reports,1.0
+prr,10,mirtazapine,insomnia,2014Q2,12,2.8079,14.6504,0.3915,reports,1.0
+prr,10,modafinil,headache,2011Q2,11,5.5253,51.6802,1.2150,reports,1.0
+prr,10,montelukast,anxiety,2016Q3,12,2.9400,17.5998,0.4645,reports,1.0
+prr,10,moxifloxacin,dizziness,2012Q2,10,4.7011,31.8617,0.9040,reports,1.0
+prr,10,naloxegol,constipation,2015Q4,12,13.2763,142.0573,2.1611,reports,1.0
+prr,10,nebivolol,dizziness,2013Q4,10,3.1653,16.2247,0.4317,reports,1.0
+prr,10,nebivolol,fatigue,2015Q2,10,5.1490,34.4708,1.0085,reports,1.0
+prr,10,nitrofurantoin,diarrhoea,2015Q3,10,4.8421,31.2340,0.9372,reports,1.0
+prr,10,nitrofurantoin,headache,2017Q3,47,2.0552,30.6449,0.5290,reports,1.0
+prr,10,norethindrone,weight increased,2017Q2,16,2.3929,14.6018,0.3514,reports,1.0
+prr,10,nortriptyline,dry mouth,2015Q2,10,3.4486,18.8051,0.5397,reports,1.0
+prr,10,olanzapine,somnolence,2016Q3,10,3.0975,14.8973,0.4072,reports,1.0
+prr,10,olanzapine,weight increased,2013Q4,11,3.3910,21.0889,0.5844,reports,1.0
+prr,10,olmesartan,dizziness,2017Q3,11,5.5824,45.4189,1.1889,reports,1.0
+prr,10,ondansetron,constipation,2011Q3,10,4.9192,32.0127,0.9367,reports,1.0
+prr,10,ondansetron,nausea,2009Q4,10,3.1015,16.8726,0.3907,reports,1.0
+prr,10,ondansetron,vomiting,2011Q3,11,13.5278,117.7045,2.0151,reports,1.0
+prr,10,ortho tri-cyclen lo,weight increased,2017Q2,10,3.4066,19.1860,0.5308,reports,1.0
+prr,10,oseltamivir,diarrhoea,2017Q1,18,4.6778,53.7135,1.2768,reports,1.0
+prr,10,oseltamivir,nausea,2016Q1,16,2.1159,11.6950,0.1868,reports,1.0
+prr,10,oseltamivir,vomiting,2015Q1,10,19.3110,170.2912,2.2585,reports,1.0
+prr,10,oxybutynin,constipation,2016Q1,10,5.5099,38.7460,1.0926,reports,1.0
+prr,10,oxybutynin,dry mouth,2013Q1,11,7.8625,70.3597,1.5535,reports,1.0
+prr,10,oxycodone,constipation,2015Q2,11,8.7370,78.2709,1.6666,reports,1.0
+prr,10,paliperidone,weight increased,2014Q3,10,5.5756,42.7160,1.1090,reports,1.0
+prr,10,paroxetine,anxiety,2010Q2,10,4.0496,24.7984,0.7085,reports,1.0
+prr,10,pazopanib,diarrhoea,2017Q1,11,12.3320,119.1335,2.0117,reports,1.0
+prr,10,phentermine,constipation,2011Q3,10,2.0306,5.3626,-0.1513,reports,1.0
+prr,10,phentermine,dry mouth,2009Q2,17,7.5076,87.4278,1.6342,reports,1.0
+prr,10,phentermine,tachycardia,2017Q1,10,9.2358,60.5120,1.4769,reports,1.0
+prr,10,phentermine / topiramate,constipation,2015Q3,12,3.5885,23.3002,0.7054,reports,1.0
+prr,10,phentermine / topiramate,dry mouth,2014Q1,12,6.1518,55.6110,1.3542,reports,1.0
+prr,10,phentermine / topiramate,insomnia,2016Q2,12,2.4545,10.8983,0.2252,reports,1.0
+prr,10,polyethylene glycol 3350,constipation,2012Q2,10,14.2981,127.3162,2.0269,reports,1.0
+prr,10,prednisone,weight increased,2015Q2,10,4.1013,26.7231,0.7533,reports,1.0
+prr,10,pregabalin,dizziness,2009Q4,12,2.4269,10.7532,0.1740,reports,1.0
+prr,10,pregabalin,vision blurred,2013Q2,10,9.0110,63.9015,1.5193,reports,1.0
+prr,10,pregabalin,weight increased,2009Q4,13,3.0808,18.8690,0.5115,reports,1.0
+prr,10,prochlorperazine,nausea,2016Q3,13,2.7676,18.3804,0.4353,reports,1.0
+prr,10,promethazine,nausea,2015Q3,10,3.5140,22.1112,0.5687,reports,1.0
+prr,10,propranolol,anxiety,2015Q3,10,2.3219,8.5248,0.0447,reports,1.0
+prr,10,quetiapine,depression,2014Q1,10,2.1828,6.5576,-0.0492,reports,1.0
+prr,10,quetiapine,insomnia,2017Q1,23,2.0262,12.5030,0.2753,reports,1.0
+prr,10,quetiapine,somnolence,2010Q3,12,5.9823,50.2714,1.2761,reports,1.0
+prr,10,quetiapine,weight increased,2011Q4,17,2.5798,18.2549,0.4620,reports,1.0
+prr,10,risperidone,anxiety,2017Q1,10,2.0141,5.8749,-0.1378,reports,1.0
+prr,10,risperidone,weight increased,2016Q1,10,3.0266,15.3784,0.3826,reports,1.0
+prr,10,rivaroxaban,headache,2017Q2,10,3.4742,21.4338,0.5563,reports,1.0
+prr,10,rizatriptan,somnolence,2016Q1,11,7.5474,65.4844,1.5173,reports,1.0
+prr,10,scopolamine,dizziness,2016Q2,11,3.1459,17.6522,0.4936,reports,1.0
+prr,10,scopolamine,dry mouth,2015Q1,11,5.4118,42.6775,1.1456,reports,1.0
+prr,10,scopolamine,vision blurred,2016Q3,10,26.4286,232.1381,2.4640,reports,1.0
+prr,10,sertraline,anxiety,2009Q4,10,2.4120,8.7883,0.0581,reports,1.0
+prr,10,sertraline,diarrhoea,2011Q3,10,2.7929,11.3222,0.2375,reports,1.0
+prr,10,sertraline,dry mouth,2011Q3,15,2.0129,8.0267,0.0622,reports,1.0
+prr,10,sertraline,insomnia,2013Q4,26,2.0265,13.7228,0.2976,reports,1.0
+prr,10,sertraline,night sweats,2016Q4,10,2.2700,6.7976,-0.0188,reports,1.0
+prr,10,sertraline,palpitations,2017Q2,11,2.2668,7.4366,0.0380,reports,1.0
+prr,10,sertraline,sexual dysfunction,2013Q3,10,13.1054,83.6211,1.7303,reports,1.0
+prr,10,sertraline,suicidal ideation,2015Q4,10,3.9126,19.8072,0.6152,reports,1.0
+prr,10,sildenafil,headache,2011Q4,10,4.8859,36.8481,0.9542,reports,1.0
+prr,10,sofosbuvir,fatigue,2017Q2,12,12.2959,130.2472,2.0936,reports,1.0
+prr,10,sofosbuvir,headache,2017Q2,10,3.0879,17.1723,0.4103,reports,1.0
+prr,10,solifenacin,constipation,2014Q4,10,7.5197,58.6996,1.4249,reports,1.0
+prr,10,solifenacin,dry mouth,2014Q1,10,5.8795,43.6339,1.1628,reports,1.0
+prr,10,sulfamethoxazole,fatigue,2017Q4,13,2.0573,7.3919,0.0390,reports,1.0
+prr,10,sulfamethoxazole,insomnia,2015Q3,10,3.1685,15.6564,0.4331,reports,1.0
+prr,10,sulfamethoxazole,nausea,2012Q1,11,2.7111,14.2630,0.3004,reports,1.0
+prr,10,sulfamethoxazole,rash,2017Q1,10,5.7871,38.9914,1.1291,reports,1.0
+prr,10,sumatriptan,headache,2012Q1,13,3.7538,31.3464,0.8154,reports,1.0
+prr,10,suprep bowel prep,nausea,2016Q1,12,4.0211,33.8792,0.8602,reports,1.0
+prr,10,tadalafil,headache,2010Q4,14,5.5020,64.2565,1.3631,reports,1.0
+prr,10,tamsulosin,dizziness,2015Q4,10,4.9640,34.7437,0.9771,reports,1.0
+prr,10,tapentadol,dizziness,2014Q2,11,2.6373,12.2194,0.2641,reports,1.0
+prr,10,tapentadol,somnolence,2014Q2,10,3.7474,21.0681,0.6334,reports,1.0
+prr,10,tizanidine,dry mouth,2010Q4,10,7.5746,60.9461,1.4177,reports,1.0
+prr,10,topiramate,alopecia,2016Q2,11,7.3847,58.6473,1.4598,reports,1.0
+prr,10,topiramate,headache,2010Q2,10,2.7617,13.2837,0.2517,reports,1.0
+prr,10,tramadol,constipation,2010Q2,10,3.4507,17.1130,0.4832,reports,1.0
+prr,10,tramadol,dizziness,2016Q3,22,2.0644,13.1758,0.2874,reports,1.0
+prr,10,tramadol,hyperhidrosis,2017Q1,10,3.4927,17.8409,0.5458,reports,1.0
+prr,10,tramadol,somnolence,2011Q1,11,2.7736,12.7640,0.2992,reports,1.0
+prr,10,tranexamic acid,headache,2013Q2,11,5.4891,51.6042,1.2149,reports,1.0
+prr,10,trazodone,dry mouth,2013Q3,11,3.5865,21.9741,0.6472,reports,1.0
+prr,10,trazodone,insomnia,2015Q2,10,3.0494,14.5329,0.3845,reports,1.0
+prr,10,trazodone,somnolence,2015Q1,11,3.6895,22.6287,0.6830,reports,1.0
+prr,10,valproate,alopecia,2014Q1,11,13.4498,117.5485,2.0237,reports,1.0
+prr,10,valproate,weight increased,2010Q3,11,4.6981,34.5628,0.9553,reports,1.0
+prr,10,vardenafil,headache,2012Q2,10,5.4655,46.8467,1.1376,reports,1.0
+prr,10,varenicline,constipation,2011Q2,10,2.4935,9.1206,0.1067,reports,1.0
+prr,10,varenicline,nausea,2009Q1,11,4.0749,26.5250,0.7013,reports,1.0
+prr,10,venlafaxine,hyperhidrosis,2009Q4,11,6.0456,42.2399,1.1511,reports,1.0
+prr,10,venlafaxine,night sweats,2016Q1,13,5.3441,42.6795,1.1820,reports,1.0
+prr,10,venlafaxine,sexual dysfunction,2013Q3,10,19.0588,127.9645,2.0604,reports,1.0
+prr,10,venlafaxine,weight increased,2010Q3,13,2.0917,7.9356,0.0363,reports,1.0
+prr,10,vilazodone,anxiety,2014Q1,29,2.1082,18.5480,0.4053,reports,1.0
+prr,10,vilazodone,diarrhoea,2011Q4,17,13.6906,193.0487,2.4315,reports,1.0
+prr,10,vilazodone,insomnia,2012Q4,10,2.2251,7.0303,-0.0243,reports,1.0
+prr,10,vilazodone,paraesthesia,2017Q2,10,16.7998,126.8565,2.0612,reports,1.0
+prr,10,vortioxetine,nausea,2014Q3,11,2.9130,16.7444,0.3968,reports,1.0
+prr,10,vortioxetine,vomiting,2016Q2,10,2.1817,6.4216,-0.0481,reports,1.0
+prr,10,ziprasidone,weight increased,2016Q4,14,3.6849,30.8837,0.8446,reports,1.0
+prr,10,zolpidem,insomnia,2010Q4,14,9.7426,109.0771,1.9279,reports,1.0

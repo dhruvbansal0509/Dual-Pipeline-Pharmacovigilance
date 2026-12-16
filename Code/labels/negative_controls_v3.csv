@@ -1,0 +1,249 @@
+ctrl_id,drug_key,drug_name,pt_key,pt_name,hlt_key,source,source_ref,label_check,eligible,first_eligible_qidx,n_member_pts
+CTRL_001,1154343,albuterol,10019851,hepatotoxicity,10035777,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8100.0,1
+CTRL_002,1332418,amlodipine,10019851,hepatotoxicity,10035777,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8022.0,1
+CTRL_003,1713332,amoxicillin,10000804,acute hepatic failure,10019664,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8033.0,1
+CTRL_004,1545958,atorvastatin,10000804,acute hepatic failure,10019664,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8030.0,1
+CTRL_005,797617,citalopram,10019851,hepatotoxicity,10035777,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8024.0,1
+CTRL_006,956874,furosemide,10019851,hepatotoxicity,10035777,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8042.0,1
+CTRL_007,974166,hydrochlorothiazide,10000804,acute hepatic failure,10019664,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8032.0,1
+CTRL_008,1503297,metformin,10019851,hepatotoxicity,10035777,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8023.0,1
+CTRL_009,923645,omeprazole,10000804,acute hepatic failure,10019664,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8036.0,1
+CTRL_010,739138,sertraline,10000804,acute hepatic failure,10019664,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8034.0,1
+CTRL_011,1154343,albuterol,10069339,acute kidney injury,10038443,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8054.0,1
+CTRL_012,1332418,amlodipine,10069339,acute kidney injury,10038443,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8017.0,1
+CTRL_013,1545958,atorvastatin,10062237,renal impairment,10038443,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8016.0,1
+CTRL_014,797617,citalopram,10069339,acute kidney injury,10038443,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8020.0,1
+CTRL_015,1129625,diphenhydramine,10069339,acute kidney injury,10038443,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8017.0,1
+CTRL_016,956874,furosemide,10062237,renal impairment,10038443,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8017.0,1
+CTRL_017,1107830,loratadine,10069339,acute kidney injury,10038443,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8017.0,1
+CTRL_018,1503297,metformin,10069339,acute kidney injury,10038443,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8016.0,1
+CTRL_019,722031,paroxetine,10062237,renal impairment,10038443,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8021.0,1
+CTRL_020,739138,sertraline,10069339,acute kidney injury,10038443,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8018.0,1
+CTRL_021,1154343,albuterol,10028596,myocardial infarction,10065875,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8019.0,1
+CTRL_022,1713332,amoxicillin,10028596,myocardial infarction,10065875,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8016.0,1
+CTRL_023,797617,citalopram,10028596,myocardial infarction,10065875,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8018.0,1
+CTRL_024,1129625,diphenhydramine,10028596,myocardial infarction,10065875,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8016.0,1
+CTRL_025,956874,furosemide,10028596,myocardial infarction,10065875,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8020.0,1
+CTRL_026,1107830,loratadine,10028596,myocardial infarction,10065875,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8017.0,1
+CTRL_027,1503297,metformin,10028596,myocardial infarction,10065875,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8018.0,1
+CTRL_028,923645,omeprazole,10028596,myocardial infarction,10065875,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8019.0,1
+CTRL_029,722031,paroxetine,10028596,myocardial infarction,10065875,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8016.0,1
+CTRL_030,739138,sertraline,10028596,myocardial infarction,10065875,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8017.0,1
+CTRL_031,1103314,tramadol,10028596,myocardial infarction,10065875,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8017.0,1
+CTRL_032,1154343,albuterol,10017955,gastrointestinal haemorrhage,10052742,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8064.0,1
+CTRL_033,1332418,amlodipine,10017955,gastrointestinal haemorrhage,10052742,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8019.0,1
+CTRL_034,1545958,atorvastatin,10017955,gastrointestinal haemorrhage,10052742,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8016.0,1
+CTRL_035,797617,citalopram,10017955,gastrointestinal haemorrhage,10052742,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8019.0,1
+CTRL_036,956874,furosemide,10017955,gastrointestinal haemorrhage,10052742,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8020.0,1
+CTRL_037,974166,hydrochlorothiazide,10017955,gastrointestinal haemorrhage,10052742,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8017.0,1
+CTRL_038,1308216,lisinopril,10017955,gastrointestinal haemorrhage,10052742,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8020.0,1
+CTRL_039,1107830,loratadine,10017955,gastrointestinal haemorrhage,10052742,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8074.0,1
+CTRL_040,1503297,metformin,10017955,gastrointestinal haemorrhage,10052742,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8018.0,1
+CTRL_041,1539403,simvastatin,10017955,gastrointestinal haemorrhage,10052742,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8019.0,1
+CTRL_042,1125315,acetaminophen,10028596,myocardial infarction,10065875,eu_adr,Coloma et al. 2013 EU-ADR,unlabelled_negative,1,8016.0,1
+CTRL_043,1713332,amoxicillin,10062237,renal impairment,10038443,eu_adr,Coloma et al. 2013 EU-ADR,unlabelled_negative,1,8019.0,1
+CTRL_044,1129625,diphenhydramine,10019851,hepatotoxicity,10035777,eu_adr,Coloma et al. 2013 EU-ADR,unlabelled_negative,1,8021.0,1
+CTRL_045,1107830,loratadine,10019851,hepatotoxicity,10035777,eu_adr,Coloma et al. 2013 EU-ADR,unlabelled_negative,1,8043.0,1
+CTRL_046,1713332,amoxicillin,10001760,alopecia,10001769,curated_unverified,v5.0 curated list,unlabelled_negative,1,8016.0,1
+CTRL_047,1308216,lisinopril,10018304,glaucoma,10018305,curated_unverified,v5.0 curated list,unlabelled_negative,1,8046.0,1
+CTRL_048,1503297,metformin,10043882,tinnitus,10003788,curated_unverified,v5.0 curated list,unlabelled_negative,1,8018.0,1
+CTRL_049,1545958,atorvastatin,10009259,cleft lip,10009261,curated_unverified,v5.0 curated list,unlabelled_negative,1,8091.0,1
+CTRL_050,923645,omeprazole,10033609,pancreatic carcinoma,10033633,curated_unverified,v5.0 curated list,unlabelled_negative,1,8062.0,1
+CTRL_051,1332418,amlodipine,10007739,cataract,10007772,curated_unverified,v5.0 curated list,unlabelled_negative,1,8016.0,1
+CTRL_052,1367500,losartan,10028245,multiple sclerosis,10052785,curated_unverified,v5.0 curated list,unlabelled_negative,1,8075.0,1
+CTRL_053,1539403,simvastatin,10003553,asthma,10006484,curated_unverified,v5.0 curated list,unlabelled_negative,1,8020.0,1
+CTRL_054,1501700,levothyroxine,10025652,malignant melanoma in situ,10027156,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_055,797399,gabapentin,10029148,nephrolithiasis,10038478,curated_unverified,v5.0 curated list,unlabelled_negative,1,8019.0,1
+CTRL_056,739138,sertraline,10018627,gout,10011505,curated_unverified,v5.0 curated list,unlabelled_negative,1,8037.0,1
+CTRL_057,1307046,metoprolol,10037153,psoriasis,10065874,curated_unverified,v5.0 curated list,unlabelled_negative,1,8036.0,1
+CTRL_058,948078,pantoprazole,10038848,retinal detachment,10027674,curated_unverified,v5.0 curated list,unlabelled_negative,1,8049.0,1
+CTRL_059,755695,fluoxetine,10008612,cholecystitis,10008616,curated_unverified,v5.0 curated list,unlabelled_negative,1,8082.0,1
+CTRL_060,715259,duloxetine,10031161,osteoarthritis,10057178,curated_unverified,v5.0 curated list,unlabelled_negative,1,8039.0,1
+CTRL_061,797617,citalopram,10003011,appendicitis,10017967,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_062,743670,venlafaxine,10007697,carpal tunnel syndrome,10027917,curated_unverified,v5.0 curated list,unlabelled_negative,1,8043.0,1
+CTRL_063,715939,escitalopram,10019022,haemorrhoids,10018030,curated_unverified,v5.0 curated list,unlabelled_negative,1,8044.0,1
+CTRL_064,1510813,rosuvastatin,10013538,diverticulitis,10017967,curated_unverified,v5.0 curated list,unlabelled_negative,1,8028.0,1
+CTRL_065,1551860,pravastatin,10037153,psoriasis,10065874,curated_unverified,v5.0 curated list,unlabelled_negative,1,8027.0,1
+CTRL_066,1346823,carvedilol,10030338,onychomycosis,10040791,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_067,1314002,atenolol,10019974,herpes zoster,10040797,curated_unverified,v5.0 curated list,unlabelled_negative,1,8051.0,1
+CTRL_068,1308842,valsartan,10024429,lichen planus,10033738,curated_unverified,v5.0 curated list,unlabelled_negative,1,8024.0,1
+CTRL_069,974166,hydrochlorothiazide,10042159,strabismus,10029292,curated_unverified,v5.0 curated list,unlabelled_negative,1,8059.0,1
+CTRL_070,956874,furosemide,10023353,keratoconus,10011049,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_071,970250,spironolactone,10033072,otitis externa,10014013,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_072,904453,esomeprazole,10040753,sinusitis,10045573,curated_unverified,v5.0 curated list,unlabelled_negative,1,8020.0,1
+CTRL_073,929887,lansoprazole,10047642,vitiligo,10021064,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_074,961047,ranitidine,10039722,scoliosis,10012140,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_075,953076,famotidine,10013872,dupuytren's contracture,10080711,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_076,1154161,montelukast,10047028,varicose veins vulval,10038606,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_077,1154343,albuterol,10008642,cholesteatoma,10003792,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_078,1149380,fluticasone,10035155,plantar fasciitis,10052776,curated_unverified,v5.0 curated list,unlabelled_negative,1,8060.0,1
+CTRL_079,1551099,prednisone,10000523,acoustic neuroma,10029312,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_080,1167322,allopurinol,10007687,carotid artery stenosis,10008192,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_081,1101554,colchicine,10037263,pterygium,10010735,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_082,1436678,tamoxifen,10044652,trigeminal neuralgia,10044645,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_083,1348265,anastrozole,10044074,torticollis,10013985,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_084,1305058,methotrexate,10030136,oesophageal achalasia,10017950,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_085,996416,finasteride,10020559,hyperacusis,10016054,curated_unverified,v5.0 curated list,unlabelled_negative,1,8061.0,1
+CTRL_086,924566,tamsulosin,10005148,blepharitis,10012435,curated_unverified,v5.0 curated list,unlabelled_negative,1,8063.0,1
+CTRL_087,1316262,sildenafil,10002556,ankylosing spondylitis,10052775,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_088,750982,bupropion,10008388,chalazion,10024445,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_089,703547,trazodone,10004223,bell's palsy,10016054,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_090,744740,zolpidem,10022013,ingrowing nail,10028685,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_091,705103,lamotrigine,10034204,pectus excavatum,10043475,curated_unverified,v5.0 curated list,unlabelled_negative,1,8075.0,1
+CTRL_092,742267,topiramate,S:bunion operation,bunion operation,P:S:bunion operation,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_093,1322184,clopidogrel,10018304,glaucoma,10018305,curated_unverified,v5.0 curated list,unlabelled_negative,1,8030.0,1
+CTRL_094,1310149,warfarin,10036628,presbyopia,10038267,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_095,1328165,diltiazem,10016613,fibroadenoma of breast,10006289,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_096,1307863,verapamil,10061332,paraganglion neoplasm,10014712,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_097,781039,alprazolam,10039722,scoliosis,10012140,curated_unverified,v5.0 curated list,unlabelled_negative,1,8068.0,1
+CTRL_098,791967,lorazepam,10018292,gingivitis,10012326,curated_unverified,v5.0 curated list,unlabelled_negative,1,8083.0,1
+CTRL_099,797617,citalopram,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8097.0,1
+CTRL_100,715939,escitalopram,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8017.0,1
+CTRL_101,715939,escitalopram,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8090.0,1
+CTRL_102,1547504,rosiglitazone,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8018.0,1
+CTRL_103,1525215,pioglitazone,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8041.0,1
+CTRL_104,1525215,pioglitazone,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8027.0,1
+CTRL_105,1118084,celecoxib,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8019.0,1
+CTRL_106,1118084,celecoxib,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8022.0,1
+CTRL_107,1118084,celecoxib,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8029.0,1
+CTRL_108,1124300,diclofenac,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8019.0,1
+CTRL_109,1124300,diclofenac,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8066.0,1
+CTRL_110,1124300,diclofenac,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8033.0,1
+CTRL_111,1150345,meloxicam,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8033.0,1
+CTRL_112,1150345,meloxicam,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8069.0,1
+CTRL_113,45775372,dabigatran,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8044.0,1
+CTRL_114,45775372,dabigatran,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8050.0,1
+CTRL_115,40241331,rivaroxaban,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8050.0,1
+CTRL_116,40241331,rivaroxaban,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8092.0,1
+CTRL_117,40241331,rivaroxaban,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8054.0,1
+CTRL_118,43013024,apixaban,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8057.0,1
+CTRL_119,43013024,apixaban,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8086.0,1
+CTRL_120,43013024,apixaban,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8060.0,1
+CTRL_121,1322184,clopidogrel,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8029.0,1
+CTRL_122,1322184,clopidogrel,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8040.0,1
+CTRL_123,40163718,prasugrel,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8061.0,1
+CTRL_124,40163718,prasugrel,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8049.0,1
+CTRL_125,40241186,ticagrelor,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8061.0,1
+CTRL_126,40241186,ticagrelor,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8103.0,1
+CTRL_127,40241186,ticagrelor,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8062.0,1
+CTRL_128,40163615,dronedarone,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8042.0,1
+CTRL_129,1317967,aliskiren,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8033.0,1
+CTRL_130,1317967,aliskiren,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8056.0,1
+CTRL_131,780442,varenicline,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8029.0,1
+CTRL_132,780442,varenicline,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8076.0,1
+CTRL_133,780442,varenicline,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8032.0,1
+CTRL_134,1154161,montelukast,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8025.0,1
+CTRL_135,1154161,montelukast,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8093.0,1
+CTRL_136,744740,zolpidem,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8029.0,1
+CTRL_137,744740,zolpidem,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8082.0,1
+CTRL_138,757352,eszopiclone,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8022.0,1
+CTRL_139,742185,atomoxetine,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8016.0,1
+CTRL_140,742185,atomoxetine,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8095.0,1
+CTRL_141,742185,atomoxetine,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8019.0,1
+CTRL_142,705944,methylphenidate,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8030.0,1
+CTRL_143,705944,methylphenidate,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8047.0,1
+CTRL_144,715259,duloxetine,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8068.0,1
+CTRL_145,715259,duloxetine,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8047.0,1
+CTRL_146,743670,venlafaxine,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8016.0,1
+CTRL_147,743670,venlafaxine,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8049.0,1
+CTRL_148,743670,venlafaxine,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8042.0,1
+CTRL_149,710650,modafinil,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8033.0,1
+CTRL_150,745466,valproate,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8030.0,1
+CTRL_151,745466,valproate,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8031.0,1
+CTRL_152,740275,carbamazepine,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8025.0,1
+CTRL_153,740275,carbamazepine,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8083.0,1
+CTRL_154,740275,carbamazepine,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8051.0,1
+CTRL_155,705103,lamotrigine,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8016.0,1
+CTRL_156,705103,lamotrigine,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8068.0,1
+CTRL_157,705103,lamotrigine,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8060.0,1
+CTRL_158,711584,levetiracetam,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8029.0,1
+CTRL_159,711584,levetiracetam,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8035.0,1
+CTRL_160,742267,topiramate,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8022.0,1
+CTRL_161,742267,topiramate,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8079.0,1
+CTRL_162,742267,topiramate,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8059.0,1
+CTRL_163,734354,pregabalin,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8024.0,1
+CTRL_164,734354,pregabalin,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8049.0,1
+CTRL_165,734354,pregabalin,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8058.0,1
+CTRL_166,797399,gabapentin,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8016.0,1
+CTRL_167,797399,gabapentin,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8066.0,1
+CTRL_168,797399,gabapentin,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8062.0,1
+CTRL_169,757688,aripiprazole,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8020.0,1
+CTRL_170,757688,aripiprazole,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8092.0,1
+CTRL_171,757688,aripiprazole,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8057.0,1
+CTRL_172,785788,olanzapine,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8020.0,1
+CTRL_173,785788,olanzapine,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8041.0,1
+CTRL_174,766814,quetiapine,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8024.0,1
+CTRL_175,766814,quetiapine,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8037.0,1
+CTRL_176,766814,quetiapine,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8030.0,1
+CTRL_177,735979,risperidone,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8028.0,1
+CTRL_178,735979,risperidone,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8069.0,1
+CTRL_179,766529,haloperidol,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8058.0,1
+CTRL_180,1103314,tramadol,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8022.0,1
+CTRL_181,1103314,tramadol,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8082.0,1
+CTRL_182,1201620,codeine,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8019.0,1
+CTRL_183,1201620,codeine,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8084.0,1
+CTRL_184,1201620,codeine,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8031.0,1
+CTRL_185,1124957,oxycodone,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8017.0,1
+CTRL_186,1124957,oxycodone,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8076.0,1
+CTRL_187,1124957,oxycodone,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8030.0,1
+CTRL_188,1154029,fentanyl,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8018.0,1
+CTRL_189,1154029,fentanyl,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8077.0,1
+CTRL_190,1154029,fentanyl,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8074.0,1
+CTRL_191,1103640,methadone,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8037.0,1
+CTRL_192,43526465,canagliflozin,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8059.0,1
+CTRL_193,43526465,canagliflozin,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8063.0,1
+CTRL_194,44785829,dapagliflozin,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8061.0,1
+CTRL_195,44785829,dapagliflozin,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8104.0,1
+CTRL_196,44785829,dapagliflozin,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8071.0,1
+CTRL_197,45774751,empagliflozin,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8070.0,1
+CTRL_198,45774751,empagliflozin,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8073.0,1
+CTRL_199,1580747,sitagliptin,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8030.0,1
+CTRL_200,1580747,sitagliptin,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8062.0,1
+CTRL_201,1580747,sitagliptin,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8049.0,1
+CTRL_202,40166035,saxagliptin,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8052.0,1
+CTRL_203,1583722,exenatide,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8023.0,1
+CTRL_204,1583722,exenatide,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8081.0,1
+CTRL_205,1583722,exenatide,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8027.0,1
+CTRL_206,40170911,liraglutide,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8046.0,1
+CTRL_207,40170911,liraglutide,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8077.0,1
+CTRL_208,40170911,liraglutide,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8050.0,1
+CTRL_209,1503297,metformin,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8031.0,1
+CTRL_210,1503297,metformin,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8059.0,1
+CTRL_211,40222444,denosumab,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8048.0,1
+CTRL_212,40222444,denosumab,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8056.0,1
+CTRL_213,40222444,denosumab,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8056.0,1
+CTRL_214,1557272,alendronate,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8019.0,1
+CTRL_215,1557272,alendronate,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8051.0,1
+CTRL_216,1557272,alendronate,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8037.0,1
+CTRL_217,1524674,zoledronic acid,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8032.0,1
+CTRL_218,1524674,zoledronic acid,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8054.0,1
+CTRL_219,1524674,zoledronic acid,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8037.0,1
+CTRL_220,19017742,febuxostat,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8060.0,1
+CTRL_221,42873635,lorcaserin,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8062.0,1
+CTRL_222,739363,sibutramine,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8033.0,1
+CTRL_223,1797513,ciprofloxacin,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8017.0,1
+CTRL_224,1797513,ciprofloxacin,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8074.0,1
+CTRL_225,1797513,ciprofloxacin,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8068.0,1
+CTRL_226,1742253,levofloxacin,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8017.0,1
+CTRL_227,1742253,levofloxacin,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8061.0,1
+CTRL_228,1742253,levofloxacin,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8068.0,1
+CTRL_229,1716903,moxifloxacin,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8016.0,1
+CTRL_230,1716903,moxifloxacin,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8097.0,1
+CTRL_231,1716903,moxifloxacin,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8090.0,1
+CTRL_232,1734104,azithromycin,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8016.0,1
+CTRL_233,1734104,azithromycin,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8079.0,1
+CTRL_234,1734104,azithromycin,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8053.0,1
+CTRL_235,1750500,clarithromycin,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8018.0,1
+CTRL_236,1750500,clarithromycin,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8053.0,1
+CTRL_237,1750500,clarithromycin,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8047.0,1
+CTRL_238,1702911,telithromycin,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8021.0,1
+CTRL_239,985708,ketoconazole,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8063.0,1
+CTRL_240,985708,ketoconazole,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8094.0,1
+CTRL_241,1741309,terbinafine,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8018.0,1
+CTRL_242,1741309,terbinafine,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8093.0,1
+CTRL_243,1742432,tigecycline,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8078.0,1
+CTRL_244,1786617,daptomycin,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8089.0,1
+CTRL_245,1736887,linezolid,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8037.0,1
+CTRL_246,1119119,adalimumab,10043882,tinnitus,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8016.0,1
+CTRL_247,1119119,adalimumab,10037162,psoriasis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8018.0,1
+CTRL_248,1119119,adalimumab,10003011,appendicitis,0,omop_candidate,OMOP Negative Control Protocol,unlabelled_negative,1,8023.0,1

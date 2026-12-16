@@ -1,0 +1,71 @@
+{
+  "n_eligible": 6,
+  "arms": {
+    "faers": {
+      "n_flagged_before": 3,
+      "E1_share": 0.5,
+      "median_lead_quarters": 3,
+      "E4_cumulative_by_k": {
+        "1": 0.5,
+        "2": 0.5,
+        "3": 0.3333,
+        "4": 0.1667,
+        "5": 0.1667,
+        "6": 0.0
+      }
+    },
+    "social": {
+      "n_flagged_before": 3,
+      "E1_share": 0.5,
+      "median_lead_quarters": 2,
+      "E4_cumulative_by_k": {
+        "1": 0.5,
+        "2": 0.5,
+        "3": 0.1667,
+        "4": 0.1667,
+        "5": 0.1667,
+        "6": 0.1667
+      }
+    },
+    "union": {
+      "n_flagged_before": 4,
+      "E1_share": 0.6667,
+      "median_lead_quarters": 2.5,
+      "E4_cumulative_by_k": {
+        "1": 0.6667,
+        "2": 0.6667,
+        "3": 0.3333,
+        "4": 0.1667,
+        "5": 0.1667,
+        "6": 0.1667
+      }
+    },
+    "agreement": {
+      "n_flagged_before": 2,
+      "E1_share": 0.3333,
+      "median_lead_quarters": 3.5,
+      "E4_cumulative_by_k": {
+        "1": 0.3333,
+        "2": 0.3333,
+        "3": 0.1667,
+        "4": 0.1667,
+        "5": 0.1667,
+        "6": 0.0
+      }
+    }
+  },
+  "E2_lead_faers_minus_social_among_both_before": {
+    "n": 2,
+    "values": [
+      0,
+      2
+    ],
+    "median": 1.0
+  },
+  "concordance_quadrants_flagged_before_action": {
+    "both": 2,
+    "faers_only": 1,
+    "social_only": 1,
+    "neither": 2
+  }
+}

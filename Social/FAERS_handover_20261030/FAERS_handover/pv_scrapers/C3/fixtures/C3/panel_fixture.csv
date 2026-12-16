@@ -1,0 +1,14 @@
+drug,pt,quarter,a,b,c,d,N,n_posts_a,platform_mix,vader_mean_a,report_share_a,unit
+x,nausea,2012Q1,1,9,10,980,1000,1,webmd:1,,0.0,users
+x,nausea,2012Q2,2,18,12,1068,1100,2,webmd:2,,0.0,users
+x,nausea,2012Q3,4,26,14,1156,1200,4,webmd:4,,0.0,users
+x,nausea,2012Q4,7,43,16,1234,1300,7,webmd:7,,0.0,users
+x,vomiting,2012Q2,3,17,8,1072,1100,3,webmd:3,,0.0,users
+x,vomiting,2012Q3,3,27,9,1161,1200,3,webmd:3,,0.0,users
+x,vomiting,2012Q4,6,44,10,1240,1300,6,webmd:6,,0.0,users
+y,headache,2012Q1,2,38,20,940,1000,2,webmd:2,,1.0,reports
+y,headache,2012Q2,3,57,40,1000,1100,3,webmd:3,,1.0,reports
+y,headache,2012Q3,4,76,60,1060,1200,4,webmd:4,,1.0,reports
+y,headache,2012Q4,5,95,80,1120,1300,5,webmd:5,,1.0,reports
+z,tinnitus,2012Q3,3,7,97,1093,1200,3,webmd:3,,0.5,mixed
+z,tinnitus,2012Q4,3,7,100,1190,1300,3,webmd:3,,0.5,mixed

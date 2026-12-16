@@ -1,0 +1,501 @@
+drug_name,n_rows
+cosmetics,303348
+human immunoglobulin g,160390
+insulin,98074
+cyanocobalamin,58365
+dianeal low calcium,54281
+device,41399
+probiotics,38862
+insulin human,34173
+alcohol,32232
+sennosides a and b,28148
+advair diskus 100 50,26971
+proactiv redness relief serum,25267
+toprol-,22840
+insulin aspart,22403
+turmeric,21759
+cannabis sativa subsp indica top,21029
+vitamin b,19198
+duragesic-100,18145
+aztreonam lysine,17775
+influenza virus vaccine,17432
+cranberry,15844
+investigational product,14199
+proactiv md ultra gentle cleanser,14068
+electrolytes,13201
+thymocyte immune globulin,12634
+granulocyte colony-stimulating factor,12145
+diclofenac diethylamine,11717
+acetylsalicylic acid srt,11333
+all other therapeutic products,11313
+proactiv md ultra hydrating moisturizer,10734
+human red blood cell,10410
+hydroxychloroquine diphosphate,9943
+albumin human,9864
+solostar,9799
+human c1-esterase inhibitor,9503
+hyaluronidase recombinant human,9104
+penicillin,8845
+no concurrent medication,8658
+vitamin c,8383
+vasopressin,8173
+methylcobalamin,8138
+immune globulin,7852
+fentanyl-100,7417
+antihemophilic factor pegylated human sequence recombinant,7230
+unknown medication,7148
+asa,7111
+magnevist,6689
+radiation therapy,6593
+antibiotics,6542
+alpha -lipoic acid,6519
+paragard 380a,6489
+corticosteroid,6465
+fentanyl transdermal system,6421
+corticosteroids,6152
+lantus solostar,6148
+garlic,6129
+ocella,6030
+proair hfa,5853
+augmentin 125,5834
+senna,5726
+cinnamon,5560
+ginkgo,5548
+antihypertensives,5513
+detrol la,5445
+advair hfa,5344
+proactiv amazonian clay mask,5328
+human platelet allogenic,5160
+commit,4987
+icosapent,4944
+omniscan,4839
+risperdal consta,4799
+prilosec otc,4681
+saw palmetto,4655
+lactobacillus rhamnosus,4578
+centrum silver,4523
+steroids,4453
+dianeal pd2,4415
+cx-024414,4358
+pancrelipase,4342
+bifidobacterium animalis lactis,4222
+thyroid,4185
+[therapy unspecified],4146
+oxytrol for women,4087
+acetaminophen and hydrocodone bitartrate,4032
+m v i,4010
+infliximab recombinant,4001
+gammagard liquid,3983
+folinic acid,3891
+aleve caplet,3842
+vitamin b complex cap,3842
+vitamin d 00107901,3777
+calcium with vitamin d,3726
+prenatal vitamins,3594
+drospirenone and ethinyl estradiol,3590
+blood pressure medication,3586
+omega-3-acid ethyl esters,3498
+follitropin,3473
+humulin 70 30,3473
+baby aspirin,3466
+cannabis sativa flowering top,3390
+diuretics,3380
+tn unspecified,3375
+pfizer biontech,3356
+bactrim ds,3302
+zantac 150,3299
+b12,3205
+sulfamethoxazole and trimethoprim,3199
+homeopathics,3170
+dianeal pd4 with dextrose and calcium,3152
+adderall 10,3127
+antihemophilic factor,2985
+ad26 cov2 s,2977
+extra strength tylenol,2976
+plantago ovata leaf,2958
+vit d,2956
+unspecified medication,2918
+lisinopril and hydrochlorothiazide,2874
+aleve caplet midol extended relief caplet,2847
+pneumococcal vaccine polyvalent,2843
+adriamycin pfs,2819
+benzodiazepine,2791
+humalog mix 75 25,2748
+hydrocodone bitartrate and acetaminophen,2719
+protein,2680
+multihance,2657
+5-fu,2656
+advil liqui-gels,2604
+insulin beef,2585
+moderna,2568
+pulmicort flexhaler,2558
+triamterene and hydrochlorothiazide,2539
+proactiv post acne scar,2502
+albumin,2502
+aspirin dl-lysine,2482
+glucosamine chondroitin,2463
+ginger,2462
+estrogens conjugated,2426
+tylenol-500,2425
+omega 3,2418
+asmanex twisthaler,2402
+blinded placebo,2377
+contraceptive,2360
+stalevo 100,2352
+lexomil,2335
+radiotherapy,2296
+calcium d,2288
+antihistamines,2242
+influenza a virus a california 7 2009 x-179a antigen,2192
+multivitamin 00097801,2175
+vx-950,2125
+darvocet-n 100,2116
+aciclovir,2097
+humalog lispro,2094
+advil pm,2078
+stool softener,2076
+abatacept subq,2073
+medicinalproduct not specified by sender,2071
+entocort ec,2052
+albuterol sulfate autohaler,2051
+urso 250,2002
+ventolin hfa,1991
+durotep mt,1991
+coq10,1986
+amoxicillin and clavulanate potassium,1963
+antidepressants,1955
+symbicort pmdi,1940
+claritin-d-24,1935
+vitamin cap,1909
+amn107,1902
+red blood cells,1902
+foraseq,1897
+bosentan unknown us mg,1896
+dianeal pd-2 w dextrose,1892
+tylenol w codeine no 3,1884
+calcium channel blockers,1868
+probiotic,1840
+acetaminophen and codeine phosphate,1837
+immune globulin intravenous,1829
+human plasma,1829
+5-fluorouracil,1812
+soap,1810
+fatty acids,1795
+ribapak,1791
+chemotherapeutics,1782
+analgesics,1762
+chemotherapy,1761
+dianeal low calcium w dextrose,1732
+hctz,1727
+definity,1723
+proactiv t-zone oil absorber,1714
+ultravist 300,1706
+milk of magnesia,1698
+piperacillin and tazobactam,1681
+lasix 00032601,1646
+proactiv detox hydrogel face mask,1640
+drug unspecified,1632
+tylenol 00020001,1629
+antibiotic,1626
+leucogen,1610
+hydrocodone bitartrate acetaminophen,1609
+influenza a virus a victoria 210 2009 x-187 antigen,1606
+coenzyme q10,1605
+dilantin-125,1592
+bendrofluazide,1592
+lexiscan,1592
+marijuana,1544
+alpha -tocopherol acetate dl-,1536
+beta blocking agents,1534
+micardis hct,1519
+steroid,1504
+ferric polysaccharide complex,1503
+suboxone film,1499
+certolizumab,1495
+proactiv post acne dark mark relief,1493
+omega,1484
+nph insulin,1482
+b12 active,1480
+k-dur 10,1479
+paullinia cupana seed,1475
+calcitonin salmon,1471
+normal saline,1463
+blinded therapy,1462
+amino acids source unspecified,1459
+asian ginseng,1454
+platelets,1452
+nabiximols,1443
+calcium d3,1437
+aloe vera leaf,1432
+cartia xt,1432
+beyaz,1429
+cobalamin,1426
+darvocet 00220901,1418
+advair diskus,1414
+sandoz fentanyl transdermal system,1413
+omnipaque,1387
+propoxyphene napsylate and acetaminophen,1383
+calcium vit d,1367
+glycosaminoglycans,1364
+ortho tri-cyclen,1344
+botulinum toxin,1342
+co-trimoxazole,1341
+maglax,1340
+carbidopa and levodopa,1337
+clostridium butyricum spores strain m-55,1332
+black cohosh,1331
+novolog mix 70 30,1331
+g-csf,1330
+children s motrin,1321
+visipaque,1311
+l-thyroxin,1301
+unspecified medications,1280
+zantac 75,1272
+excedrin extra strength,1270
+ace inhibitor,1263
+investigational biosimilars,1261
+vitamin c 00008001,1260
+phosphosoda flavor not specified,1260
+trimethoprim sulfamethoxazole,1252
+birth control pills,1245
+nexium 01479302,1242
+multivitamins plain,1242
+phospholipid,1235
+unknown medications,1233
+cyclophosphamide for,1225
+vit c,1225
+bcg vaccine,1218
+cardizem cd,1216
+gadavist,1214
+qvar 40,1211
+sudafed 12 hour,1210
+radium ra-223 dichloride,1189
+no drug name,1188
+eye drops,1171
+benzodiazepine derivatives,1164
+optimark,1159
+insulin pork,1155
+insulin purified pork,1150
+catapres-tts-1,1146
+vitamin b12 00056201,1143
+sulfamethoxazole trimethoprim,1142
+regular insulin,1139
+oscal,1135
+su-011 248,1135
+claritin reditabs,1127
+1 3 5-trimethoxybenzene,1126
+coumadin 00014802,1114
+adalat cc,1111
+darvon 00018802,1109
+novolin 70 30,1081
+nsaid s,1081
+ortho tri-cyclen lo,1081
+konyne,1081
+thyroid medication,1080
+plaquenil 00072602,1079
+nac,1078
+propoxyphene hydrochloride acetaminophen 65 650,1078
+nicoderm cq clear,1077
+hepatitis b virus vaccine,1066
+opticlik,1061
+coricidin hbp cold and flu,1060
+propoxyphene hcl and acetaminophen,1060
+prohance,1057
+tetrahydrocannabinol unspecified,1055
+acidophilus,1054
+globulin,1052
+lorcet-hd,1048
+interferon alfa,1046
+echinacea unspecified,1044
+prochlorper,1042
+puran t4,1042
+tolododekin alfa,1041
+caltrate 600 d,1039
+gianvi,1038
+hormones,1034
+proactiv zits happen,1032
+lamictal cd,1020
+prilosec 00661201,1013
+drug used in diabetes,1003
+oxycodone hcl and acetaminophen,1001
+prev meds,999
+modopar,996
+hair keratin amino acids gold complex,995
+birth control,995
+polysaccharides,994
+zicam cold remedy nasal,991
+clostridium tetani toxoid antigen,989
+.,984
+immunoglobulins,981
+roacutan,975
+peginterferon,973
+ultravist 150,970
+iron dextran,969
+activella,966
+prednisolone sodium metazoate,964
+saline,963
+gammagard s d,955
+alpha -tocopherol acetate d-,954
+codeine sul,953
+oxycodone and acetaminophen,952
+other hormone replacement therapy drugs,950
+tpn,946
+radiation,944
+ursodeoxycholic acid,941
+multiple vitamins,936
+luvion,936
+tylenol w codeine,934
+omega 3 fish oil,928
+tea leaf,925
+depo-provera inj,924
+propacet 100,920
+horse chestnut,919
+omega-3 marine triglycerides,919
+technetium tc-99m,916
+influenza vaccine,914
+ultravist 370,914
+cc-5013,912
+unknown blood pressure medication,909
+bifidobacterium spp,909
+apap,905
+premphase 14 14,904
+proplex t,902
+aspirin lysine,902
+opticlick,901
+peginterferon alfa-2a or peginterferon alfa-2b,900
+withania somnifera root,897
+moduretic 5-50,890
+systane,889
+delta 8-tetrahydrocannabinol,888
+dermatophagoides farinae,886
+dermatophagoides pteronyssinus,886
+ritonavir soft gelatin,881
+interferon alfa-2a or interferon alfa-2b,879
+endoxan baxter,876
+pain medication,873
+antidepressant,870
+pepcid ac,869
+aleve liquid gels,868
+vivelle-dot,863
+folina,860
+gonadotrophin chorionic,857
+blinded no treatment received,851
+hydrocodone w acetaminophen,851
+metamucil-2,844
+magox,841
+centrum silver ascorbic acid calcium minerals retinol tocopheryl,838
+metoprol tar,836
+sodium bicar,835
+statin,834
+dimethyl sulfone,831
+lmx 00033401,827
+vicodin es,821
+water pill,818
+st john s wort,818
+citracal d3,817
+optiray 350,812
+carbidopa levodopa,812
+amg-510,809
+pegintron 01543001,808
+streptococcus faecais,807
+valpromide,806
+hydrocodone apap,806
+covid-19 vaccine mrna,803
+clonopin,803
+therapeutic radiopharmaceuticals,801
+tetanus toxoid reduced diphtheria toxoid and acellular pertussis vaccine adsorbed tdap,799
+anti-thymocyte globulin,798
+dianeal pd2 with dextrose,798
+zoledronate,797
+skenan,792
+orencia for inj,787
+contraceptives,785
+adult multivitamin,785
+calcium magnesium,782
+byetta disposable,782
+tocopherol concentrate cap,777
+lamivudine zidovudine,775
+all zicam products,771
+nebulizer,768
+infliximab lyophilized,768
+proventil-hfa,766
+antihypertensive,764
+peg-interferon a-2a,764
+acetaminophen and oxycodone hcl,763
+imodium a-d,763
+cc-4047,763
+pneumococcal 13-valent conjugate vaccine,762
+albuterol inhaler,760
+diammonium glycyrrhizinate,760
+medroxyprogesterone and medroxyprogesterone acetate,758
+sars-cov-2 vaccine,757
+kenalog-40,757
+concentrated tylenol infant drops,756
+bifidobacterium animalis subsp lactis,756
+humalog lispro npl,755
+polymyxin,751
+aas,749
+birth control pill,748
+nolotil,745
+equine thymocyte immune globulin,743
+metoprol suc,742
+vitamin e 00110501,742
+investigational drug,741
+peginterferon alfa,741
+ritalin la,740
+children s tylenol,737
+amoxicillin clavulanate potassium,736
+mucinex dm,735
+allergy medication,735
+bacillus calmette-guerin antigen unspecified substrain,735
+trazadone,734
+lipogen,734
+sodium cl,733
+zyprexa zydis,732
+trombyl,730
+zegerid,730
+calcium w vitamin d,725
+antineoplastic agents,724
+deltamethrin,723
+liraglutide flexpen,714
+aldactone a,713
+6-mp,713
+opioids,711
+frontal,708
+beta blocker,707
+vit d3,707
+valsartan and hydrochlorothiazide,707
+beloc zok,706
+pot cl micro,704
+iron supplement,704
+gonal-f,703
+cannabis,703
+aspegic 1000,701
+albuterol 00139501,701
+allegra d,699
+con meds,698
+hydrocodone acetaminophen,696
+allegra d 24 hour,695
+drug therapy,684
+provella-14,684
+multiple medications,683
+adderall 5,682
+coated pds,681
+premphase,680
+thyradin s,680
+other medications,679
+losartan potassium and hydrochlorothiazide,678
+vitamin b1,677
+influenza virus vaccine quadrivalent type a b,676
+benadryl 00000402,674
+citracal d,672
+belladonna leaf,672
+thyroxin,669
+muscle relaxants,668
+acetaminophen and tramadol hcl,666
+tylenol extra strength,665
+duragesic-50,660
+calcium plus d3,660
+l-thyroxine,659
+inderal la,659
+low calcium peritoneal dialysis,657

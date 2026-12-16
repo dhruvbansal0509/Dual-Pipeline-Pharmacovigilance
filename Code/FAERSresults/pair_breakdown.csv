@@ -1,0 +1,160 @@
+drug_name,drug_key,pt_name,pt_key,action_quarter,action_qidx,regulatory_action,confirmed_flag,faers_qidx,social_qidx,faers_flagged_before_fda,social_flagged_before_fda,union_qidx,agreement_qidx,union_flagged_before_fda,agreement_flagged_before_fda,lead_faers_to_fda,lead_social_to_fda,lead_union_to_fda,lead_agreement_to_fda,lead_comparative
+citalopram,797617,electrocardiogram qt prolonged,10014387,2011Q3,8046,FDA DSC: Dose limit due to abnormal heart rhythms (QT prolongation),1,8017.0,,True,False,8017.0,,True,False,29.0,,29.0,,
+citalopram,797617,ventricular tachycardia,10047302,2011Q3,8046,FDA DSC: Torsades de pointes and ventricular arrhythmia risk,1,8021.0,,True,False,8021.0,,True,False,25.0,,25.0,,
+escitalopram,715939,electrocardiogram qt prolonged,10014387,2012Q2,8049,FDA DSC: QT prolongation risk at high doses,1,8016.0,8037.0,True,True,8016.0,8037.0,True,True,33.0,12.0,33.0,12.0,-21.0
+rosiglitazone,1547504,myocardial infarction,10028596,2007Q4,8031,FDA Boxed Warning: Increased risk of myocardial ischemic events,1,8033.0,,False,False,8033.0,,False,False,-2.0,,-2.0,,
+rosiglitazone,1547504,cardiac failure,10007554,2007Q3,8030,FDA Boxed Warning: Congestive heart failure exacerbation,1,8016.0,,True,False,8016.0,,True,False,14.0,,14.0,,
+pioglitazone,1525215,bladder cancer,10005003,2011Q2,8045,FDA DSC: Potential increased risk of urinary bladder cancer,1,8018.0,,True,False,8018.0,,True,False,27.0,,27.0,,
+pioglitazone,1525215,cardiac failure,10007554,2007Q3,8030,FDA Boxed Warning: Congestive heart failure risk,1,8016.0,,True,False,8016.0,,True,False,14.0,,14.0,,
+celecoxib,1118084,myocardial infarction,10028596,2005Q2,8021,FDA Boxed Warning: Increased risk of serious cardiovascular thrombotic events,1,8016.0,8071.0,True,False,8016.0,8071.0,True,False,5.0,-50.0,5.0,-50.0,-55.0
+diclofenac,1124300,myocardial infarction,10028596,2005Q2,8021,FDA Boxed Warning: Cardiovascular thrombotic events class warning,1,,,False,False,,,False,False,,,,,
+meloxicam,1150345,gastrointestinal haemorrhage,10017955,2005Q2,8021,FDA Boxed Warning: Serious gastrointestinal bleeding and ulceration,1,8016.0,8066.0,True,False,8016.0,8066.0,True,False,5.0,-45.0,5.0,-45.0,-50.0
+dabigatran,45775372,gastrointestinal haemorrhage,10017955,2011Q4,8047,FDA DSC: Post-market bleeding risk evaluation,1,8043.0,,True,False,8043.0,,True,False,4.0,,4.0,,
+dabigatran,45775372,haemorrhage intracranial,10018985,2011Q4,8047,FDA DSC: Serious bleeding events,1,8044.0,,True,False,8044.0,,True,False,3.0,,3.0,,
+rivaroxaban,40241331,spinal epidural haematoma,10050162,2013Q3,8054,FDA Boxed Warning: Epidural and spinal hematomas with neuraxial anesthesia,1,8061.0,,False,False,8061.0,,False,False,-7.0,,-7.0,,
+rivaroxaban,40241331,gastrointestinal haemorrhage,10017955,2013Q3,8054,FDA Warning: Major bleeding complications,1,8047.0,,True,False,8047.0,,True,False,7.0,,7.0,,
+apixaban,43013024,spinal epidural haematoma,10050162,2014Q3,8058,FDA Boxed Warning: Epidural hematoma risk with spinal procedures,1,8068.0,,False,False,8068.0,,False,False,-10.0,,-10.0,,
+clopidogrel,1322184,drug interaction,10013710,2010Q1,8040,FDA Boxed Warning: Reduced antiplatelet effect with CYP2C19 inhibitors / omeprazole,1,8046.0,,False,False,8046.0,,False,False,-6.0,,-6.0,,
+prasugrel,40163718,haemorrhage,10055798,2009Q3,8038,"FDA Boxed Warning: Significant, sometimes fatal bleeding",1,8039.0,8046.0,False,False,8039.0,8046.0,False,False,-1.0,-8.0,-1.0,-8.0,-7.0
+ticagrelor,40241186,haemorrhage,10055798,2011Q3,8046,FDA Boxed Warning: Bleeding risk and aspirin dose restriction,1,8047.0,8063.0,False,False,8047.0,8063.0,False,False,-1.0,-17.0,-1.0,-17.0,-16.0
+dronedarone,40163615,cardiac failure,10007554,2011Q1,8044,FDA DSC: Increased cardiovascular death and heart failure in permanent AF,1,8038.0,,True,False,8038.0,,True,False,6.0,,6.0,,
+dronedarone,40163615,acute hepatic failure,10000804,2011Q1,8044,FDA DSC: Severe liver injury requiring transplantation,1,8044.0,,True,False,8044.0,,True,False,0.0,,0.0,,
+aliskiren,1317967,renal impairment,10062237,2012Q2,8049,FDA DSC: Risk of renal impairment with ACEI/ARBs,1,8037.0,,True,False,8037.0,,True,False,12.0,,12.0,,
+aliskiren,1317967,hyperkalaemia,10020646,2012Q2,8049,FDA DSC: Hyperkalemia and hypotension in diabetes patients,1,8032.0,,True,False,8032.0,,True,False,17.0,,17.0,,
+varenicline,780442,suicidal ideation,10042458,2009Q3,8038,FDA Boxed Warning: Serious neuropsychiatric symptoms and suicidality,1,8029.0,8039.0,True,False,8029.0,8039.0,True,False,9.0,-1.0,9.0,-1.0,-10.0
+varenicline,780442,depression,10012378,2009Q3,8038,FDA Boxed Warning: Depressive mood changes,1,8027.0,,True,False,8027.0,,True,False,11.0,,11.0,,
+montelukast,1154161,suicidal ideation,10042458,2020Q1,8080,FDA Boxed Warning: Serious neuropsychiatric events including suicidality,1,8032.0,8052.0,True,True,8032.0,8052.0,True,True,48.0,28.0,48.0,28.0,-20.0
+montelukast,1154161,depression,10012378,2020Q1,8080,FDA Boxed Warning: Neuropsychiatric events,1,8032.0,,True,False,8032.0,,True,False,48.0,,48.0,,
+montelukast,1154161,nightmare,10029412,2020Q1,8080,FDA Boxed Warning: Sleep disturbances and abnormal dreams,1,8017.0,8061.0,True,True,8017.0,8061.0,True,True,63.0,19.0,63.0,19.0,-44.0
+zolpidem,744740,somnolence,10041349,2013Q1,8052,FDA DSC: Dose reduction due to next-morning impairment,1,8018.0,8034.0,True,True,8018.0,8034.0,True,True,34.0,18.0,34.0,18.0,-16.0
+zolpidem,744740,somnambulism,10041347,2019Q2,8077,FDA Boxed Warning: Complex sleep behaviors with serious injury,1,8017.0,8040.0,True,True,8017.0,8040.0,True,True,60.0,37.0,60.0,37.0,-23.0
+eszopiclone,757352,somnambulism,10041347,2019Q2,8077,FDA Boxed Warning: Complex sleep behaviors,1,8023.0,8038.0,True,True,8023.0,8038.0,True,True,54.0,39.0,54.0,39.0,-15.0
+zaleplon,720727,somnambulism,10041347,2019Q2,8077,FDA Boxed Warning: Complex sleep behaviors,1,8038.0,,True,False,8038.0,,True,False,39.0,,39.0,,
+atomoxetine,742185,suicidal ideation,10042458,2005Q3,8022,FDA Boxed Warning: Increased risk of suicidal thinking in adolescents,1,8023.0,8047.0,False,False,8023.0,8047.0,False,False,-1.0,-25.0,-1.0,-25.0,-24.0
+methylphenidate,705944,priapism,10036661,2013Q4,8055,FDA DSC: Prolonged and painful erections,1,8025.0,,True,False,8025.0,,True,False,30.0,,30.0,,
+duloxetine,715259,acute hepatic failure,10000804,2005Q4,8023,FDA Safety Alert: Hepatic failure and severe jaundice,1,,,False,False,,,False,False,,,,,
+venlafaxine,743670,hypertension,10020772,2006Q1,8024,FDA Warning: Sustained hypertension dose-dependent,1,8016.0,,True,False,8016.0,,True,False,8.0,,8.0,,
+modafinil,710650,stevens-johnson syndrome,10042033,2007Q4,8031,FDA DSC: Severe cutaneous adverse reactions and erythema multiforme,1,8024.0,,True,False,8024.0,,True,False,7.0,,7.0,,
+valproate,745466,congenital anomaly,10010356,2013Q2,8053,FDA Contraindication: Decreased IQ and neural tube birth defects,1,8016.0,,True,False,8016.0,,True,False,37.0,,37.0,,
+valproate,745466,pancreatitis,10033645,2006Q1,8024,FDA Boxed Warning: Life-threatening hemorrhagic pancreatitis,1,8016.0,,True,False,8016.0,,True,False,8.0,,8.0,,
+valproate,745466,hepatic failure,10019663,2006Q1,8024,FDA Boxed Warning: Fatal hepatic failure in young children,1,8016.0,,True,False,8016.0,,True,False,8.0,,8.0,,
+carbamazepine,740275,toxic epidermal necrolysis,10044223,2007Q4,8031,FDA Boxed Warning: Severe cutaneous reactions and HLA-B*1502,1,8018.0,,True,False,8018.0,,True,False,13.0,,13.0,,
+carbamazepine,740275,aplastic anaemia,10002967,2005Q1,8020,FDA Boxed Warning: Aplastic anemia and agranulocytosis,1,8016.0,,True,False,8016.0,,True,False,4.0,,4.0,,
+lamotrigine,705103,meningitis aseptic,10027201,2010Q3,8042,FDA DSC: Serious aseptic meningitis inflammation,1,8016.0,8069.0,True,False,8016.0,8069.0,True,False,26.0,-27.0,26.0,-27.0,-53.0
+lamotrigine,705103,stevens-johnson syndrome,10042033,2006Q3,8026,FDA Boxed Warning: Toxic epidermal necrolysis and SJS,1,8016.0,8047.0,True,False,8016.0,8047.0,True,False,10.0,-21.0,10.0,-21.0,-31.0
+lamotrigine,705103,arrhythmia,10003119,2021Q1,8084,FDA DSC: Potential abnormal heart rhythms,1,,,False,False,,,False,False,,,,,
+levetiracetam,711584,drug reaction with eosinophilia and systemic symptoms,10073508,2023Q4,8095,FDA DSC: DRESS syndrome multi-organ reaction,1,8038.0,,True,False,8038.0,,True,False,57.0,,57.0,,
+topiramate,742267,cleft lip,10009259,2011Q1,8044,FDA DSC: Increased risk of oral clefts in infants exposed in utero,1,8025.0,,True,False,8025.0,,True,False,19.0,,19.0,,
+topiramate,742267,metabolic acidosis,10027417,2008Q3,8034,FDA Warning: Hyperchloremic non-anion gap metabolic acidosis,1,8016.0,,True,False,8016.0,,True,False,18.0,,18.0,,
+pregabalin,734354,respiratory depression,10038678,2019Q4,8079,FDA DSC: Serious breathing difficulties with opioids/CNS depressants,1,8024.0,,True,False,8024.0,,True,False,55.0,,55.0,,
+gabapentin,797399,respiratory depression,10038678,2019Q4,8079,FDA DSC: Serious breathing problems in patients with respiratory risk,1,8016.0,,True,False,8016.0,,True,False,63.0,,63.0,,
+aripiprazole,757688,impulse-control disorder,10061215,2016Q2,8065,"FDA DSC: Compulsive gambling, binge eating, shopping",1,8058.0,8068.0,True,False,8058.0,8068.0,True,False,7.0,-3.0,7.0,-3.0,-10.0
+olanzapine,785788,sedation,10039897,2009Q4,8039,FDA Boxed Warning: Post-injection delirium sedation syndrome,1,8017.0,8048.0,True,False,8017.0,8048.0,True,False,22.0,-9.0,22.0,-9.0,-31.0
+quetiapine,766814,hyperglycaemia,10020635,2004Q1,8016,FDA Warning: Hyperglycemia and diabetes mellitus,1,8017.0,8057.0,False,False,8017.0,8057.0,False,False,-1.0,-41.0,-1.0,-41.0,-40.0
+risperidone,735979,cerebrovascular accident,10008190,2005Q2,8021,FDA Boxed Warning: Increased mortality and stroke in elderly with dementia,1,8016.0,,True,False,8016.0,,True,False,5.0,,5.0,,
+haloperidol,766529,electrocardiogram qt prolonged,10014387,2007Q3,8030,FDA DSC: QT prolongation and torsades de pointes,1,8018.0,,True,False,8018.0,,True,False,12.0,,12.0,,
+tramadol,1103314,respiratory depression,10038678,2017Q2,8069,FDA Restriction: Respiratory depression in ultrarapid CYP2D6 metabolizers,1,8019.0,,True,False,8019.0,,True,False,50.0,,50.0,,
+codeine,1201620,respiratory depression,10038678,2013Q1,8052,FDA Boxed Warning: Fatal respiratory depression post-adenotonsillectomy,1,8048.0,,True,False,8048.0,,True,False,4.0,,4.0,,
+oxycodone,1124957,respiratory depression,10038678,2016Q3,8066,FDA Boxed Warning: Serious respiratory depression and addiction,1,8016.0,,True,False,8016.0,,True,False,50.0,,50.0,,
+fentanyl,1154029,respiratory arrest,10038669,2005Q3,8022,FDA Public Health Alert: Transdermal fentanyl fatal overdose,1,8016.0,,True,False,8016.0,,True,False,6.0,,6.0,,
+methadone,1103640,electrocardiogram qt prolonged,10014387,2006Q4,8027,FDA Boxed Warning: QT prolongation and cardiac arrest,1,8016.0,,True,False,8016.0,,True,False,11.0,,11.0,,
+canagliflozin,43526465,amputation,S:amputation,2017Q2,8069,FDA Boxed Warning: Increased risk of leg and foot amputations,1,8065.0,8070.0,True,False,8065.0,8070.0,True,False,4.0,-1.0,4.0,-1.0,-5.0
+canagliflozin,43526465,diabetic ketoacidosis,10012671,2015Q2,8061,FDA DSC: Euglycemic diabetic ketoacidosis,1,8054.0,8064.0,True,False,8054.0,8064.0,True,False,7.0,-3.0,7.0,-3.0,-10.0
+canagliflozin,43526465,fracture,10017076,2015Q3,8062,FDA DSC: Increased risk of bone fractures and reduced BMD,1,,,False,False,,,False,False,,,,,
+dapagliflozin,44785829,acute kidney injury,10069339,2016Q2,8065,FDA DSC: Acute kidney injury and renal impairment,1,8062.0,,True,False,8062.0,,True,False,3.0,,3.0,,
+dapagliflozin,44785829,diabetic ketoacidosis,10012671,2015Q2,8061,FDA DSC: Diabetic ketoacidosis,1,8057.0,,True,False,8057.0,,True,False,4.0,,4.0,,
+dapagliflozin,44785829,necrotising fasciitis,10028885,2018Q3,8074,FDA DSC: Necrotizing fasciitis of the perineum (Fournier's gangrene),1,8062.0,,True,False,8062.0,,True,False,12.0,,12.0,,
+empagliflozin,45774751,necrotising fasciitis,10028885,2018Q3,8074,FDA DSC: Fournier's gangrene perineal infection,1,8070.0,,True,False,8070.0,,True,False,4.0,,4.0,,
+empagliflozin,45774751,diabetic ketoacidosis,10012671,2015Q2,8061,FDA DSC: Diabetic ketoacidosis,1,8060.0,8070.0,True,False,8060.0,8070.0,True,False,1.0,-9.0,1.0,-9.0,-10.0
+sitagliptin,1580747,pancreatitis acute,10033647,2009Q3,8038,FDA DSC: Acute pancreatitis including hemorrhagic/necrotizing,1,8039.0,,False,False,8039.0,,False,False,-1.0,,-1.0,,
+sitagliptin,1580747,arthralgia,10003239,2015Q3,8062,FDA DSC: Severe and disabling joint pain,1,,8052.0,False,True,8052.0,,True,False,,10.0,10.0,,
+saxagliptin,40166035,cardiac failure,10007554,2016Q2,8065,FDA Safety Alert: Increased risk of heart failure hospitalization,1,8062.0,,True,False,8062.0,,True,False,3.0,,3.0,,
+saxagliptin,40166035,pancreatitis acute,10033647,2013Q1,8052,FDA DSC: Acute pancreatitis,1,8040.0,,True,False,8040.0,,True,False,12.0,,12.0,,
+alogliptin,43013884,cardiac failure,10007554,2016Q2,8065,FDA Safety Alert: Heart failure risk,1,8055.0,,True,False,8055.0,,True,False,10.0,,10.0,,
+exenatide,1583722,pancreatitis acute,10033647,2007Q4,8031,FDA Alert: Acute pancreatitis and renal impairment,1,8022.0,8063.0,True,False,8022.0,8063.0,True,False,9.0,-32.0,9.0,-32.0,-41.0
+exenatide,1583722,acute kidney injury,10069339,2009Q4,8039,FDA DSC: Altered kidney function and acute renal failure,1,,,False,False,,,False,False,,,,,
+liraglutide,40170911,thyroid cancer,10066474,2010Q1,8040,FDA Boxed Warning: Medullary thyroid carcinoma and C-cell tumors,1,8045.0,,False,False,8045.0,,False,False,-5.0,,-5.0,,
+metformin,1503297,lactic acidosis,10023676,2016Q2,8065,FDA DSC: Revised warnings for lactic acidosis in CKD,1,8016.0,8063.0,True,True,8016.0,8063.0,True,True,49.0,2.0,49.0,2.0,-47.0
+denosumab,40222444,osteonecrosis of jaw,10064658,2012Q3,8050,FDA Warning: Severe hypocalcemia and osteonecrosis of jaw,1,8041.0,,True,False,8041.0,,True,False,9.0,,9.0,,
+denosumab,40222444,hypocalcaemia,10020947,2024Q1,8096,FDA Boxed Warning: Severe hypocalcemia in advanced chronic kidney disease,1,8042.0,,True,False,8042.0,,True,False,54.0,,54.0,,
+alendronate,1557272,osteonecrosis of jaw,10064658,2010Q4,8043,FDA DSC: Osteonecrosis of the jaw,1,8041.0,,True,False,8041.0,,True,False,2.0,,2.0,,
+alendronate,1557272,femur fracture,10016454,2010Q4,8043,FDA DSC: Atypical subtrochanteric and diaphyseal femoral fractures,1,8016.0,,True,False,8016.0,,True,False,27.0,,27.0,,
+zoledronic acid,1524674,acute kidney injury,10069339,2011Q3,8046,FDA DSC: Acute renal impairment and renal failure,1,8016.0,,True,False,8016.0,,True,False,30.0,,30.0,,
+zoledronic acid,1524674,osteonecrosis of jaw,10064658,2010Q4,8043,FDA DSC: Osteonecrosis of jaw,1,8041.0,8064.0,True,False,8041.0,8064.0,True,False,2.0,-21.0,2.0,-21.0,-23.0
+febuxostat,19017742,cardiac death,10049993,2019Q1,8076,FDA Boxed Warning: Increased risk of cardiovascular death,1,,,False,False,,,False,False,,,,,
+lorcaserin,42873635,malignant neoplasm of renal pelvis,10026426,2020Q1,8080,FDA Request for Withdrawal: Potential increased risk of cancer,1,,,False,False,,,False,False,,,,,
+sibutramine,739363,myocardial infarction,10028596,2010Q4,8043,FDA Withdrawal: SCOUT trial showed increased risk of stroke/MI,1,8016.0,,True,False,8016.0,,True,False,27.0,,27.0,,
+ciprofloxacin,1797513,tendon rupture,10043248,2008Q3,8034,FDA Boxed Warning: Tendonitis and tendon rupture,1,8017.0,8051.0,True,False,8017.0,8051.0,True,False,17.0,-17.0,17.0,-17.0,-34.0
+ciprofloxacin,1797513,hiv peripheral neuropathy,S:hiv peripheral neuropathy,2013Q3,8054,FDA DSC: Serious peripheral neuropathy risk,1,,8064.0,False,False,8064.0,,False,False,,-10.0,-10.0,,
+ciprofloxacin,1797513,aortic aneurysm,10002882,2018Q4,8075,FDA DSC: Increased risk of aortic aneurysm or dissection,1,8025.0,,True,False,8025.0,,True,False,50.0,,50.0,,
+ciprofloxacin,1797513,hypoglycaemia,10020993,2018Q3,8074,FDA DSC: Significant hypoglycemia and psychiatric adverse reactions,1,8024.0,,True,False,8024.0,,True,False,50.0,,50.0,,
+levofloxacin,1742253,tendon rupture,10043248,2008Q3,8034,FDA Boxed Warning: Tendon rupture,1,8016.0,8038.0,True,False,8016.0,8038.0,True,False,18.0,-4.0,18.0,-4.0,-22.0
+levofloxacin,1742253,hiv peripheral neuropathy,S:hiv peripheral neuropathy,2013Q3,8054,FDA DSC: Peripheral neuropathy,1,,8065.0,False,False,8065.0,,False,False,,-11.0,-11.0,,
+levofloxacin,1742253,hypoglycaemic coma,10021000,2018Q3,8074,FDA DSC: Hypoglycemic coma risk,1,8041.0,,True,False,8041.0,,True,False,33.0,,33.0,,
+moxifloxacin,1716903,tendon rupture,10043248,2008Q3,8034,FDA Boxed Warning: Tendon rupture,1,8016.0,,True,False,8016.0,,True,False,18.0,,18.0,,
+moxifloxacin,1716903,electrocardiogram qt prolonged,10014387,2018Q3,8074,FDA Warning: QT interval prolongation,1,8016.0,8040.0,True,True,8016.0,8040.0,True,True,58.0,34.0,58.0,34.0,-24.0
+azithromycin,1734104,electrocardiogram qt prolonged,10014387,2013Q1,8052,FDA DSC: Potential fatal abnormal heart rhythms,1,8019.0,8064.0,True,False,8019.0,8064.0,True,False,33.0,-12.0,33.0,-12.0,-45.0
+azithromycin,1734104,torsade de pointes,10044066,2013Q1,8052,FDA DSC: Torsades de pointes,1,8021.0,,True,False,8021.0,,True,False,31.0,,31.0,,
+clarithromycin,1750500,coronary artery disease,10011078,2018Q1,8072,FDA DSC: Potential increased risk of heart problems/death,1,,,False,False,,,False,False,,,,,
+telithromycin,1702911,acute hepatic failure,10000804,2007Q1,8028,FDA Boxed Warning: Severe liver injury and acute hepatic failure,1,8035.0,,False,False,8035.0,,False,False,-7.0,,-7.0,,
+ketoconazole,985708,acute hepatic failure,10000804,2013Q3,8054,FDA DSC: Severe liver injury and adrenal problems,1,8064.0,,False,False,8064.0,,False,False,-10.0,,-10.0,,
+ketoconazole,985708,hepatotoxicity,10019851,2013Q3,8054,FDA DSC: Liver toxicity restriction,1,8040.0,,True,False,8040.0,,True,False,14.0,,14.0,,
+terbinafine,1741309,hepatic failure,10019663,2005Q2,8021,FDA Warning: Hepatic failure in patients with or without pre-existing disease,1,8028.0,,False,False,8028.0,,False,False,-7.0,,-7.0,,
+tigecycline,1742432,death,10011906,2010Q3,8042,FDA Boxed Warning: Increased mortality risk across trials,1,8028.0,,True,False,8028.0,,True,False,14.0,,14.0,,
+cefepime,1748975,encephalopathy,10014625,2012Q2,8049,FDA DSC: Neurotoxicity and nonconvulsive status epilepticus,1,8016.0,,True,False,8016.0,,True,False,33.0,,33.0,,
+daptomycin,1786617,eosinophilic pneumonia,10014962,2010Q3,8042,FDA DSC: Potential serious eosinophilic pneumonia,1,8029.0,,True,False,8029.0,,True,False,13.0,,13.0,,
+linezolid,1736887,serotonin syndrome,10040108,2011Q3,8046,FDA DSC: Serious CNS toxicity and serotonin syndrome,1,8016.0,,True,False,8016.0,,True,False,30.0,,30.0,,
+adalimumab,1119119,demyelination,10012305,2008Q3,8034,FDA Warning: Central nervous system demyelinating disease,1,8019.0,,True,False,8019.0,,True,False,15.0,,15.0,,
+adalimumab,1119119,histoplasmosis,10020141,2008Q4,8035,FDA Boxed Warning: Invasive fungal infections,1,8021.0,,True,False,8021.0,,True,False,14.0,,14.0,,
+adalimumab,1119119,tuberculosis,10044755,2006Q2,8025,FDA Boxed Warning: Serious opportunistic infections / TB,1,8016.0,,True,False,8016.0,,True,False,9.0,,9.0,,
+adalimumab,1119119,malignant lymphoma unclassifiable high grade,S:malignant lymphoma unclassifiable high grade,2009Q3,8038,FDA Boxed Warning: Lymphoma and other malignancies in children/adolescents,1,,8066.0,False,False,8066.0,,False,False,,-28.0,-28.0,,
+infliximab,937368,tuberculosis,10044755,2006Q2,8025,FDA Boxed Warning: Serious infections and tuberculosis,1,8016.0,,True,False,8016.0,,True,False,9.0,,9.0,,
+infliximab,937368,hepatosplenic t-cell lymphoma,10066957,2011Q2,8045,FDA DSC: Fatal HSTCL in young patients,1,8032.0,,True,False,8032.0,,True,False,13.0,,13.0,,
+etanercept,1151789,tuberculosis,10044755,2006Q2,8025,FDA Boxed Warning: Serious infections,1,8019.0,,True,False,8019.0,,True,False,6.0,,6.0,,
+etanercept,1151789,demyelination,10012305,2008Q3,8034,FDA Warning: Central nervous system demyelinating disease,1,8016.0,,True,False,8016.0,,True,False,18.0,,18.0,,
+tofacitinib,42904205,pulmonary embolism,10037377,2019Q3,8078,FDA Boxed Warning: Increased risk of blood clots in lungs and death,1,,,False,False,,,False,False,,,,,
+tofacitinib,42904205,myocardial infarction,10028596,2021Q3,8086,"FDA Boxed Warning: MACE, malignancy, thrombosis",1,,,False,False,,,False,False,,,,,
+tofacitinib,42904205,malignant neoplasm of renal pelvis,10026426,2021Q3,8086,FDA Boxed Warning: Lymphoma and lung cancer,1,,,False,False,,,False,False,,,,,
+baricitinib,1510627,thrombosis,10043607,2021Q3,8086,FDA Boxed Warning: Venous thromboembolism and MACE,1,8086.0,,True,False,8086.0,,True,False,0.0,,0.0,,
+upadacitinib,1361580,thrombosis,10043607,2021Q3,8086,FDA Boxed Warning: Thrombosis and cardiovascular death,1,8079.0,,True,False,8079.0,,True,False,7.0,,7.0,,
+fingolimod,40226579,progressive multifocal leukoencephalopathy,10036807,2015Q3,8062,FDA DSC: Definite PML risk identified,1,8050.0,,True,False,8050.0,,True,False,12.0,,12.0,,
+fingolimod,40226579,bradycardia,10006093,2012Q2,8049,FDA DSC: Severe bradycardia and atrioventricular block,1,8045.0,,True,False,8045.0,,True,False,4.0,,4.0,,
+natalizumab,735843,progressive multifocal leukoencephalopathy,10036807,2006Q2,8025,FDA Boxed Warning: PML re-introduction with TOUCH REMS,1,8021.0,8053.0,True,False,8021.0,8053.0,True,False,4.0,-28.0,4.0,-28.0,-32.0
+dimethyl fumarate,43526424,progressive multifocal leukoencephalopathy,10036807,2014Q4,8059,FDA DSC: PML case with profound lymphopenia,1,8098.0,8065.0,False,False,8065.0,8098.0,False,False,-39.0,-6.0,-6.0,-39.0,33.0
+bevacizumab,1397141,gastrointestinal perforation,10018001,2006Q4,8027,FDA Boxed Warning: Gastrointestinal perforation,1,8017.0,,True,False,8017.0,,True,False,10.0,,10.0,,
+bevacizumab,1397141,haemorrhage,10055798,2006Q4,8027,FDA Boxed Warning: Severe hemoptysis and hemorrhage,1,8063.0,8055.0,False,False,8055.0,8063.0,False,False,-36.0,-28.0,-28.0,-36.0,8.0
+sunitinib,1336539,cardiac failure,10007554,2010Q2,8041,FDA Warning: Left ventricular dysfunction and heart failure,1,8033.0,,True,False,8033.0,,True,False,8.0,,8.0,,
+sunitinib,1336539,hepatic failure,10019663,2010Q2,8041,FDA Boxed Warning: Severe hepatotoxicity and liver failure,1,8025.0,,True,False,8025.0,,True,False,16.0,,16.0,,
+sorafenib,1363387,myocardial infarction,10028596,2007Q1,8028,FDA Warning: Cardiac ischemia and infarction,1,,,False,False,,,False,False,,,,,
+lapatinib,1359548,hepatotoxicity,10019851,2008Q3,8034,FDA Boxed Warning: Severe hepatotoxicity,1,8031.0,,True,False,8031.0,,True,False,3.0,,3.0,,
+lapatinib,1359548,electrocardiogram qt prolonged,10014387,2008Q3,8034,FDA Warning: QT interval prolongation,1,,,False,False,,,False,False,,,,,
+regorafenib,42903460,hepatic failure,10019663,2012Q3,8050,FDA Boxed Warning: Severe and fatal liver injury,1,8053.0,,False,False,8053.0,,False,False,-3.0,,-3.0,,
+pembrolizumab,45775965,pneumonitis,10035742,2016Q1,8064,FDA Warning: Immune-mediated pneumonitis,1,8059.0,,True,False,8059.0,,True,False,5.0,,5.0,,
+pembrolizumab,45775965,colitis,10009887,2016Q1,8064,FDA Warning: Immune-mediated colitis,1,8059.0,,True,False,8059.0,,True,False,5.0,,5.0,,
+pembrolizumab,45775965,hepatitis,10019717,2016Q1,8064,FDA Warning: Immune-mediated hepatitis,1,8059.0,,True,False,8059.0,,True,False,5.0,,5.0,,
+nivolumab,45892628,pneumonitis,10035742,2016Q4,8067,FDA Warning: Immune-mediated pneumonitis,1,8054.0,,True,False,8054.0,,True,False,13.0,,13.0,,
+nivolumab,45892628,myocarditis,10028606,2016Q4,8067,FDA DSC: Fatal immune-mediated myocarditis,1,8062.0,,True,False,8062.0,,True,False,5.0,,5.0,,
+ipilimumab,40238188,enterocolitis,10014893,2011Q1,8044,FDA Boxed Warning: Fatal immune-mediated enterocolitis,1,8048.0,,False,False,8048.0,,False,False,-4.0,,-4.0,,
+ipilimumab,40238188,hypophysitis,10062767,2011Q1,8044,FDA Boxed Warning: Immune-mediated endocrinopathies,1,8045.0,,False,False,8045.0,,False,False,-1.0,,-1.0,,
+lenalidomide,19026972,deep vein thrombosis,10051055,2006Q1,8024,FDA Boxed Warning: Venous thromboembolism / DVT,1,8026.0,,False,False,8026.0,,False,False,-2.0,,-2.0,,
+lenalidomide,19026972,pulmonary embolism,10037377,2006Q1,8024,FDA Boxed Warning: Fatal pulmonary embolism,1,8024.0,,True,False,8024.0,,True,False,0.0,,0.0,,
+thalidomide,19137042,deep vein thrombosis,10051055,2006Q2,8025,FDA Boxed Warning: Venous thromboembolism,1,8016.0,,True,False,8016.0,,True,False,9.0,,9.0,,
+pomalidomide,43014237,deep vein thrombosis,10051055,2013Q1,8052,FDA Boxed Warning: Venous thromboembolism,1,8072.0,,False,False,8072.0,,False,False,-20.0,,-20.0,,
+bortezomib,1336825,hiv peripheral neuropathy,S:hiv peripheral neuropathy,2008Q2,8033,FDA Warning: Severe peripheral sensory neuropathy,1,,,False,False,,,False,False,,,,,
+ponatinib,43013182,arterial thrombosis,10003178,2013Q4,8055,FDA DSC: Vascular occlusions and severe arterial thrombosis,1,8057.0,,False,False,8057.0,,False,False,-2.0,,-2.0,,
+omeprazole,923645,clostridium difficile colitis,10009657,2012Q1,8048,FDA DSC: Clostridium difficile-associated diarrhea (CDAD),1,8038.0,,True,False,8038.0,,True,False,10.0,,10.0,,
+omeprazole,923645,hypomagnesaemia,10021027,2011Q1,8044,FDA DSC: Low serum magnesium levels with prolonged use,1,8027.0,,True,False,8027.0,,True,False,17.0,,17.0,,
+omeprazole,923645,tubulointerstitial nephritis,10048302,2014Q4,8059,FDA DSC: Acute interstitial nephritis,1,8017.0,,True,False,8017.0,,True,False,42.0,,42.0,,
+esomeprazole,904453,fracture,10017076,2010Q2,8041,"FDA DSC: Increased risk of hip, wrist, and spine fractures",1,8049.0,,False,False,8049.0,,False,False,-8.0,,-8.0,,
+pantoprazole,948078,tubulointerstitial nephritis,10048302,2014Q4,8059,FDA DSC: Acute interstitial nephritis,1,8019.0,,True,False,8019.0,,True,False,40.0,,40.0,,
+metoclopramide,906780,tardive dyskinesia,10043118,2009Q1,8036,FDA Boxed Warning: Chronic use causes tardive dyskinesia,1,8016.0,,True,False,8016.0,,True,False,20.0,,20.0,,
+isotretinoin,984232,congenital anomaly,10010356,2005Q4,8023,FDA Boxed Warning: Severe birth defects (iPLEDGE REMS),1,8016.0,,True,False,8016.0,,True,False,7.0,,7.0,,
+finasteride,996416,prostate cancer,10060862,2011Q2,8045,FDA DSC: High-grade prostate cancer risk,1,8017.0,,True,False,8017.0,,True,False,28.0,,28.0,,
+drospirenone,1512674,venous thrombosis,10047249,2012Q2,8049,FDA DSC: Higher blood clot risk than older progestins,1,8032.0,,True,False,8032.0,,True,False,17.0,,17.0,,
+medroxyprogesterone,1500211,bone density decreased,10049470,2004Q4,8019,FDA Boxed Warning: Significant loss of bone mineral density,1,8023.0,8036.0,False,False,8023.0,8036.0,False,False,-4.0,-17.0,-4.0,-17.0,-13.0
+hydrochlorothiazide,974166,squamous cell carcinoma of skin,10041834,2020Q3,8082,FDA Safety Alert: Small risk of non-melanoma skin cancer,1,8075.0,,True,False,8075.0,,True,False,7.0,,7.0,,
+sildenafil,1316262,optic neuropathy,10061323,2005Q3,8022,FDA Warning: Non-arteritic anterior ischemic optic neuropathy,1,8022.0,,True,False,8022.0,,True,False,0.0,,0.0,,
+tadalafil,1336926,sudden hearing loss,10061373,2007Q4,8031,FDA Warning: Sudden decrease or loss of hearing,1,8027.0,,True,False,8027.0,,True,False,4.0,,4.0,,
+valproate,745466,hepatotoxicity,10019851,2006Q1,8024,FDA Boxed Warning: Fatal hepatic failure,1,8025.0,,False,False,8025.0,,False,False,-1.0,,-1.0,,
+amiodarone,1309944,pulmonary toxicity,10061924,2005Q1,8020,FDA Boxed Warning: Fatal pulmonary toxicity,1,8016.0,,True,False,8016.0,,True,False,4.0,,4.0,,
+amiodarone,1309944,hepatotoxicity,10019851,2005Q1,8020,FDA Boxed Warning: Severe liver injury,1,8017.0,,True,False,8017.0,,True,False,3.0,,3.0,,

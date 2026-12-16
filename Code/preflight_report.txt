@@ -1,0 +1,85 @@
+FAERS L2 preflight check
+
+== 1. Python environment ==
+[INFO] python 3.14.6 | C:\Work\College\DDA 3\Code\.DDA3\Scripts\python.exe
+[PASS] running inside the .DDA3 virtual environment
+[PASS] duckdb 1.5.6
+[PASS] pandas 3.0.6
+[PASS] rapidfuzz 3.14.6
+[PASS] requests 2.34.2
+[PASS] beautifulsoup4 4.15.0
+[PASS] tqdm 4.70.1
+[PASS] openpyxl 3.1.5
+[PASS] lxml 6.1.3
+
+== 2. DuckDB can read FAERS-style files on this machine ==
+[PASS] latin-1 + '$' delimiter + ragged rows + parquet/ZSTD (path with spaces ok: yes) -> 4 rows
+
+== 3. Folder layout, scripts and machine ==
+[INFO] project folder (FAERS_HOME / current directory): C:\Work\College\DDA 3\Code
+[INFO] scripts folder: C:\Work\College\DDA 3\Code\Scripts
+[PASS] Norm\ found in the project folder
+[PASS] all 14 script files present
+[PASS] script versions look current (ADReCS loader, as-of dedup, THER/INDI aliases present)
+[PASS] .gitignore covers data folders
+[PASS] free disk space on this drive: 112 GB (rough need: 60+ GB for raw files, parquet, database and panel -- an estimate)
+[PASS] RAM: 15.4 GB. If a step runs out of memory set  $env:FAERS_MEM="7GB"  (about half of RAM)
+[INFO] FAERS_* environment variables set: none (defaults: roles=PS, min a=3, strata=all,sex,age,region)
+
+== 4. Athena vocabulary files (Norm\) ==
+[PASS] CONCEPT.csv  349 MB  tab-delimited header ok
+[PASS] CONCEPT_SYNONYM.csv  9 MB  tab-delimited header ok
+[PASS] CONCEPT_RELATIONSHIP.csv  1202 MB  tab-delimited header ok
+[PASS] CONCEPT_ANCESTOR.csv  626 MB  tab-delimited header ok
+[PASS] VOCABULARY.csv  0 MB  tab-delimited header ok
+[PASS] VOCABULARY.csv lists RxNorm: True
+[PASS] VOCABULARY.csv lists RxNorm Extension: True
+[INFO] VOCABULARY.csv lists MedDRA: False  (41 vocabularies in total)
+[PASS] CONCEPT.csv: 2,703,448 lines in file, 2,703,448 rows parsed (difference 0)
+[PASS] valid RxNorm Ingredient concepts: 14,610
+[PASS] valid RxNorm Brand Name concepts: 11,807 (needed for brand -> ingredient)
+[PASS] valid RxNorm 'Branded ...' concepts: 75,749
+[INFO] MedDRA PT concepts in CONCEPT.csv: 0  (none -> the pipeline will use the ADReCS file instead)
+[INFO] RxNorm/MedDRA concept classes found: {'RxNorm/Brand Name': 11807, 'RxNorm/Branded Dose Group': 20110, 'RxNorm/Branded Drug': 20802, 'RxNorm/Branded Drug Comp': 19340, 'RxNorm/Branded Drug Form': 14500, 'RxNorm/Branded Pack': 997, 'RxNorm/Clinical Dose Group': 16371, 'RxNorm/Clinical Drug': 36044, 'RxNorm/Clinical Drug Comp': 28192, 'RxNorm/Clinical Drug Form': 15107, 'RxNorm/Clinical Pack': 908, 'RxNorm/Dose Form': 191, 'RxNorm/Dose Form Group': 47, 'RxNorm/Ingredient': 14610, 'RxNorm/Multiple Ingredients': 4505, 'RxNorm/Precise Ingredient': 3621, 'RxNorm/Quant Branded Drug': 2978, 'RxNorm/Quant Clinical Drug': 3724, 'RxNorm Extension/Brand Name': 72659, 'RxNorm Extension/Branded Drug': 173144, 'RxNorm Extension/Branded Drug Box': 214546, 'RxNorm Extension/Branded Drug Comp': 145698, 'RxNorm Extension/Branded Drug Form': 117744, 'RxNorm Extension/Branded Pack': 1639, 'RxNorm Extension/Branded Pack Box': 675, 'RxNorm Extension/Clinical Drug': 78911, 'RxNorm Extension/Clinical Drug Box': 114988, 'RxNorm Extension/Clinical Drug Comp': 66472, 'RxNorm Extension/Clinical Drug Form': 35300, 'RxNorm Extension/Clinical Pack': 1354, 'RxNorm Extension/Clinical Pack Box': 496, 'RxNorm Extension/Dose Form': 30, 'RxNorm Extension/Ingredient': 18343, 'RxNorm Extension/Marketed Product': 560525, 'RxNorm Extension/Quant Branded Box': 85287, 'RxNorm Extension/Quant Branded Drug': 96710, 'RxNorm Extension/Quant Clinical Box': 73151, 'RxNorm Extension/Quant Clinical Drug': 80610, 'RxNorm Extension/Supplier': 6184}
+[PASS] CONCEPT_SYNONYM.csv rows: 122,698; top language ids: [('4180186', 104660), ('4181524', 8851), ('4182948', 5361)] (English = 4180186)
+[PASS] CONCEPT_RELATIONSHIP.csv first 100k rows parse as numeric ids: 100000/100000 ok
+[PASS] CONCEPT_ANCESTOR.csv first 100k rows parse as numeric ids: 100000/100000 ok
+[INFO] relationship ids linking Brand Name -> Branded Drug*: [('Brand name of', 720056)]
+[PASS] brand names that resolve to an ingredient: 82,738 of 84,466 (98%)
+[FAIL] check_athena crashed: ParserException: Parser Error: syntax error at or near "name"
+
+LINE 2: ...       (select try_cast(concept_id as bigint) id, concept_name name from read_csv('C:/Work/College/DDA 3/Code/Norm/CONCEPT...
+                                                                          ^
+
+== 5. ADReCS file (MedDRA-derived hierarchy) ==
+[INFO] files in Norm\adrecs\: ['ADR_ontology_v3.3.xlsx']
+[PASS] usable table: ADR_ontology_v3.3.xlsx, sheet 'Sheet 1', 15,317 rows, columns ['adrecs_id', 'adr_id', 'adr_term', 'adr_synonyms', 'meddra_code']
+[PASS] ADRECS_ID looks like a dotted path in 100.00% of rows
+[INFO] rows per level (1=SOC 2=HLGT 3=HLT 4=PT): {1: 27, 2: 348, 3: 1532, 4: 13410}
+[PASS] level counts in the expected MedDRA-like ranges
+[PASS] SOC ids are zero-padded text ('01', not 1): 100%
+[PASS] duplicate ADRECS_ID values: 0
+[PASS] MEDDRA_CODE is an 8-digit number in 100.0% of rows; with a '.0' suffix: 0
+[INFO] PT rows: 13,410 | distinct PT codes: 8,232 | PTs placed under more than one HLT: 5,178 extra rows
+[INFO] synonym cells containing each separator: {"';'": 3, "'|'": 10691, "'\\n'": 0, "','": 4503}
+[INFO] raw ADR_SYNONYMS sample 1: 'Exaggerated hypoprothrombinaemia | Hypoprothrombinaemia | Hypoprothrombinemia | Exaggerated hypoprothrombinemia | Prothrombinopenia | Prothrombinopaenia | Hypoprothrombinemias | Prothrombin Deficiency | Deficiencies, Pro'
+[INFO] raw ADR_SYNONYMS sample 2: 'Acquired haemophilia | Acquired hemophilia | Acquired hemophilia with anti FVIII, XI, or XIII | Acquired haemophilia with anti FVIII, XI, or XIII | Acquired haemophilia B with anti factor IX | Acquired haemophilia A with'
+[INFO] raw ADR_SYNONYMS sample 3: 'Afibrinogenemia | Deficiency factor I | Factor I deficiency | Afibrinogenaemia | Congenital hypofibrinogenaemia | Congenital hypofibrinogenemia | Afibrinogenemias | Congenital Afibrinogenemia | Afibrinogenemia, Congenita'
+[INFO] raw ADR_SYNONYMS sample 4: "Acquired Von Willebrand's disease"
+[PASS] coverage probe: 58 of 60 very common FAERS reaction names found (58 as PT, 0 via synonym) = 97%
+[INFO] probe names NOT found: ['off label use', 'product use issue']
+[INFO] the probe is only a rough guide; the real coverage is printed by faersReactionNormalize.py and faers_qc.py
+
+== 6. FDA website (downloader link parsing) ==
+[PASS] found 90 quarterly files: 2004Q1 .. 2026Q2 (legacy AERS 35, FAERS 55)
+[PASS] quarters missing from the FDA list between first and last: none
+[INFO] sample links: https://fis.fda.gov/content/Exports/aers_ascii_2004q1.zip | https://fis.fda.gov/content/Exports/faers_ascii_2026q2.zip
+[PASS] newest zip reachable: HTTP 200, size ? MB
+
+== 7. What already exists on disk (information only) ==
+[INFO] downloaded quarters (markers in FAERSdata\): 0
+[INFO] database FAERSdb\faers.duckdb: not created yet
+
+== SUMMARY ==
+PASS 41 | WARN 0 | FAIL 1
+NOT READY: fix every [FAIL] line first, then rerun this check.

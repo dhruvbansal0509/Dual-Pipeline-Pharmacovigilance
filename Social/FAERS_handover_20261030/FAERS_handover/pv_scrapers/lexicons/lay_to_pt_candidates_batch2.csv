@@ -1,0 +1,172 @@
+lay_term,pt,category,source,needs_review
+cant sit still,akathisia,neuro,llm_draft,1
+inner restlessness,akathisia,ambiguous,llm_draft,1
+uncontrolled movements,dyskinesia,neuro,llm_draft,1
+involuntary movements,dyskinesia,neuro,llm_draft,1
+tardive dyskinesia,tardive dyskinesia,neuro,llm_draft,1
+muscle rigidity,muscle rigidity,neuro,llm_draft,1
+rigid muscles,muscle rigidity,neuro,llm_draft,1
+bradykinesia,bradykinesia,neuro,llm_draft,1
+slow movements,bradykinesia,ambiguous,llm_draft,1
+parkinsons like symptoms,parkinsonism,neuro,llm_draft,1
+dystonia,dystonia,neuro,llm_draft,1
+dystonic reaction,dystonia,neuro,llm_draft,1
+neuroleptic malignant syndrome,neuroleptic malignant syndrome,neuro,llm_draft,1
+tics,tic,neuro,llm_draft,1
+facial tics,tic,neuro,llm_draft,1
+teeth grinding,bruxism,neuro,llm_draft,1
+grinding my teeth,bruxism,neuro,llm_draft,1
+drooling,salivary hypersecretion,gi,llm_draft,1
+excessive drooling,salivary hypersecretion,gi,llm_draft,1
+hypersalivation,salivary hypersecretion,gi,llm_draft,1
+bowel obstruction,intestinal obstruction,gi,llm_draft,1
+galactorrhea,galactorrhoea,repro_sexual,llm_draft,1
+galactorrhoea,galactorrhoea,repro_sexual,llm_draft,1
+milk leaking from breasts,galactorrhoea,repro_sexual,llm_draft,1
+raised prolactin,blood prolactin increased,repro_sexual,llm_draft,1
+qt prolongation,electrocardiogram qt prolonged,cardio,llm_draft,1
+long qt,electrocardiogram qt prolonged,cardio,llm_draft,1
+arrhythmia,arrhythmia,cardio,llm_draft,1
+abnormal heart rhythm,arrhythmia,cardio,llm_draft,1
+myocarditis,myocarditis,cardio,llm_draft,1
+agranulocytosis,agranulocytosis,general,llm_draft,1
+low neutrophils,neutropenia,general,llm_draft,1
+low white blood cells,white blood cell count decreased,general,llm_draft,1
+built up tolerance,drug tolerance,psych,llm_draft,1
+benzo withdrawal,drug withdrawal syndrome,psych,llm_draft,1
+opioid withdrawal,drug withdrawal syndrome,psych,llm_draft,1
+disinhibition,disinhibition,psych,llm_draft,1
+fell over,fall,general,llm_draft,1
+falling over,fall,general,llm_draft,1
+poor coordination,coordination abnormal,neuro,llm_draft,1
+clumsy,coordination abnormal,neuro,llm_draft,1
+amnesia,amnesia,neuro,llm_draft,1
+memory gaps,amnesia,neuro,llm_draft,1
+cant remember what happened,amnesia,neuro,llm_draft,1
+daytime drowsiness,somnolence,sleep,llm_draft,1
+next day drowsiness,somnolence,sleep,llm_draft,1
+vivid nightmares,nightmare,sleep,llm_draft,1
+bitter taste,dysgeusia,gi,llm_draft,1
+lactic acidosis,lactic acidosis,metabolic,llm_draft,1
+hypoglycemia,hypoglycaemia,metabolic,llm_draft,1
+hypoglycaemic episode,hypoglycaemia,metabolic,llm_draft,1
+low blood glucose,hypoglycaemia,metabolic,llm_draft,1
+hyperglycemia,hyperglycaemia,metabolic,llm_draft,1
+high blood glucose,hyperglycaemia,metabolic,llm_draft,1
+diabetic ketoacidosis,diabetic ketoacidosis,metabolic,llm_draft,1
+dka,diabetic ketoacidosis,metabolic,llm_draft,1
+sugar in urine,glycosuria,metabolic,llm_draft,1
+neuropathy,neuropathy peripheral,neuro,llm_draft,1
+acute kidney injury,acute kidney injury,hepatic_renal,llm_draft,1
+kidney damage,renal impairment,hepatic_renal,llm_draft,1
+kidney problems,renal impairment,hepatic_renal,llm_draft,1
+injection site pain,injection site pain,general,llm_draft,1
+sore injection site,injection site pain,general,llm_draft,1
+injection site bruising,injection site bruising,general,llm_draft,1
+bruising at injection site,injection site bruising,general,llm_draft,1
+injection site reaction,injection site reaction,general,llm_draft,1
+injection site redness,injection site erythema,general,llm_draft,1
+redness at injection site,injection site erythema,general,llm_draft,1
+injection site swelling,injection site swelling,general,llm_draft,1
+injection site itching,injection site pruritus,general,llm_draft,1
+lump at injection site,injection site mass,general,llm_draft,1
+hardness at injection site,injection site induration,general,llm_draft,1
+injection site rash,injection site rash,general,llm_draft,1
+injection site bleeding,injection site haemorrhage,general,llm_draft,1
+lipohypertrophy,lipohypertrophy,skin,llm_draft,1
+fatty lumps from injections,lipohypertrophy,skin,llm_draft,1
+gallstones,cholelithiasis,gi,llm_draft,1
+gallbladder problems,gallbladder disorder,gi,llm_draft,1
+gastroparesis,gastroparesis,gi,llm_draft,1
+slow stomach emptying,gastroparesis,gi,llm_draft,1
+feeling full quickly,early satiety,gi,llm_draft,1
+inflamed pancreas,pancreatitis,gi,llm_draft,1
+urine infection,urinary tract infection,urinary,llm_draft,1
+gastritis,gastritis,gi,llm_draft,1
+inflamed stomach lining,gastritis,gi,llm_draft,1
+peptic ulcer,peptic ulcer,gi,llm_draft,1
+perforated ulcer,gastrointestinal perforation,gi,llm_draft,1
+vomiting blood,haematemesis,gi,llm_draft,1
+blood in vomit,haematemesis,gi,llm_draft,1
+melena,melaena,gi,llm_draft,1
+coughing up blood,haemoptysis,respiratory,llm_draft,1
+bronchospasm,bronchospasm,respiratory,llm_draft,1
+puffy eyes,periorbital oedema,eye_ear,llm_draft,1
+red urine,chromaturia,ambiguous,llm_draft,1
+burst blood vessel in eye,conjunctival haemorrhage,eye_ear,llm_draft,1
+brain bleed,cerebral haemorrhage,neuro,llm_draft,1
+bleeding in the brain,cerebral haemorrhage,neuro,llm_draft,1
+mini stroke,transient ischaemic attack,neuro,llm_draft,1
+low platelets,thrombocytopenia,general,llm_draft,1
+low platelet count,thrombocytopenia,general,llm_draft,1
+anemia,anaemia,general,llm_draft,1
+anaemia,anaemia,general,llm_draft,1
+hematoma,haematoma,general,llm_draft,1
+bleeding wont stop,haemorrhage,general,llm_draft,1
+skin necrosis,skin necrosis,skin,llm_draft,1
+low magnesium,hypomagnesaemia,metabolic,llm_draft,1
+magnesium deficiency,hypomagnesaemia,metabolic,llm_draft,1
+b12 deficiency,vitamin b12 deficiency,metabolic,llm_draft,1
+low b12,vitamin b12 deficiency,metabolic,llm_draft,1
+low iron,iron deficiency,metabolic,llm_draft,1
+broken bone,fracture,msk,llm_draft,1
+bone fracture,fracture,msk,llm_draft,1
+hip fracture,hip fracture,msk,llm_draft,1
+bone thinning,bone density decreased,msk,llm_draft,1
+bad breath,halitosis,gi,llm_draft,1
+sore tongue,glossodynia,gi,llm_draft,1
+tongue pain,glossodynia,gi,llm_draft,1
+dry nose,nasal dryness,respiratory,llm_draft,1
+hyperactive,psychomotor hyperactivity,psych,llm_draft,1
+hyperactivity,psychomotor hyperactivity,psych,llm_draft,1
+pinpoint pupils,miosis,eye_ear,llm_draft,1
+slow breathing,respiratory depression,ambiguous,llm_draft,1
+respiratory depression,respiratory depression,respiratory,llm_draft,1
+stopped breathing,apnoea,respiratory,llm_draft,1
+euphoria,euphoric mood,psych,llm_draft,1
+serotonin syndrome,serotonin syndrome,neuro,llm_draft,1
+accidental overdose,accidental overdose,psych,llm_draft,1
+low testosterone,blood testosterone decreased,metabolic,llm_draft,1
+dependent on painkillers,drug dependence,psych,llm_draft,1
+physical dependence,drug dependence,psych,llm_draft,1
+itching all over,pruritus,skin,llm_draft,1
+yawning a lot,yawning,general,llm_draft,1
+overactive thyroid,hyperthyroidism,metabolic,llm_draft,1
+hyperthyroid,hyperthyroidism,metabolic,llm_draft,1
+underactive thyroid,hypothyroidism,metabolic,llm_draft,1
+hypothyroid,hypothyroidism,metabolic,llm_draft,1
+hair shedding,alopecia,skin,llm_draft,1
+atrial fibrillation,atrial fibrillation,cardio,llm_draft,1
+afib,atrial fibrillation,cardio,llm_draft,1
+chapped lips,cheilitis,skin,llm_draft,1
+cracked lips,cheilitis,skin,llm_draft,1
+dry lips,lip dry,skin,llm_draft,1
+poor night vision,night blindness,eye_ear,llm_draft,1
+night blindness,night blindness,eye_ear,llm_draft,1
+high triglycerides,blood triglycerides increased,metabolic,llm_draft,1
+raised triglycerides,blood triglycerides increased,metabolic,llm_draft,1
+high cholesterol,blood cholesterol increased,metabolic,llm_draft,1
+raised cholesterol,blood cholesterol increased,metabolic,llm_draft,1
+acne flare up,acne,skin,llm_draft,1
+acne got worse,acne,skin,llm_draft,1
+cracked skin,skin fissures,skin,llm_draft,1
+conjunctivitis,conjunctivitis,eye_ear,llm_draft,1
+pink eye,conjunctivitis,eye_ear,llm_draft,1
+tooth discoloration,tooth discolouration,gi,llm_draft,1
+stained teeth,tooth discolouration,gi,llm_draft,1
+psychosis,psychotic disorder,psych,llm_draft,1
+psychotic,psychotic disorder,psych,llm_draft,1
+slowed growth,growth retardation,general,llm_draft,1
+stunted growth,growth retardation,general,llm_draft,1
+priapism,priapism,repro_sexual,llm_draft,1
+prolonged erection,priapism,repro_sexual,llm_draft,1
+cold hands and feet,peripheral coldness,cardio,llm_draft,1
+cold fingers and toes,peripheral coldness,cardio,llm_draft,1
+slow pulse,bradycardia,cardio,llm_draft,1
+slow heart rate,bradycardia,cardio,llm_draft,1
+low heart rate,bradycardia,cardio,llm_draft,1
+gum overgrowth,gingival hyperplasia,gi,llm_draft,1
+overgrown gums,gingival hyperplasia,gi,llm_draft,1
+swollen gums,gingival swelling,gi,llm_draft,1
+puffy ankles,oedema peripheral,cardio,llm_draft,1
+exercise intolerance,exercise tolerance decreased,general,llm_draft,1

@@ -1,0 +1,99 @@
+ctrl_id,drug_key,drug_name,pt_key,pt_name,hlt_key,source,source_ref,label_check,eligible,first_eligible_qidx,n_member_pts
+CTRL_001,1154343,albuterol,10019851,hepatotoxicity,10035777,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8100,1
+CTRL_002,1332418,amlodipine,10019851,hepatotoxicity,10035777,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8022,1
+CTRL_003,1713332,amoxicillin,10000804,acute hepatic failure,10019664,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8033,1
+CTRL_004,1545958,atorvastatin,10000804,acute hepatic failure,10019664,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8030,1
+CTRL_005,797617,citalopram,10019851,hepatotoxicity,10035777,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8024,1
+CTRL_006,956874,furosemide,10019851,hepatotoxicity,10035777,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8042,1
+CTRL_007,974166,hydrochlorothiazide,10000804,acute hepatic failure,10019664,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8032,1
+CTRL_008,1503297,metformin,10019851,hepatotoxicity,10035777,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8023,1
+CTRL_009,923645,omeprazole,10000804,acute hepatic failure,10019664,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8036,1
+CTRL_010,739138,sertraline,10000804,acute hepatic failure,10019664,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8034,1
+CTRL_011,1154343,albuterol,10069339,acute kidney injury,10038443,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8054,1
+CTRL_012,1332418,amlodipine,10069339,acute kidney injury,10038443,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8017,1
+CTRL_013,1545958,atorvastatin,10062237,renal impairment,10038443,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8016,1
+CTRL_014,797617,citalopram,10069339,acute kidney injury,10038443,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8020,1
+CTRL_015,1129625,diphenhydramine,10069339,acute kidney injury,10038443,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8017,1
+CTRL_016,956874,furosemide,10062237,renal impairment,10038443,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8017,1
+CTRL_017,1107830,loratadine,10069339,acute kidney injury,10038443,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8017,1
+CTRL_018,1503297,metformin,10069339,acute kidney injury,10038443,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8016,1
+CTRL_019,722031,paroxetine,10062237,renal impairment,10038443,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8021,1
+CTRL_020,739138,sertraline,10069339,acute kidney injury,10038443,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8018,1
+CTRL_021,1154343,albuterol,10028596,myocardial infarction,10065875,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8019,1
+CTRL_022,1713332,amoxicillin,10028596,myocardial infarction,10065875,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8016,1
+CTRL_023,797617,citalopram,10028596,myocardial infarction,10065875,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8018,1
+CTRL_024,1129625,diphenhydramine,10028596,myocardial infarction,10065875,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8016,1
+CTRL_025,956874,furosemide,10028596,myocardial infarction,10065875,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8020,1
+CTRL_026,1107830,loratadine,10028596,myocardial infarction,10065875,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8017,1
+CTRL_027,1503297,metformin,10028596,myocardial infarction,10065875,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8018,1
+CTRL_028,923645,omeprazole,10028596,myocardial infarction,10065875,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8019,1
+CTRL_029,722031,paroxetine,10028596,myocardial infarction,10065875,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8016,1
+CTRL_030,739138,sertraline,10028596,myocardial infarction,10065875,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8017,1
+CTRL_031,1103314,tramadol,10028596,myocardial infarction,10065875,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8017,1
+CTRL_032,1154343,albuterol,10017955,gastrointestinal haemorrhage,10052742,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8064,1
+CTRL_033,1332418,amlodipine,10017955,gastrointestinal haemorrhage,10052742,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8019,1
+CTRL_034,1545958,atorvastatin,10017955,gastrointestinal haemorrhage,10052742,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8016,1
+CTRL_035,797617,citalopram,10017955,gastrointestinal haemorrhage,10052742,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8019,1
+CTRL_036,956874,furosemide,10017955,gastrointestinal haemorrhage,10052742,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8020,1
+CTRL_037,974166,hydrochlorothiazide,10017955,gastrointestinal haemorrhage,10052742,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8017,1
+CTRL_038,1308216,lisinopril,10017955,gastrointestinal haemorrhage,10052742,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8020,1
+CTRL_039,1107830,loratadine,10017955,gastrointestinal haemorrhage,10052742,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8074,1
+CTRL_040,1503297,metformin,10017955,gastrointestinal haemorrhage,10052742,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8018,1
+CTRL_041,1539403,simvastatin,10017955,gastrointestinal haemorrhage,10052742,omop,Ryan et al. 2013 / Voss 2013,unlabelled_negative,1,8019,1
+CTRL_042,1125315,acetaminophen,10028596,myocardial infarction,10065875,eu_adr,Coloma et al. 2013 EU-ADR,unlabelled_negative,1,8016,1
+CTRL_043,1713332,amoxicillin,10062237,renal impairment,10038443,eu_adr,Coloma et al. 2013 EU-ADR,unlabelled_negative,1,8019,1
+CTRL_044,1129625,diphenhydramine,10019851,hepatotoxicity,10035777,eu_adr,Coloma et al. 2013 EU-ADR,unlabelled_negative,1,8021,1
+CTRL_045,1107830,loratadine,10019851,hepatotoxicity,10035777,eu_adr,Coloma et al. 2013 EU-ADR,unlabelled_negative,1,8043,1
+CTRL_046,1713332,amoxicillin,10001760,alopecia,10001769,curated_unverified,v5.0 curated list,unlabelled_negative,1,8016,1
+CTRL_047,1308216,lisinopril,10018304,glaucoma,10018305,curated_unverified,v5.0 curated list,unlabelled_negative,1,8046,1
+CTRL_048,1503297,metformin,10043882,tinnitus,10003788,curated_unverified,v5.0 curated list,unlabelled_negative,1,8018,1
+CTRL_049,1545958,atorvastatin,10009259,cleft lip,10009261,curated_unverified,v5.0 curated list,unlabelled_negative,1,8091,1
+CTRL_050,923645,omeprazole,10033609,pancreatic carcinoma,10033633,curated_unverified,v5.0 curated list,unlabelled_negative,1,8062,1
+CTRL_051,1332418,amlodipine,10007739,cataract,10007772,curated_unverified,v5.0 curated list,unlabelled_negative,1,8016,1
+CTRL_052,1367500,losartan,10028245,multiple sclerosis,10052785,curated_unverified,v5.0 curated list,unlabelled_negative,1,8075,1
+CTRL_053,1539403,simvastatin,10003553,asthma,10006484,curated_unverified,v5.0 curated list,unlabelled_negative,1,8020,1
+CTRL_054,1501700,levothyroxine,10025652,malignant melanoma in situ,10027156,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_055,797399,gabapentin,10029148,nephrolithiasis,10038478,curated_unverified,v5.0 curated list,unlabelled_negative,1,8019,1
+CTRL_056,739138,sertraline,10018627,gout,10011505,curated_unverified,v5.0 curated list,unlabelled_negative,1,8037,1
+CTRL_057,1307046,metoprolol,10037153,psoriasis,10065874,curated_unverified,v5.0 curated list,unlabelled_negative,1,8036,1
+CTRL_058,948078,pantoprazole,10038848,retinal detachment,10027674,curated_unverified,v5.0 curated list,unlabelled_negative,1,8049,1
+CTRL_059,755695,fluoxetine,10008612,cholecystitis,10008616,curated_unverified,v5.0 curated list,unlabelled_negative,1,8082,1
+CTRL_060,715259,duloxetine,10031161,osteoarthritis,10057178,curated_unverified,v5.0 curated list,unlabelled_negative,1,8039,1
+CTRL_061,797617,citalopram,10003011,appendicitis,10017967,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_062,743670,venlafaxine,10007697,carpal tunnel syndrome,10027917,curated_unverified,v5.0 curated list,unlabelled_negative,1,8043,1
+CTRL_063,715939,escitalopram,10019022,haemorrhoids,10018030,curated_unverified,v5.0 curated list,unlabelled_negative,1,8044,1
+CTRL_064,1510813,rosuvastatin,10013538,diverticulitis,10017967,curated_unverified,v5.0 curated list,unlabelled_negative,1,8028,1
+CTRL_065,1551860,pravastatin,10037153,psoriasis,10065874,curated_unverified,v5.0 curated list,unlabelled_negative,1,8027,1
+CTRL_066,1346823,carvedilol,10030338,onychomycosis,10040791,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_067,1314002,atenolol,10019974,herpes zoster,10040797,curated_unverified,v5.0 curated list,unlabelled_negative,1,8051,1
+CTRL_068,1308842,valsartan,10024429,lichen planus,10033738,curated_unverified,v5.0 curated list,unlabelled_negative,1,8024,1
+CTRL_069,974166,hydrochlorothiazide,10042159,strabismus,10029292,curated_unverified,v5.0 curated list,unlabelled_negative,1,8059,1
+CTRL_070,956874,furosemide,10023353,keratoconus,10011049,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_071,970250,spironolactone,10033072,otitis externa,10014013,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_072,904453,esomeprazole,10040753,sinusitis,10045573,curated_unverified,v5.0 curated list,unlabelled_negative,1,8020,1
+CTRL_073,929887,lansoprazole,10047642,vitiligo,10021064,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_074,961047,ranitidine,10039722,scoliosis,10012140,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_075,953076,famotidine,10013872,dupuytren's contracture,10080711,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_076,1154161,montelukast,10047028,varicose veins vulval,10038606,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_077,1154343,albuterol,10008642,cholesteatoma,10003792,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_078,1149380,fluticasone,10035155,plantar fasciitis,10052776,curated_unverified,v5.0 curated list,unlabelled_negative,1,8060,1
+CTRL_079,1551099,prednisone,10000523,acoustic neuroma,10029312,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_080,1167322,allopurinol,10007687,carotid artery stenosis,10008192,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_081,1101554,colchicine,10037263,pterygium,10010735,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_082,1436678,tamoxifen,10044652,trigeminal neuralgia,10044645,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_083,1348265,anastrozole,10044074,torticollis,10013985,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_084,1305058,methotrexate,10030136,oesophageal achalasia,10017950,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_085,996416,finasteride,10020559,hyperacusis,10016054,curated_unverified,v5.0 curated list,unlabelled_negative,1,8061,1
+CTRL_086,924566,tamsulosin,10005148,blepharitis,10012435,curated_unverified,v5.0 curated list,unlabelled_negative,1,8063,1
+CTRL_087,1316262,sildenafil,10002556,ankylosing spondylitis,10052775,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_088,750982,bupropion,10008388,chalazion,10024445,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_089,703547,trazodone,10004223,bell's palsy,10016054,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_090,744740,zolpidem,10022013,ingrowing nail,10028685,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_091,705103,lamotrigine,10034204,pectus excavatum,10043475,curated_unverified,v5.0 curated list,unlabelled_negative,1,8075,1
+CTRL_092,742267,topiramate,S:bunion operation,bunion operation,P:S:bunion operation,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_093,1322184,clopidogrel,10018304,glaucoma,10018305,curated_unverified,v5.0 curated list,unlabelled_negative,1,8030,1
+CTRL_094,1310149,warfarin,10036628,presbyopia,10038267,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_095,1328165,diltiazem,10016613,fibroadenoma of breast,10006289,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_096,1307863,verapamil,10061332,paraganglion neoplasm,10014712,curated_unverified,v5.0 curated list,unlabelled_negative,0,,1
+CTRL_097,781039,alprazolam,10039722,scoliosis,10012140,curated_unverified,v5.0 curated list,unlabelled_negative,1,8068,1
+CTRL_098,791967,lorazepam,10018292,gingivitis,10012326,curated_unverified,v5.0 curated list,unlabelled_negative,1,8083,1

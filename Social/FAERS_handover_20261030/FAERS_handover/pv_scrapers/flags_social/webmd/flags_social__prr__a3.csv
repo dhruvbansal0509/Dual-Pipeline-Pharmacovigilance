@@ -1,0 +1,966 @@
+arm,drug,hlt,first_flag_quarter,method,min_a,unit
+social,acetaminophen,dyssomnias,2008Q2,prr,3,reports
+social,acetaminophen,gastrointestinal atonic and hypomotility disorders nec,2007Q4,prr,3,reports
+social,acetaminophen,nausea and vomiting symptoms,2008Q1,prr,3,reports
+social,acetazolamide,asthenic conditions,2012Q1,prr,3,reports
+social,acetazolamide,cardiac signs and symptoms nec,2010Q4,prr,3,reports
+social,acetazolamide,headaches nec,2009Q2,prr,3,reports
+social,acetazolamide,nausea and vomiting symptoms,2010Q3,prr,3,reports
+social,activella,apocrine and eccrine gland disorders,2011Q4,prr,3,reports
+social,activella,headaches nec,2011Q3,prr,3,reports
+social,actonel tablet osteoporosis agents,headaches nec,2009Q2,prr,3,reports
+social,actonel tablet osteoporosis agents,ischaemic coronary artery disorders,2010Q2,prr,3,reports
+social,actonel tablet osteoporosis agents,joint related signs and symptoms,2010Q4,prr,3,reports
+social,actonel tablet osteoporosis agents,muscle pains,2011Q3,prr,3,reports
+social,acyclovir,headaches nec,2010Q4,prr,3,reports
+social,"advair diskus blister, with inhalation device",oral dryness and saliva altered,2010Q1,prr,3,reports
+social,afatinib,diarrhoea (excl infective),2016Q2,prr,3,reports
+social,aimovig auto-injector,gastrointestinal atonic and hypomotility disorders nec,2018Q4,prr,3,reports
+social,aldara cream in packet,headaches nec,2010Q4,prr,3,reports
+social,alendronate,alopecias,2011Q3,prr,3,reports
+social,alendronate,joint related signs and symptoms,2008Q1,prr,3,reports
+social,alendronate,muscle pains,2010Q4,prr,3,reports
+social,alendronate sodium tablet osteoporosis agents,headaches nec,2012Q2,prr,3,reports
+social,alendronate sodium tablet osteoporosis agents,joint related signs and symptoms,2010Q1,prr,3,reports
+social,alfuzosin,cardiac signs and symptoms nec,2010Q1,prr,3,reports
+social,allegra-d 12 hour,cardiac signs and symptoms nec,2009Q2,prr,3,reports
+social,alpha-d-galactosidase enzyme,diarrhoea (excl infective),2019Q3,prr,3,reports
+social,alprazolam,anxiety symptoms,2008Q4,prr,3,reports
+social,alprazolam,dyssomnias,2011Q3,prr,3,reports
+social,alprazolam concentrate,anxiety symptoms,2008Q1,prr,3,reports
+social,aluminum chlorohydrate,disturbances in initiating and maintaining sleep,2013Q2,prr,3,reports
+social,amethia,headaches nec,2012Q2,prr,3,reports
+social,amiodarone,alopecias,2015Q2,prr,3,reports
+social,amiodarone,breathing abnormalities,2010Q1,prr,3,reports
+social,amiodarone,cardiac signs and symptoms nec,2008Q1,prr,3,reports
+social,amitriptyline,cardiac signs and symptoms nec,2013Q3,prr,3,reports
+social,amitriptyline,gastrointestinal atonic and hypomotility disorders nec,2010Q4,prr,3,reports
+social,amitriptyline,oral dryness and saliva altered,2008Q2,prr,3,reports
+social,amitriptyline,physical examination procedures and organ system status,2007Q4,prr,3,reports
+social,amlodipine,alopecias,2009Q1,prr,3,reports
+social,amlodipine,asthenic conditions,2008Q3,prr,3,reports
+social,amlodipine,cardiac signs and symptoms nec,2008Q1,prr,3,reports
+social,amlodipine,gastrointestinal atonic and hypomotility disorders nec,2009Q1,prr,3,reports
+social,amlodipine,ischaemic coronary artery disorders,2012Q3,prr,3,reports
+social,amlodipine,joint related signs and symptoms,2011Q4,prr,3,reports
+social,amlodipine,"rashes, eruptions and exanthems nec",2009Q4,prr,3,reports
+social,amlodipine besylate (bulk) 100 % powder,asthenic conditions,2014Q2,prr,3,reports
+social,amoxicillin,anxiety symptoms,2009Q4,prr,3,reports
+social,amoxicillin,diarrhoea (excl infective),2010Q1,prr,3,reports
+social,amoxicillin,nausea and vomiting symptoms,2010Q1,prr,3,reports
+social,amoxicillin,oral dryness and saliva altered,2010Q3,prr,3,reports
+social,"amoxicillin er 775 mg tablet,extended release 24hr mphase",diarrhoea (excl infective),2011Q2,prr,3,reports
+social,"amoxicillin er 775 mg tablet,extended release 24hr mphase",nausea and vomiting symptoms,2012Q2,prr,3,reports
+social,"amoxicillin tablet, chewable",cardiac signs and symptoms nec,2019Q1,prr,3,reports
+social,amphetamine,asthenic conditions,2008Q2,prr,3,reports
+social,amphetamine,depressive disorders,2011Q3,prr,3,reports
+social,amphetamine,disturbances in initiating and maintaining sleep,2008Q3,prr,3,reports
+social,amphetamine,oral dryness and saliva altered,2007Q4,prr,3,reports
+social,anastrozole,alopecias,2009Q2,prr,3,reports
+social,anastrozole,apocrine and eccrine gland disorders,2017Q2,prr,3,reports
+social,anastrozole,asthenic conditions,2010Q1,prr,3,reports
+social,anastrozole,disturbances in initiating and maintaining sleep,2015Q2,prr,3,reports
+social,anastrozole,joint related signs and symptoms,2008Q1,prr,3,reports
+social,anastrozole,muscle pains,2010Q4,prr,3,reports
+social,anastrozole,physical examination procedures and organ system status,2008Q3,prr,3,reports
+social,apremilast,diarrhoea (excl infective),2017Q1,prr,3,reports
+social,apremilast,nausea and vomiting symptoms,2015Q4,prr,3,reports
+social,armodafinil,asthenic conditions,2010Q3,prr,3,reports
+social,armodafinil,headaches nec,2010Q1,prr,3,reports
+social,ascorbic acid,gastrointestinal atonic and hypomotility disorders nec,2015Q4,prr,3,reports
+social,aspirin,headaches nec,2008Q3,prr,3,reports
+social,"astepro aerosol, spray with pump",headaches nec,2012Q1,prr,3,reports
+social,atenolol,alopecias,2010Q1,prr,3,reports
+social,atenolol,asthenic conditions,2008Q1,prr,3,reports
+social,atenolol,breathing abnormalities,2010Q3,prr,3,reports
+social,atenolol,cardiac signs and symptoms nec,2008Q1,prr,3,reports
+social,atenolol,ischaemic coronary artery disorders,2008Q4,prr,3,reports
+social,atomoxetine,cardiac signs and symptoms nec,2008Q2,prr,3,reports
+social,atomoxetine,depressive disorders,2012Q2,prr,3,reports
+social,atomoxetine,dyssomnias,2009Q2,prr,3,reports
+social,atomoxetine,nausea and vomiting symptoms,2008Q1,prr,3,reports
+social,atomoxetine,oral dryness and saliva altered,2018Q2,prr,3,reports
+social,atomoxetine,suicidal and self-injurious behaviour,2012Q4,prr,3,reports
+social,atorvastatin,asthenic conditions,2008Q3,prr,3,reports
+social,atorvastatin,cardiac signs and symptoms nec,2010Q4,prr,3,reports
+social,atorvastatin,joint related signs and symptoms,2009Q1,prr,3,reports
+social,atorvastatin,muscle pains,2008Q2,prr,3,reports
+social,atropine,diarrhoea (excl infective),2008Q4,prr,3,reports
+social,atropine,oral dryness and saliva altered,2014Q1,prr,3,reports
+social,augmentin tablet,diarrhoea (excl infective),2009Q1,prr,3,reports
+social,augmentin tablet,nausea and vomiting symptoms,2009Q1,prr,3,reports
+social,augmentin tablet,"rashes, eruptions and exanthems nec",2008Q4,prr,3,reports
+social,aviane,nausea and vomiting symptoms,2010Q1,prr,3,reports
+social,avonex syringe kit,headaches nec,2011Q4,prr,3,reports
+social,azathioprine,joint related signs and symptoms,2012Q1,prr,3,reports
+social,azathioprine,nausea and vomiting symptoms,2010Q2,prr,3,reports
+social,azithromycin,diarrhoea (excl infective),2008Q1,prr,3,reports
+social,azithromycin,nausea and vomiting symptoms,2008Q1,prr,3,reports
+social,azithromycin,"rashes, eruptions and exanthems nec",2008Q3,prr,3,reports
+social,azurette,asthenic conditions,2010Q4,prr,3,reports
+social,azurette,depressive disorders,2013Q3,prr,3,reports
+social,azurette,headaches nec,2009Q4,prr,3,reports
+social,azurette,nausea and vomiting symptoms,2009Q4,prr,3,reports
+social,azurette,physical examination procedures and organ system status,2016Q1,prr,3,reports
+social,baclofen,cardiac signs and symptoms nec,2009Q2,prr,3,reports
+social,baclofen,dyssomnias,2010Q3,prr,3,reports
+social,bactrim ds,headaches nec,2009Q2,prr,3,reports
+social,bactrim ds,nausea and vomiting symptoms,2009Q2,prr,3,reports
+social,bactrim ds,"rashes, eruptions and exanthems nec",2008Q1,prr,3,reports
+social,bazedoxifene,physical examination procedures and organ system status,2016Q2,prr,3,reports
+social,benlysta vial,joint related signs and symptoms,2015Q3,prr,3,reports
+social,benzonatate,cardiac signs and symptoms nec,2009Q4,prr,3,reports
+social,benzonatate,dyssomnias,2010Q1,prr,3,reports
+social,betamethasone,"rashes, eruptions and exanthems nec",2010Q3,prr,3,reports
+social,beyaz,cardiac signs and symptoms nec,2011Q2,prr,3,reports
+social,beyaz,depressive disorders,2015Q1,prr,3,reports
+social,beyaz,physical examination procedures and organ system status,2012Q1,prr,3,reports
+social,bicalutamide,asthenic conditions,2014Q1,prr,3,reports
+social,bisacodyl,apocrine and eccrine gland disorders,2010Q3,prr,3,reports
+social,bisacodyl,gastrointestinal atonic and hypomotility disorders nec,2010Q4,prr,3,reports
+social,bisacodyl,nausea and vomiting symptoms,2011Q4,prr,3,reports
+social,bismuth,cardiac signs and symptoms nec,2012Q1,prr,3,reports
+social,bismuth,headaches nec,2011Q4,prr,3,reports
+social,bismuth,nausea and vomiting symptoms,2010Q2,prr,3,reports
+social,bromocriptine,cardiac signs and symptoms nec,2009Q1,prr,3,reports
+social,bromocriptine,gastrointestinal atonic and hypomotility disorders nec,2016Q3,prr,3,reports
+social,bromocriptine,headaches nec,2008Q2,prr,3,reports
+social,bromocriptine,nausea and vomiting symptoms,2008Q2,prr,3,reports
+social,budesonide,asthenic conditions,2010Q1,prr,3,reports
+social,budesonide,headaches nec,2010Q4,prr,3,reports
+social,bupropion,anxiety symptoms,2007Q4,prr,3,reports
+social,bupropion,auditory nerve disorders,2012Q2,prr,3,reports
+social,bupropion,depressive disorders,2007Q4,prr,3,reports
+social,bupropion,disturbances in initiating and maintaining sleep,2008Q1,prr,3,reports
+social,bupropion,gastrointestinal atonic and hypomotility disorders nec,2009Q4,prr,3,reports
+social,bupropion,sexual function and fertility disorders nec,2012Q2,prr,3,reports
+social,bupropion,suicidal and self-injurious behaviour,2010Q1,prr,3,reports
+social,bupropion,tremor (excl congenital),2011Q3,prr,3,reports
+social,"bupropion hcl sr tablet, extended release",anxiety symptoms,2010Q1,prr,3,reports
+social,butalbital-acetaminophen-caffe,headaches nec,2009Q3,prr,3,reports
+social,"butrans patch, transdermal weekly",gastrointestinal atonic and hypomotility disorders nec,2014Q4,prr,3,reports
+social,"butrans patch, transdermal weekly",nausea and vomiting symptoms,2014Q4,prr,3,reports
+social,bydureon vial,nausea and vomiting symptoms,2014Q1,prr,3,reports
+social,byetta pen injector,gastrointestinal atonic and hypomotility disorders nec,2009Q3,prr,3,reports
+social,byetta pen injector,nausea and vomiting symptoms,2008Q3,prr,3,reports
+social,camila,headaches nec,2010Q1,prr,3,reports
+social,camila,physical examination procedures and organ system status,2013Q1,prr,3,reports
+social,camrese,headaches nec,2012Q4,prr,3,reports
+social,capecitabine,diarrhoea (excl infective),2011Q2,prr,3,reports
+social,capecitabine,nausea and vomiting symptoms,2015Q2,prr,3,reports
+social,carbamazepine,alopecias,2012Q4,prr,3,reports
+social,carbamazepine,asthenic conditions,2009Q1,prr,3,reports
+social,carbamazepine,cardiac signs and symptoms nec,2008Q2,prr,3,reports
+social,carbamazepine,depressive disorders,2009Q3,prr,3,reports
+social,carbamazepine,dyssomnias,2009Q4,prr,3,reports
+social,carbamazepine,"rashes, eruptions and exanthems nec",2011Q3,prr,3,reports
+social,carisoprodol,dyssomnias,2011Q2,prr,3,reports
+social,carvedilol,asthenic conditions,2015Q3,prr,3,reports
+social,carvedilol,breathing abnormalities,2009Q3,prr,3,reports
+social,carvedilol,cardiac signs and symptoms nec,2013Q2,prr,3,reports
+social,cefdinir,diarrhoea (excl infective),2008Q4,prr,3,reports
+social,cefdinir,nausea and vomiting symptoms,2017Q4,prr,3,reports
+social,cefdinir,"rashes, eruptions and exanthems nec",2009Q3,prr,3,reports
+social,cefixime,diarrhoea (excl infective),2016Q4,prr,3,reports
+social,celecoxib,joint related signs and symptoms,2014Q1,prr,3,reports
+social,cephalexin,cardiac signs and symptoms nec,2012Q3,prr,3,reports
+social,cephalexin,diarrhoea (excl infective),2009Q4,prr,3,reports
+social,cephalexin,"rashes, eruptions and exanthems nec",2008Q4,prr,3,reports
+social,cetirizine,depressive disorders,2011Q3,prr,3,reports
+social,cetirizine,dyssomnias,2009Q2,prr,3,reports
+social,cevimeline,apocrine and eccrine gland disorders,2017Q4,prr,3,reports
+social,cevimeline,oral dryness and saliva altered,2010Q1,prr,3,reports
+social,chantix starting month box 0.5 mg (11)-1 (42) tablets in dose pack,nausea and vomiting symptoms,2016Q4,prr,3,reports
+social,chlorpheniramine,dyssomnias,2008Q2,prr,3,reports
+social,chlorpheniramine,headaches nec,2009Q4,prr,3,reports
+social,cilostazol,cardiac signs and symptoms nec,2011Q2,prr,3,reports
+social,cilostazol,headaches nec,2009Q4,prr,3,reports
+social,"cipro suspension, microcapsule reconstituted",headaches nec,2012Q2,prr,3,reports
+social,ciprofloxacin,cardiac signs and symptoms nec,2008Q1,prr,3,reports
+social,ciprofloxacin,diarrhoea (excl infective),2010Q4,prr,3,reports
+social,ciprofloxacin,joint related signs and symptoms,2009Q1,prr,3,reports
+social,ciprofloxacin,nausea and vomiting symptoms,2008Q2,prr,3,reports
+social,ciprofloxacin,"rashes, eruptions and exanthems nec",2015Q1,prr,3,reports
+social,citalopram,anxiety symptoms,2008Q3,prr,3,reports
+social,citalopram,apocrine and eccrine gland disorders,2009Q3,prr,3,reports
+social,citalopram,depressive disorders,2018Q1,prr,3,reports
+social,citalopram,disturbances in initiating and maintaining sleep,2008Q4,prr,3,reports
+social,citalopram,physical examination procedures and organ system status,2008Q1,prr,3,reports
+social,citalopram,suicidal and self-injurious behaviour,2011Q4,prr,3,reports
+social,citalopram,tremor (excl congenital),2010Q4,prr,3,reports
+social,clarithromycin,diarrhoea (excl infective),2011Q4,prr,3,reports
+social,clarithromycin,disturbances in initiating and maintaining sleep,2009Q1,prr,3,reports
+social,clarithromycin,nausea and vomiting symptoms,2008Q1,prr,3,reports
+social,clindamycin,diarrhoea (excl infective),2007Q4,prr,3,reports
+social,clindamycin,nausea and vomiting symptoms,2007Q4,prr,3,reports
+social,clobetasol,"rashes, eruptions and exanthems nec",2015Q4,prr,3,reports
+social,clomipramine,anxiety symptoms,2010Q3,prr,3,reports
+social,clomipramine,apocrine and eccrine gland disorders,2012Q1,prr,3,reports
+social,clomipramine,gastrointestinal atonic and hypomotility disorders nec,2012Q1,prr,3,reports
+social,clomipramine,oral dryness and saliva altered,2010Q3,prr,3,reports
+social,clonazepam,alopecias,2009Q1,prr,3,reports
+social,clonazepam,anxiety symptoms,2008Q4,prr,3,reports
+social,clonazepam,dyssomnias,2008Q1,prr,3,reports
+social,"clonazepam tablet,disintegrating",anxiety symptoms,2010Q3,prr,3,reports
+social,clonidine,dyssomnias,2009Q3,prr,3,reports
+social,clonidine,oral dryness and saliva altered,2008Q3,prr,3,reports
+social,clopidogrel,"rashes, eruptions and exanthems nec",2017Q1,prr,3,reports
+social,cobicistat,"rashes, eruptions and exanthems nec",2016Q4,prr,3,reports
+social,codeine,dyssomnias,2013Q2,prr,3,reports
+social,colchicine,diarrhoea (excl infective),2008Q4,prr,3,reports
+social,combigan drops,cardiac signs and symptoms nec,2012Q4,prr,3,reports
+social,copaxone syringe,asthenic conditions,2008Q4,prr,3,reports
+social,cyclobenzaprine,dyssomnias,2009Q2,prr,3,reports
+social,cyclobenzaprine,muscle pains,2012Q4,prr,3,reports
+social,cyclobenzaprine,oral dryness and saliva altered,2011Q4,prr,3,reports
+social,d.h.e.45 ampul,headaches nec,2013Q4,prr,3,reports
+social,dalfampridine,nausea and vomiting symptoms,2011Q1,prr,3,reports
+social,dasatinib,asthenic conditions,2015Q3,prr,3,reports
+social,denosumab,joint related signs and symptoms,2019Q1,prr,3,reports
+social,depo-provera vial progestins,physical examination procedures and organ system status,2009Q2,prr,3,reports
+social,desogestrel,depressive disorders,2015Q1,prr,3,reports
+social,desogestrel,headaches nec,2010Q1,prr,3,reports
+social,desogestrel,nausea and vomiting symptoms,2012Q1,prr,3,reports
+social,desvenlafaxine,apocrine and eccrine gland disorders,2009Q1,prr,3,reports
+social,desvenlafaxine,disturbances in initiating and maintaining sleep,2008Q3,prr,3,reports
+social,desvenlafaxine,nausea and vomiting symptoms,2008Q4,prr,3,reports
+social,desvenlafaxine,neurologic visual problems nec,2008Q3,prr,3,reports
+social,dexamethasone,asthenic conditions,2010Q1,prr,3,reports
+social,dexamethasone,breathing abnormalities,2010Q1,prr,3,reports
+social,dexamethasone,cardiac signs and symptoms nec,2009Q2,prr,3,reports
+social,dexamethasone,"rashes, eruptions and exanthems nec",2010Q1,prr,3,reports
+social,dexlansoprazole,diarrhoea (excl infective),2015Q3,prr,3,reports
+social,dexlansoprazole,headaches nec,2012Q1,prr,3,reports
+social,dexlansoprazole,muscle pains,2013Q2,prr,3,reports
+social,dexlansoprazole,physical examination procedures and organ system status,2010Q3,prr,3,reports
+social,dextromethorphan,cardiac signs and symptoms nec,2007Q4,prr,3,reports
+social,dextromethorphan,diarrhoea (excl infective),2010Q2,prr,3,reports
+social,dextromethorphan,dyssomnias,2008Q3,prr,3,reports
+social,dextromethorphan,rate and rhythm disorders nec,2013Q2,prr,3,reports
+social,diazepam,anxiety symptoms,2013Q4,prr,3,reports
+social,diazepam,cardiac signs and symptoms nec,2010Q1,prr,3,reports
+social,diazepam,disturbances in initiating and maintaining sleep,2019Q1,prr,3,reports
+social,diazepam,dyssomnias,2011Q1,prr,3,reports
+social,diclofenac,diarrhoea (excl infective),2013Q4,prr,3,reports
+social,diclofenac,gastrointestinal atonic and hypomotility disorders nec,2010Q2,prr,3,reports
+social,dicyclomine,cardiac signs and symptoms nec,2008Q3,prr,3,reports
+social,dicyclomine,neurologic visual problems nec,2013Q2,prr,3,reports
+social,dicyclomine,oral dryness and saliva altered,2013Q4,prr,3,reports
+social,dienogest,depressive disorders,2012Q2,prr,3,reports
+social,diflucan tablet azole antifungals-systemic,nausea and vomiting symptoms,2012Q4,prr,3,reports
+social,diltiazem,cardiac signs and symptoms nec,2013Q4,prr,3,reports
+social,"diltiazem er tablet, extended release 24 hr",asthenic conditions,2012Q3,prr,3,reports
+social,"diltiazem er tablet, extended release 24 hr",dyssomnias,2013Q2,prr,3,reports
+social,dimethyl fumarate,"rashes, eruptions and exanthems nec",2013Q3,prr,3,reports
+social,diphenhydramine,anxiety symptoms,2014Q1,prr,3,reports
+social,diphenhydramine,dyssomnias,2014Q3,prr,3,reports
+social,diphenhydramine,oral dryness and saliva altered,2013Q3,prr,3,reports
+social,disulfiram,asthenic conditions,2011Q1,prr,3,reports
+social,disulfiram,dyssomnias,2009Q4,prr,3,reports
+social,docusate,gastrointestinal atonic and hypomotility disorders nec,2010Q1,prr,3,reports
+social,dofetilide,asthenic conditions,2014Q4,prr,3,reports
+social,donepezil,cardiac signs and symptoms nec,2016Q2,prr,3,reports
+social,donepezil,disturbances in initiating and maintaining sleep,2011Q4,prr,3,reports
+social,donepezil,nausea and vomiting symptoms,2010Q1,prr,3,reports
+social,doxazosin,oral dryness and saliva altered,2018Q4,prr,3,reports
+social,"doxazosin tablet, extended release 24 hr",cardiac signs and symptoms nec,2017Q2,prr,3,reports
+social,doxepin,disturbances in initiating and maintaining sleep,2011Q2,prr,3,reports
+social,doxepin,dyssomnias,2013Q2,prr,3,reports
+social,doxepin,oral dryness and saliva altered,2011Q4,prr,3,reports
+social,doxycycline,alopecias,2012Q4,prr,3,reports
+social,doxycycline,nausea and vomiting symptoms,2008Q4,prr,3,reports
+social,doxycycline,"rashes, eruptions and exanthems nec",2015Q1,prr,3,reports
+social,doxycycline calcium syrup,nausea and vomiting symptoms,2010Q2,prr,3,reports
+social,doxycycline hyclate (bulk) powder,cardiac signs and symptoms nec,2012Q3,prr,3,reports
+social,doxycycline hyclate tablet tetracyclines,nausea and vomiting symptoms,2009Q2,prr,3,reports
+social,doxycycline hyclate tablet tetracyclines,neurologic visual problems nec,2014Q4,prr,3,reports
+social,doxycycline hyclate tablet tetracyclines,"rashes, eruptions and exanthems nec",2010Q1,prr,3,reports
+social,doxylamine,nausea and vomiting symptoms,2019Q2,prr,3,reports
+social,doxylamine succinate tablet,dyssomnias,2012Q4,prr,3,reports
+social,doxylamine succinate tablet,oral dryness and saliva altered,2017Q1,prr,3,reports
+social,dronabinol,nausea and vomiting symptoms,2008Q4,prr,3,reports
+social,dronedarone,asthenic conditions,2016Q2,prr,3,reports
+social,dronedarone,diarrhoea (excl infective),2011Q2,prr,3,reports
+social,droperidol ampul,anxiety symptoms,2012Q1,prr,3,reports
+social,drospirenone,alopecias,2008Q2,prr,3,reports
+social,drospirenone,anxiety symptoms,2010Q1,prr,3,reports
+social,drospirenone,asthenic conditions,2008Q4,prr,3,reports
+social,drospirenone,breathing abnormalities,2010Q1,prr,3,reports
+social,drospirenone,cardiac signs and symptoms nec,2011Q1,prr,3,reports
+social,drospirenone,depressive disorders,2008Q3,prr,3,reports
+social,drospirenone,ischaemic coronary artery disorders,2009Q1,prr,3,reports
+social,drospirenone,physical examination procedures and organ system status,2018Q1,prr,3,reports
+social,drospirenone,"rashes, eruptions and exanthems nec",2008Q3,prr,3,reports
+social,dulera hfa aerosol with adapter,anxiety symptoms,2014Q1,prr,3,reports
+social,duloxetine,anxiety symptoms,2008Q1,prr,3,reports
+social,duloxetine,apocrine and eccrine gland disorders,2007Q4,prr,3,reports
+social,duloxetine,dermal and epidermal conditions nec,2008Q2,prr,3,reports
+social,duloxetine,disturbances in initiating and maintaining sleep,2008Q1,prr,3,reports
+social,duloxetine,gastrointestinal atonic and hypomotility disorders nec,2009Q1,prr,3,reports
+social,duloxetine,oral dryness and saliva altered,2007Q4,prr,3,reports
+social,duloxetine,sexual function and fertility disorders nec,2009Q4,prr,3,reports
+social,duloxetine,suicidal and self-injurious behaviour,2010Q4,prr,3,reports
+social,dutasteride,"rashes, eruptions and exanthems nec",2010Q4,prr,3,reports
+social,efavirenz,cardiac signs and symptoms nec,2009Q3,prr,3,reports
+social,efavirenz,disturbances in initiating and maintaining sleep,2013Q1,prr,3,reports
+social,eflornithine,alopecias,2019Q3,prr,3,reports
+social,elagolix,disturbances in initiating and maintaining sleep,2019Q4,prr,3,reports
+social,eletriptan,asthenic conditions,2013Q1,prr,3,reports
+social,eletriptan,headaches nec,2008Q3,prr,3,reports
+social,"emsam patch, transdermal 24 hours",disturbances in initiating and maintaining sleep,2012Q1,prr,3,reports
+social,enalapril maleate solution,headaches nec,2013Q1,prr,3,reports
+social,enpresse,headaches nec,2012Q1,prr,3,reports
+social,entyvio vial,asthenic conditions,2016Q2,prr,3,reports
+social,entyvio vial,nausea and vomiting symptoms,2018Q2,prr,3,reports
+social,erbitux vial,"rashes, eruptions and exanthems nec",2011Q2,prr,3,reports
+social,erlotinib,asthenic conditions,2010Q2,prr,3,reports
+social,erlotinib,diarrhoea (excl infective),2010Q2,prr,3,reports
+social,erlotinib,"rashes, eruptions and exanthems nec",2009Q1,prr,3,reports
+social,errin,alopecias,2012Q4,prr,3,reports
+social,errin,physical examination procedures and organ system status,2016Q3,prr,3,reports
+social,escitalopram,anxiety symptoms,2007Q4,prr,3,reports
+social,escitalopram,apocrine and eccrine gland disorders,2009Q1,prr,3,reports
+social,escitalopram,depressive disorders,2008Q1,prr,3,reports
+social,escitalopram,dermal and epidermal conditions nec,2014Q1,prr,3,reports
+social,escitalopram,physical examination procedures and organ system status,2008Q1,prr,3,reports
+social,escitalopram,sexual function and fertility disorders nec,2013Q1,prr,3,reports
+social,eslicarbazepine,headaches nec,2016Q1,prr,3,reports
+social,eslicarbazepine,nausea and vomiting symptoms,2016Q1,prr,3,reports
+social,estradiol,alopecias,2014Q1,prr,3,reports
+social,estradiol,physical examination procedures and organ system status,2009Q3,prr,3,reports
+social,"estradiol transdermal patch patch, weekly",physical examination procedures and organ system status,2018Q3,prr,3,reports
+social,estrogens,physical examination procedures and organ system status,2011Q4,prr,3,reports
+social,"estrogens, conjugated (usp)",apocrine and eccrine gland disorders,2011Q4,prr,3,reports
+social,"estrogens, conjugated (usp)",physical examination procedures and organ system status,2010Q1,prr,3,reports
+social,eszopiclone,disturbances in initiating and maintaining sleep,2010Q3,prr,3,reports
+social,eszopiclone,dyssomnias,2010Q1,prr,3,reports
+social,ethinyl estradiol,depressive disorders,2008Q2,prr,3,reports
+social,ethinyl estradiol,headaches nec,2008Q1,prr,3,reports
+social,ethinyl estradiol,nausea and vomiting symptoms,2009Q4,prr,3,reports
+social,ethinyl estradiol,physical examination procedures and organ system status,2007Q4,prr,3,reports
+social,everolimus,asthenic conditions,2018Q1,prr,3,reports
+social,exemestane,asthenic conditions,2011Q2,prr,3,reports
+social,exemestane,disturbances in initiating and maintaining sleep,2013Q2,prr,3,reports
+social,exemestane,joint related signs and symptoms,2009Q4,prr,3,reports
+social,exemestane,muscle pains,2013Q3,prr,3,reports
+social,ezetimibe,asthenic conditions,2008Q4,prr,3,reports
+social,ezetimibe,headaches nec,2008Q2,prr,3,reports
+social,ezetimibe,joint related signs and symptoms,2009Q1,prr,3,reports
+social,ezetimibe,muscle pains,2009Q4,prr,3,reports
+social,fenofibrate,joint related signs and symptoms,2010Q2,prr,3,reports
+social,fenofibrate,muscle pains,2009Q1,prr,3,reports
+social,"fentanyl patch, transdermal 72 hours",gastrointestinal atonic and hypomotility disorders nec,2010Q1,prr,3,reports
+social,"fentanyl patch, transdermal 72 hours",nausea and vomiting symptoms,2012Q3,prr,3,reports
+social,flecainide,asthenic conditions,2014Q2,prr,3,reports
+social,flecainide,cardiac signs and symptoms nec,2011Q4,prr,3,reports
+social,flecainide,gastrointestinal atonic and hypomotility disorders nec,2010Q1,prr,3,reports
+social,fluconazole tablet azole antifungals-systemic,alopecias,2010Q2,prr,3,reports
+social,fluconazole tablet azole antifungals-systemic,nausea and vomiting symptoms,2008Q3,prr,3,reports
+social,fluconazole tablet azole antifungals-systemic,"rashes, eruptions and exanthems nec",2012Q2,prr,3,reports
+social,fluoxetine,anxiety symptoms,2008Q1,prr,3,reports
+social,fluoxetine,apocrine and eccrine gland disorders,2008Q1,prr,3,reports
+social,fluoxetine,disturbances in initiating and maintaining sleep,2009Q1,prr,3,reports
+social,fluoxetine,suicidal and self-injurious behaviour,2010Q4,prr,3,reports
+social,fluvastatin,joint related signs and symptoms,2015Q1,prr,3,reports
+social,forteo pen injector,asthenic conditions,2011Q2,prr,3,reports
+social,forteo pen injector,joint related signs and symptoms,2011Q3,prr,3,reports
+social,fosfomycin,cardiac signs and symptoms nec,2016Q3,prr,3,reports
+social,fosfomycin,diarrhoea (excl infective),2015Q3,prr,3,reports
+social,fosfomycin,headaches nec,2016Q3,prr,3,reports
+social,furosemide,cardiac signs and symptoms nec,2010Q2,prr,3,reports
+social,furosemide,headaches nec,2010Q2,prr,3,reports
+social,gabapentin,cardiac signs and symptoms nec,2007Q4,prr,3,reports
+social,gabapentin,dyssomnias,2009Q3,prr,3,reports
+social,gabapentin,neurologic visual problems nec,2013Q3,prr,3,reports
+social,gabapentin,oral dryness and saliva altered,2008Q1,prr,3,reports
+social,gabapentin,physical examination procedures and organ system status,2008Q2,prr,3,reports
+social,gabapentin,suicidal and self-injurious behaviour,2011Q1,prr,3,reports
+social,"gabapentin tablet, extended release 24 hr",cardiac signs and symptoms nec,2010Q3,prr,3,reports
+social,"gabapentin tablet, extended release 24 hr",dyssomnias,2010Q3,prr,3,reports
+social,"gabapentin tablet, extended release 24 hr",neurologic visual problems nec,2014Q3,prr,3,reports
+social,gardasil vial,headaches nec,2012Q1,prr,3,reports
+social,gemfibrozil,muscle pains,2014Q2,prr,3,reports
+social,gemifloxacin,"rashes, eruptions and exanthems nec",2009Q2,prr,3,reports
+social,glycolax 17 gram/dose oral powder,gastrointestinal atonic and hypomotility disorders nec,2008Q2,prr,3,reports
+social,glycopyrronium,apocrine and eccrine gland disorders,2009Q2,prr,3,reports
+social,glycopyrronium,oral dryness and saliva altered,2009Q4,prr,3,reports
+social,guaifenesin,cardiac signs and symptoms nec,2010Q4,prr,3,reports
+social,guaifenesin,diarrhoea (excl infective),2009Q3,prr,3,reports
+social,guaifenesin,dyssomnias,2009Q1,prr,3,reports
+social,guaifenesin,nausea and vomiting symptoms,2009Q3,prr,3,reports
+social,guanfacine,dyssomnias,2013Q2,prr,3,reports
+social,hizentra vial,asthenic conditions,2014Q4,prr,3,reports
+social,homatropine,headaches nec,2012Q2,prr,3,reports
+social,homatropine,nausea and vomiting symptoms,2011Q4,prr,3,reports
+social,humira syringe kit,"rashes, eruptions and exanthems nec",2015Q4,prr,3,reports
+social,hydralazine,headaches nec,2013Q2,prr,3,reports
+social,hydrochlorothiazide,alopecias,2013Q1,prr,3,reports
+social,hydrochlorothiazide,asthenic conditions,2008Q2,prr,3,reports
+social,hydrochlorothiazide,breathing abnormalities,2010Q1,prr,3,reports
+social,hydrochlorothiazide,cardiac signs and symptoms nec,2008Q2,prr,3,reports
+social,hydrochlorothiazide,headaches nec,2007Q4,prr,3,reports
+social,hydrochlorothiazide,neurologic visual problems nec,2008Q3,prr,3,reports
+social,hydrochlorothiazide,"rashes, eruptions and exanthems nec",2009Q3,prr,3,reports
+social,hydrochlorothiazide,rate and rhythm disorders nec,2012Q4,prr,3,reports
+social,hydrocodone,cardiac signs and symptoms nec,2010Q3,prr,3,reports
+social,hydromorphone,dyssomnias,2010Q3,prr,3,reports
+social,hydromorphone,nausea and vomiting symptoms,2010Q1,prr,3,reports
+social,hydroxychloroquine,alopecias,2010Q1,prr,3,reports
+social,hydroxychloroquine,asthenic conditions,2008Q3,prr,3,reports
+social,hydroxychloroquine,diarrhoea (excl infective),2009Q4,prr,3,reports
+social,hydroxychloroquine,nausea and vomiting symptoms,2008Q2,prr,3,reports
+social,hydroxychloroquine,"rashes, eruptions and exanthems nec",2009Q1,prr,3,reports
+social,hydroxyurea,asthenic conditions,2019Q1,prr,3,reports
+social,hydroxyzine,anxiety symptoms,2010Q2,prr,3,reports
+social,hydroxyzine,dyssomnias,2009Q1,prr,3,reports
+social,hydroxyzine,"rashes, eruptions and exanthems nec",2008Q4,prr,3,reports
+social,hyoscyamine,oral dryness and saliva altered,2008Q4,prr,3,reports
+social,"hypercare solution, non-",apocrine and eccrine gland disorders,2010Q4,prr,3,reports
+social,ibandronate,ischaemic coronary artery disorders,2014Q2,prr,3,reports
+social,ibandronate,joint related signs and symptoms,2012Q4,prr,3,reports
+social,ibuprofen,headaches nec,2009Q3,prr,3,reports
+social,iloperidone,asthenic conditions,2014Q2,prr,3,reports
+social,iloperidone,cardiac signs and symptoms nec,2011Q2,prr,3,reports
+social,iloperidone,oral dryness and saliva altered,2010Q4,prr,3,reports
+social,imatinib,asthenic conditions,2013Q3,prr,3,reports
+social,imatinib,diarrhoea (excl infective),2010Q3,prr,3,reports
+social,imatinib,nausea and vomiting symptoms,2010Q1,prr,3,reports
+social,imatinib,physical examination procedures and organ system status,2010Q3,prr,3,reports
+social,imipramine,apocrine and eccrine gland disorders,2009Q2,prr,3,reports
+social,imipramine,oral dryness and saliva altered,2011Q1,prr,3,reports
+social,indomethacin,cardiac signs and symptoms nec,2020Q1,prr,3,reports
+social,"indomethacin capsule, extended release",cardiac signs and symptoms nec,2011Q1,prr,3,reports
+social,"indomethacin capsule, extended release",diarrhoea (excl infective),2016Q3,prr,3,reports
+social,isoniazid,headaches nec,2013Q3,prr,3,reports
+social,isosorbide,headaches nec,2012Q3,prr,3,reports
+social,isotretinoin,asthenic conditions,2010Q2,prr,3,reports
+social,isotretinoin capsule,asthenic conditions,2020Q1,prr,3,reports
+social,jolivette,physical examination procedures and organ system status,2012Q2,prr,3,reports
+social,junel fe,depressive disorders,2012Q2,prr,3,reports
+social,junel fe,headaches nec,2012Q3,prr,3,reports
+social,junel fe,nausea and vomiting symptoms,2013Q4,prr,3,reports
+social,junel fe tablet,physical examination procedures and organ system status,2013Q2,prr,3,reports
+social,kenalog-40 vial,asthenic conditions,2013Q3,prr,3,reports
+social,kenalog-40 vial,disturbances in initiating and maintaining sleep,2013Q4,prr,3,reports
+social,kenalog-40 vial,"rashes, eruptions and exanthems nec",2013Q2,prr,3,reports
+social,ketoconazole,"rashes, eruptions and exanthems nec",2009Q2,prr,3,reports
+social,labetalol,asthenic conditions,2014Q3,prr,3,reports
+social,labetalol,breathing abnormalities,2017Q1,prr,3,reports
+social,labetalol,cardiac signs and symptoms nec,2009Q1,prr,3,reports
+social,lactaid fast act,diarrhoea (excl infective),2017Q2,prr,3,reports
+social,lactaid fast act,nausea and vomiting symptoms,2014Q1,prr,3,reports
+social,lactose,nausea and vomiting symptoms,2011Q1,prr,3,reports
+social,lamisil tablet,nausea and vomiting symptoms,2012Q1,prr,3,reports
+social,lamisil tablet,"rashes, eruptions and exanthems nec",2015Q2,prr,3,reports
+social,lamotrigine,alopecias,2013Q2,prr,3,reports
+social,lamotrigine,disturbances in initiating and maintaining sleep,2008Q2,prr,3,reports
+social,lamotrigine,neurologic visual problems nec,2011Q1,prr,3,reports
+social,lamotrigine,physical examination procedures and organ system status,2009Q3,prr,3,reports
+social,lamotrigine,"rashes, eruptions and exanthems nec",2007Q4,prr,3,reports
+social,lamotrigine,suicidal and self-injurious behaviour,2009Q4,prr,3,reports
+social,ledipasvir,disturbances in initiating and maintaining sleep,2015Q2,prr,3,reports
+social,ledipasvir,headaches nec,2015Q2,prr,3,reports
+social,leflunomide,alopecias,2014Q2,prr,3,reports
+social,leflunomide,diarrhoea (excl infective),2013Q2,prr,3,reports
+social,leflunomide,nausea and vomiting symptoms,2009Q1,prr,3,reports
+social,letrozole,alopecias,2011Q3,prr,3,reports
+social,letrozole,apocrine and eccrine gland disorders,2008Q1,prr,3,reports
+social,letrozole,asthenic conditions,2014Q1,prr,3,reports
+social,letrozole,cardiac signs and symptoms nec,2014Q3,prr,3,reports
+social,letrozole,disturbances in initiating and maintaining sleep,2009Q3,prr,3,reports
+social,letrozole,joint related signs and symptoms,2008Q3,prr,3,reports
+social,letrozole,muscle pains,2014Q1,prr,3,reports
+social,letrozole,physical examination procedures and organ system status,2008Q1,prr,3,reports
+social,levetiracetam,anxiety symptoms,2011Q4,prr,3,reports
+social,levetiracetam,asthenic conditions,2008Q1,prr,3,reports
+social,levetiracetam,cardiac signs and symptoms nec,2008Q2,prr,3,reports
+social,levetiracetam,depressive disorders,2010Q4,prr,3,reports
+social,levetiracetam,dyssomnias,2008Q2,prr,3,reports
+social,levetiracetam tablet for suspension,asthenic conditions,2017Q1,prr,3,reports
+social,levocetirizine,dyssomnias,2008Q4,prr,3,reports
+social,levofloxacin,diarrhoea (excl infective),2008Q3,prr,3,reports
+social,levofloxacin,disturbances in initiating and maintaining sleep,2008Q4,prr,3,reports
+social,levofloxacin,ischaemic coronary artery disorders,2019Q1,prr,3,reports
+social,levofloxacin,joint related signs and symptoms,2008Q3,prr,3,reports
+social,levofloxacin,muscle pains,2009Q1,prr,3,reports
+social,levomilnacipran,anxiety symptoms,2014Q3,prr,3,reports
+social,levonorgestrel,cardiac signs and symptoms nec,2014Q3,prr,3,reports
+social,levora-28,physical examination procedures and organ system status,2012Q3,prr,3,reports
+social,levora-28 tablet,physical examination procedures and organ system status,2014Q4,prr,3,reports
+social,levothyroxine,alopecias,2008Q2,prr,3,reports
+social,levothyroxine,apocrine and eccrine gland disorders,2008Q4,prr,3,reports
+social,levothyroxine,asthenic conditions,2009Q3,prr,3,reports
+social,levothyroxine,cardiac signs and symptoms nec,2009Q4,prr,3,reports
+social,levothyroxine,depressive disorders,2011Q2,prr,3,reports
+social,levothyroxine,ischaemic coronary artery disorders,2015Q3,prr,3,reports
+social,levothyroxine,physical examination procedures and organ system status,2008Q3,prr,3,reports
+social,linaclotide,diarrhoea (excl infective),2014Q2,prr,3,reports
+social,linaclotide,gastrointestinal atonic and hypomotility disorders nec,2013Q4,prr,3,reports
+social,linezolid,nausea and vomiting symptoms,2014Q2,prr,3,reports
+social,lisdexamfetamine,anxiety symptoms,2016Q1,prr,3,reports
+social,lisdexamfetamine,depressive disorders,2012Q4,prr,3,reports
+social,lisdexamfetamine,disturbances in initiating and maintaining sleep,2009Q1,prr,3,reports
+social,lisdexamfetamine,gastrointestinal atonic and hypomotility disorders nec,2008Q4,prr,3,reports
+social,lisdexamfetamine,headaches nec,2008Q1,prr,3,reports
+social,lisdexamfetamine,oral dryness and saliva altered,2008Q1,prr,3,reports
+social,lisinopril solution,alopecias,2008Q4,prr,3,reports
+social,lisinopril solution,asthenic conditions,2008Q4,prr,3,reports
+social,lisinopril solution,cardiac signs and symptoms nec,2009Q2,prr,3,reports
+social,lisinopril solution,ischaemic coronary artery disorders,2011Q3,prr,3,reports
+social,lisinopril solution,joint related signs and symptoms,2008Q4,prr,3,reports
+social,lisinopril solution,muscle pains,2008Q1,prr,3,reports
+social,lisinopril solution,neurologic visual problems nec,2009Q1,prr,3,reports
+social,lisinopril solution,"rashes, eruptions and exanthems nec",2011Q3,prr,3,reports
+social,lithium carbonate,nausea and vomiting symptoms,2009Q3,prr,3,reports
+social,lithium carbonate,oral dryness and saliva altered,2012Q3,prr,3,reports
+social,lithium carbonate,physical examination procedures and organ system status,2010Q3,prr,3,reports
+social,loestrin fe,physical examination procedures and organ system status,2012Q3,prr,3,reports
+social,lorazepam,anxiety symptoms,2008Q1,prr,3,reports
+social,lorazepam,dyssomnias,2008Q2,prr,3,reports
+social,lorazepam,neurologic visual problems nec,2015Q1,prr,3,reports
+social,lorazepam concentrate,anxiety symptoms,2009Q4,prr,3,reports
+social,lorazepam concentrate,disturbances in initiating and maintaining sleep,2015Q1,prr,3,reports
+social,lorcaserin,headaches nec,2014Q1,prr,3,reports
+social,lorcaserin,oral dryness and saliva altered,2014Q3,prr,3,reports
+social,losartan,headaches nec,2011Q1,prr,3,reports
+social,losartan,"rashes, eruptions and exanthems nec",2014Q2,prr,3,reports
+social,"lovastatin tablet, extended release 24 hr",asthenic conditions,2009Q3,prr,3,reports
+social,"lovastatin tablet, extended release 24 hr",disturbances in initiating and maintaining sleep,2009Q2,prr,3,reports
+social,"lovastatin tablet, extended release 24 hr",muscle pains,2011Q4,prr,3,reports
+social,lubiprostone,breathing abnormalities,2009Q3,prr,3,reports
+social,lubiprostone,diarrhoea (excl infective),2013Q3,prr,3,reports
+social,lubiprostone,gastrointestinal atonic and hypomotility disorders nec,2008Q1,prr,3,reports
+social,lubiprostone,nausea and vomiting symptoms,2008Q1,prr,3,reports
+social,lupron depot 7.5 mg intramuscular syringe kit,apocrine and eccrine gland disorders,2015Q2,prr,3,reports
+social,lupron depot 7.5 mg intramuscular syringe kit,joint related signs and symptoms,2016Q2,prr,3,reports
+social,lupron depot syringe kit lhrh(gnrh) agonist analog pituitary suppressants,apocrine and eccrine gland disorders,2011Q2,prr,3,reports
+social,lupron depot syringe kit lhrh(gnrh) agonist analog pituitary suppressants,disturbances in initiating and maintaining sleep,2010Q1,prr,3,reports
+social,lurasidone,anxiety symptoms,2013Q1,prr,3,reports
+social,lurasidone,dyssomnias,2012Q2,prr,3,reports
+social,lurasidone,physical examination procedures and organ system status,2012Q3,prr,3,reports
+social,meclizine,cardiac signs and symptoms nec,2008Q1,prr,3,reports
+social,meclizine,dyssomnias,2008Q4,prr,3,reports
+social,medroxyprogesterone,headaches nec,2012Q2,prr,3,reports
+social,meloxicam,breathing abnormalities,2013Q4,prr,3,reports
+social,meloxicam,diarrhoea (excl infective),2009Q2,prr,3,reports
+social,meloxicam,ischaemic coronary artery disorders,2008Q4,prr,3,reports
+social,meloxicam,joint related signs and symptoms,2009Q4,prr,3,reports
+social,meloxicam,"rashes, eruptions and exanthems nec",2012Q2,prr,3,reports
+social,meperidine,nausea and vomiting symptoms,2013Q3,prr,3,reports
+social,meperidine,oral dryness and saliva altered,2012Q3,prr,3,reports
+social,mercaptopurine,alopecias,2009Q2,prr,3,reports
+social,mercaptopurine,nausea and vomiting symptoms,2011Q4,prr,3,reports
+social,mesalamine,alopecias,2012Q1,prr,3,reports
+social,mesalamine,headaches nec,2010Q2,prr,3,reports
+social,mesalamine,joint related signs and symptoms,2012Q1,prr,3,reports
+social,metaxalone,dyssomnias,2010Q2,prr,3,reports
+social,metformin,diarrhoea (excl infective),2008Q1,prr,3,reports
+social,metformin,nausea and vomiting symptoms,2009Q3,prr,3,reports
+social,metformin hcl solution,diarrhoea (excl infective),2008Q2,prr,3,reports
+social,metformin hcl solution,nausea and vomiting symptoms,2008Q3,prr,3,reports
+social,methadone,gastrointestinal atonic and hypomotility disorders nec,2010Q4,prr,3,reports
+social,"methadone hcl tablet, soluble",apocrine and eccrine gland disorders,2011Q2,prr,3,reports
+social,"methadone hcl tablet, soluble",gastrointestinal atonic and hypomotility disorders nec,2008Q4,prr,3,reports
+social,methocarbamol,dyssomnias,2008Q3,prr,3,reports
+social,methotrexate,alopecias,2014Q1,prr,3,reports
+social,methotrexate,asthenic conditions,2013Q2,prr,3,reports
+social,methotrexate,nausea and vomiting symptoms,2012Q1,prr,3,reports
+social,methylphenidate,asthenic conditions,2008Q1,prr,3,reports
+social,methylphenidate,depressive disorders,2009Q2,prr,3,reports
+social,methylphenidate,dyssomnias,2009Q1,prr,3,reports
+social,methylphenidate,headaches nec,2009Q1,prr,3,reports
+social,"methylphenidate tablet,chewable,immediate release and extended release,biphasic 24 hr (tablet,chew,immed-exten.rel.biphase 24hr)",apocrine and eccrine gland disorders,2010Q4,prr,3,reports
+social,methylprednisolone,apocrine and eccrine gland disorders,2011Q1,prr,3,reports
+social,methylprednisolone,cardiac signs and symptoms nec,2009Q1,prr,3,reports
+social,methylprednisolone,"rashes, eruptions and exanthems nec",2013Q1,prr,3,reports
+social,metoclopramide,anxiety symptoms,2008Q1,prr,3,reports
+social,metoclopramide,depressive disorders,2008Q4,prr,3,reports
+social,metoclopramide,disturbances in initiating and maintaining sleep,2009Q2,prr,3,reports
+social,metoclopramide,nausea and vomiting symptoms,2008Q3,prr,3,reports
+social,metoprolol,alopecias,2010Q2,prr,3,reports
+social,metoprolol,anxiety symptoms,2008Q3,prr,3,reports
+social,metoprolol,asthenic conditions,2009Q4,prr,3,reports
+social,metoprolol,breathing abnormalities,2008Q4,prr,3,reports
+social,metoprolol,cardiac signs and symptoms nec,2010Q2,prr,3,reports
+social,metoprolol,depressive disorders,2008Q1,prr,3,reports
+social,metoprolol,ischaemic coronary artery disorders,2011Q4,prr,3,reports
+social,metoprolol,physical examination procedures and organ system status,2009Q1,prr,3,reports
+social,metoprolol,rate and rhythm disorders nec,2016Q2,prr,3,reports
+social,metrogel-vaginal gel with applicator,diarrhoea (excl infective),2012Q1,prr,3,reports
+social,metronidazole,cardiac signs and symptoms nec,2009Q2,prr,3,reports
+social,metronidazole,diarrhoea (excl infective),2008Q4,prr,3,reports
+social,metronidazole,headaches nec,2007Q4,prr,3,reports
+social,metronidazole,nausea and vomiting symptoms,2008Q1,prr,3,reports
+social,microgestin fe tablet,asthenic conditions,2013Q2,prr,3,reports
+social,microgestin fe tablet,nausea and vomiting symptoms,2013Q2,prr,3,reports
+social,milnacipran,apocrine and eccrine gland disorders,2009Q3,prr,3,reports
+social,milnacipran,cardiac signs and symptoms nec,2011Q2,prr,3,reports
+social,milnacipran,gastrointestinal atonic and hypomotility disorders nec,2010Q4,prr,3,reports
+social,milnacipran,headaches nec,2009Q3,prr,3,reports
+social,milnacipran,muscle pains,2010Q2,prr,3,reports
+social,milnacipran,nausea and vomiting symptoms,2009Q3,prr,3,reports
+social,minocycline,alopecias,2009Q2,prr,3,reports
+social,minocycline,breathing abnormalities,2015Q3,prr,3,reports
+social,minocycline,cardiac signs and symptoms nec,2008Q2,prr,3,reports
+social,minocycline,headaches nec,2008Q1,prr,3,reports
+social,minocycline,joint related signs and symptoms,2009Q2,prr,3,reports
+social,minocycline,nausea and vomiting symptoms,2009Q2,prr,3,reports
+social,minocycline,neurologic visual problems nec,2012Q1,prr,3,reports
+social,mirabegron,headaches nec,2014Q2,prr,3,reports
+social,mirabegron,oral dryness and saliva altered,2014Q3,prr,3,reports
+social,miralax 17 gram packet,gastrointestinal atonic and hypomotility disorders nec,2008Q4,prr,3,reports
+social,mirena intrauterine device,alopecias,2008Q2,prr,3,reports
+social,mirena intrauterine device,asthenic conditions,2011Q2,prr,3,reports
+social,mirena intrauterine device,headaches nec,2008Q1,prr,3,reports
+social,mirena intrauterine device,joint related signs and symptoms,2008Q3,prr,3,reports
+social,mirena intrauterine device,physical examination procedures and organ system status,2008Q1,prr,3,reports
+social,mirtazapine,anxiety symptoms,2008Q4,prr,3,reports
+social,mirtazapine,depressive disorders,2009Q1,prr,3,reports
+social,mirtazapine,disturbances in initiating and maintaining sleep,2012Q1,prr,3,reports
+social,mirtazapine,dyssomnias,2014Q2,prr,3,reports
+social,mirtazapine,physical examination procedures and organ system status,2009Q2,prr,3,reports
+social,misoprostol,diarrhoea (excl infective),2016Q3,prr,3,reports
+social,misoprostol,nausea and vomiting symptoms,2015Q4,prr,3,reports
+social,modafinil,asthenic conditions,2007Q4,prr,3,reports
+social,morniflumate,cardiac signs and symptoms nec,2010Q3,prr,3,reports
+social,morniflumate,disturbances in initiating and maintaining sleep,2010Q1,prr,3,reports
+social,morniflumate,headaches nec,2009Q1,prr,3,reports
+social,morniflumate,neurologic visual problems nec,2011Q2,prr,3,reports
+social,morphine,gastrointestinal atonic and hypomotility disorders nec,2008Q1,prr,3,reports
+social,"morphine sulfate er capsule, extended release multiphase 24 hr",gastrointestinal atonic and hypomotility disorders nec,2014Q4,prr,3,reports
+social,moviprep 100 g-7.5 g-2.691 g-4.7 g oral powder packet,nausea and vomiting symptoms,2013Q2,prr,3,reports
+social,moxifloxacin,cardiac signs and symptoms nec,2007Q4,prr,3,reports
+social,moxifloxacin,diarrhoea (excl infective),2008Q2,prr,3,reports
+social,moxifloxacin,ischaemic coronary artery disorders,2010Q2,prr,3,reports
+social,moxifloxacin,nausea and vomiting symptoms,2008Q2,prr,3,reports
+social,moxifloxacin,rate and rhythm disorders nec,2009Q1,prr,3,reports
+social,"mucinex d tablet, extended release 12 hr",headaches nec,2011Q3,prr,3,reports
+social,mycophenolate,alopecias,2010Q1,prr,3,reports
+social,mycophenolate,diarrhoea (excl infective),2010Q2,prr,3,reports
+social,mycophenolate,gastrointestinal atonic and hypomotility disorders nec,2012Q1,prr,3,reports
+social,naloxegol,nausea and vomiting symptoms,2018Q3,prr,3,reports
+social,naltrexone,nausea and vomiting symptoms,2014Q2,prr,3,reports
+social,naproxen,dyssomnias,2014Q4,prr,3,reports
+social,naproxen,headaches nec,2008Q3,prr,3,reports
+social,naproxen,nausea and vomiting symptoms,2009Q1,prr,3,reports
+social,"nasonex aerosol, spray with pump",headaches nec,2014Q3,prr,3,reports
+social,nebivolol,alopecias,2009Q3,prr,3,reports
+social,nebivolol,asthenic conditions,2008Q3,prr,3,reports
+social,nebivolol,breathing abnormalities,2009Q4,prr,3,reports
+social,nebivolol,cardiac signs and symptoms nec,2013Q4,prr,3,reports
+social,nebivolol,ischaemic coronary artery disorders,2010Q1,prr,3,reports
+social,nexplanon implant,physical examination procedures and organ system status,2014Q2,prr,3,reports
+social,nifedipine,asthenic conditions,2014Q1,prr,3,reports
+social,nifedipine,headaches nec,2010Q1,prr,3,reports
+social,nintedanib,nausea and vomiting symptoms,2020Q1,prr,3,reports
+social,nitrofurantoin,breathing abnormalities,2011Q1,prr,3,reports
+social,nitrofurantoin,diarrhoea (excl infective),2009Q1,prr,3,reports
+social,nitrofurantoin,headaches nec,2009Q4,prr,3,reports
+social,nitrofurantoin,joint related signs and symptoms,2009Q4,prr,3,reports
+social,nitrofurantoin,nausea and vomiting symptoms,2009Q1,prr,3,reports
+social,nitrofurantoin,"rashes, eruptions and exanthems nec",2017Q3,prr,3,reports
+social,nitrofurantoin mono-macro,headaches nec,2010Q3,prr,3,reports
+social,"nitrofurantoin suspension, (final dose form)",cardiac signs and symptoms nec,2014Q3,prr,3,reports
+social,"nitrofurantoin suspension, (final dose form)",headaches nec,2014Q3,prr,3,reports
+social,"nitrofurantoin suspension, (final dose form)",nausea and vomiting symptoms,2015Q3,prr,3,reports
+social,nora-be,headaches nec,2013Q1,prr,3,reports
+social,nora-be,physical examination procedures and organ system status,2013Q4,prr,3,reports
+social,norethindrone,headaches nec,2009Q3,prr,3,reports
+social,norethindrone,physical examination procedures and organ system status,2009Q1,prr,3,reports
+social,nortrel 1/35 (28) 1 mg-35 mcg tablet,headaches nec,2010Q1,prr,3,reports
+social,nortrel 1/35 (28) 1 mg-35 mcg tablet,nausea and vomiting symptoms,2013Q1,prr,3,reports
+social,nortriptyline,gastrointestinal atonic and hypomotility disorders nec,2008Q3,prr,3,reports
+social,nortriptyline,oral dryness and saliva altered,2008Q2,prr,3,reports
+social,nortriptyline,physical examination procedures and organ system status,2009Q2,prr,3,reports
+social,"nuvaring ring, vaginal",physical examination procedures and organ system status,2009Q1,prr,3,reports
+social,olanzapine,anxiety symptoms,2010Q3,prr,3,reports
+social,olanzapine,physical examination procedures and organ system status,2008Q3,prr,3,reports
+social,olmesartan,asthenic conditions,2009Q1,prr,3,reports
+social,olmesartan,dyssomnias,2009Q2,prr,3,reports
+social,omega-3 acid ethyl esters (usp),diarrhoea (excl infective),2013Q3,prr,3,reports
+social,omeprazole,alopecias,2009Q2,prr,3,reports
+social,omeprazole,asthenic conditions,2010Q2,prr,3,reports
+social,omeprazole,cardiac signs and symptoms nec,2011Q1,prr,3,reports
+social,omeprazole,joint related signs and symptoms,2011Q2,prr,3,reports
+social,"omeprazole capsule,delayed release (enteric coated)",apocrine and eccrine gland disorders,2014Q1,prr,3,reports
+social,"omeprazole capsule,delayed release (enteric coated)",asthenic conditions,2009Q4,prr,3,reports
+social,"omeprazole capsule,delayed release (enteric coated)",gastrointestinal atonic and hypomotility disorders nec,2009Q4,prr,3,reports
+social,"omeprazole capsule,delayed release (enteric coated)",joint related signs and symptoms,2010Q2,prr,3,reports
+social,"omeprazole capsule,delayed release (enteric coated)",physical examination procedures and organ system status,2009Q2,prr,3,reports
+social,"omnaris aerosol, spray with pump",headaches nec,2011Q2,prr,3,reports
+social,ondansetron,gastrointestinal atonic and hypomotility disorders nec,2009Q2,prr,3,reports
+social,ondansetron,nausea and vomiting symptoms,2008Q1,prr,3,reports
+social,orencia vial,physical examination procedures and organ system status,2009Q4,prr,3,reports
+social,ortho tri-cyclen,depressive disorders,2016Q1,prr,3,reports
+social,ortho tri-cyclen,nausea and vomiting symptoms,2015Q2,prr,3,reports
+social,ortho tri-cyclen,physical examination procedures and organ system status,2015Q2,prr,3,reports
+social,ortho tri-cyclen lo,depressive disorders,2012Q4,prr,3,reports
+social,ortho tri-cyclen lo,physical examination procedures and organ system status,2009Q2,prr,3,reports
+social,ortho-cyclen,headaches nec,2009Q4,prr,3,reports
+social,ortho-cyclen,nausea and vomiting symptoms,2011Q2,prr,3,reports
+social,oseltamivir,disturbances in initiating and maintaining sleep,2017Q1,prr,3,reports
+social,oseltamivir,nausea and vomiting symptoms,2009Q1,prr,3,reports
+social,ospemifene,apocrine and eccrine gland disorders,2015Q3,prr,3,reports
+social,ospemifene,disturbances in initiating and maintaining sleep,2016Q1,prr,3,reports
+social,ospemifene,physical examination procedures and organ system status,2015Q3,prr,3,reports
+social,"otezla tablet, dose pack",diarrhoea (excl infective),2016Q2,prr,3,reports
+social,"otezla tablet, dose pack",headaches nec,2015Q2,prr,3,reports
+social,"otezla tablet, dose pack",nausea and vomiting symptoms,2015Q2,prr,3,reports
+social,oxcarbazepine,alopecias,2009Q1,prr,3,reports
+social,oxcarbazepine tablet,anxiety symptoms,2009Q2,prr,3,reports
+social,oxybate,nausea and vomiting symptoms,2013Q4,prr,3,reports
+social,oxybate,oral dryness and saliva altered,2016Q4,prr,3,reports
+social,oxybutynin,gastrointestinal atonic and hypomotility disorders nec,2016Q3,prr,3,reports
+social,oxybutynin,oral dryness and saliva altered,2009Q3,prr,3,reports
+social,oxycodone,anxiety symptoms,2008Q3,prr,3,reports
+social,oxycodone,apocrine and eccrine gland disorders,2011Q3,prr,3,reports
+social,oxycodone,gastrointestinal atonic and hypomotility disorders nec,2008Q3,prr,3,reports
+social,"oxycodone tablet, oral only",apocrine and eccrine gland disorders,2010Q4,prr,3,reports
+social,"oxycodone tablet, oral only",gastrointestinal atonic and hypomotility disorders nec,2010Q1,prr,3,reports
+social,oxymorphone,dyssomnias,2010Q2,prr,3,reports
+social,paliperidone,physical examination procedures and organ system status,2011Q1,prr,3,reports
+social,pantoprazole,headaches nec,2010Q4,prr,3,reports
+social,pantoprazole,physical examination procedures and organ system status,2008Q4,prr,3,reports
+social,paragard t 380-a intrauterine device,alopecias,2014Q4,prr,3,reports
+social,paragard t 380-a intrauterine device,headaches nec,2010Q3,prr,3,reports
+social,paragard t 380-a intrauterine device,physical examination procedures and organ system status,2011Q4,prr,3,reports
+social,paroxetine,anxiety symptoms,2008Q1,prr,3,reports
+social,paroxetine,physical examination procedures and organ system status,2009Q1,prr,3,reports
+social,paroxetine,suicidal and self-injurious behaviour,2010Q2,prr,3,reports
+social,"paxil suspension, (final dose form)",anxiety symptoms,2007Q4,prr,3,reports
+social,"paxil suspension, (final dose form)",apocrine and eccrine gland disorders,2009Q4,prr,3,reports
+social,"paxil suspension, (final dose form)",depressive disorders,2008Q3,prr,3,reports
+social,pazopanib,diarrhoea (excl infective),2012Q2,prr,3,reports
+social,peginterferon alfa-2b kit,headaches nec,2010Q4,prr,3,reports
+social,pentosan polysulfate,alopecias,2009Q4,prr,3,reports
+social,phenazopyridine,headaches nec,2013Q4,prr,3,reports
+social,phenazopyridine,nausea and vomiting symptoms,2014Q3,prr,3,reports
+social,phentermine,cardiac signs and symptoms nec,2017Q4,prr,3,reports
+social,phentermine,gastrointestinal atonic and hypomotility disorders nec,2009Q4,prr,3,reports
+social,phentermine,oral dryness and saliva altered,2007Q4,prr,3,reports
+social,phentermine,rate and rhythm disorders nec,2010Q1,prr,3,reports
+social,pilocarpine,apocrine and eccrine gland disorders,2017Q1,prr,3,reports
+social,pilocarpine,oral dryness and saliva altered,2014Q3,prr,3,reports
+social,pioglitazone,breathing abnormalities,2010Q1,prr,3,reports
+social,pioglitazone,physical examination procedures and organ system status,2008Q1,prr,3,reports
+social,pitavastatin,muscle pains,2013Q2,prr,3,reports
+social,plenvu 140 gram-9 gram-5.2 gram powder pack,nausea and vomiting symptoms,2019Q4,prr,3,reports
+social,polyethylene glycol 3350,gastrointestinal atonic and hypomotility disorders nec,2012Q4,prr,3,reports
+social,pramipexole,disturbances in initiating and maintaining sleep,2013Q3,prr,3,reports
+social,pramipexole,nausea and vomiting symptoms,2010Q2,prr,3,reports
+social,pravastatin,asthenic conditions,2010Q2,prr,3,reports
+social,pravastatin,joint related signs and symptoms,2010Q2,prr,3,reports
+social,pravastatin,muscle pains,2009Q4,prr,3,reports
+social,prednisone,anxiety symptoms,2014Q3,prr,3,reports
+social,prednisone,physical examination procedures and organ system status,2018Q1,prr,3,reports
+social,prednisone concentrate,apocrine and eccrine gland disorders,2009Q2,prr,3,reports
+social,prednisone concentrate,breathing abnormalities,2009Q2,prr,3,reports
+social,prednisone concentrate,joint related signs and symptoms,2011Q4,prr,3,reports
+social,prednisone concentrate,physical examination procedures and organ system status,2008Q2,prr,3,reports
+social,prednisone concentrate,"rashes, eruptions and exanthems nec",2010Q4,prr,3,reports
+social,prednisone concentrate,rate and rhythm disorders nec,2011Q4,prr,3,reports
+social,"prednisone tablet, delayed release (enteric coated)",apocrine and eccrine gland disorders,2014Q1,prr,3,reports
+social,pregabalin,cardiac signs and symptoms nec,2007Q4,prr,3,reports
+social,pregabalin,dyssomnias,2008Q4,prr,3,reports
+social,pregabalin,neurologic visual problems nec,2008Q2,prr,3,reports
+social,pregabalin,physical examination procedures and organ system status,2007Q4,prr,3,reports
+social,prepopik 10 mg-3.5 gram-12 gram oral powder packet,headaches nec,2018Q1,prr,3,reports
+social,prepopik 10 mg-3.5 gram-12 gram oral powder packet,nausea and vomiting symptoms,2018Q4,prr,3,reports
+social,prochlorperazine,nausea and vomiting symptoms,2009Q1,prr,3,reports
+social,"prodrin 65 mg-20 mg-325 mg tablet non-opioid analgesic/antipyretic, non-salicylate",headaches nec,2013Q3,prr,3,reports
+social,progesterone,cardiac signs and symptoms nec,2009Q4,prr,3,reports
+social,progesterone,dyssomnias,2011Q4,prr,3,reports
+social,"promethazine hcl suppository, rectal",nausea and vomiting symptoms,2011Q3,prr,3,reports
+social,propafenone,gastrointestinal atonic and hypomotility disorders nec,2011Q1,prr,3,reports
+social,propranolol,anxiety symptoms,2017Q1,prr,3,reports
+social,propranolol,disturbances in initiating and maintaining sleep,2014Q4,prr,3,reports
+social,propranolol,physical examination procedures and organ system status,2009Q2,prr,3,reports
+social,propylthiouracil,"rashes, eruptions and exanthems nec",2014Q1,prr,3,reports
+social,qbrexza towelette,oral dryness and saliva altered,2019Q4,prr,3,reports
+social,questran 4 gram powder for susp in a packet,diarrhoea (excl infective),2010Q3,prr,3,reports
+social,questran light 4 gram,diarrhoea (excl infective),2014Q4,prr,3,reports
+social,quetiapine,apocrine and eccrine gland disorders,2008Q1,prr,3,reports
+social,quetiapine,disturbances in initiating and maintaining sleep,2008Q1,prr,3,reports
+social,quetiapine,dyssomnias,2007Q4,prr,3,reports
+social,quetiapine,physical examination procedures and organ system status,2008Q1,prr,3,reports
+social,rabeprazole,diarrhoea (excl infective),2011Q3,prr,3,reports
+social,raloxifene,apocrine and eccrine gland disorders,2010Q3,prr,3,reports
+social,raloxifene,joint related signs and symptoms,2012Q4,prr,3,reports
+social,rebif (with albumin) 22 mcg/0.5 ml subcutaneous syringe,headaches nec,2009Q2,prr,3,reports
+social,"reclast bottle, infusion",headaches nec,2009Q2,prr,3,reports
+social,"reclast bottle, infusion",joint related signs and symptoms,2010Q3,prr,3,reports
+social,remicade vial,alopecias,2011Q1,prr,3,reports
+social,remicade vial,asthenic conditions,2010Q4,prr,3,reports
+social,remicade vial,diarrhoea (excl infective),2014Q1,prr,3,reports
+social,remicade vial,joint related signs and symptoms,2014Q1,prr,3,reports
+social,remicade vial,nausea and vomiting symptoms,2009Q2,prr,3,reports
+social,"restasis dropperette, single use dropper",neurologic visual problems nec,2013Q1,prr,3,reports
+social,rifampin,asthenic conditions,2016Q1,prr,3,reports
+social,rifampin,headaches nec,2014Q1,prr,3,reports
+social,rifampin,nausea and vomiting symptoms,2013Q4,prr,3,reports
+social,rifaximin,asthenic conditions,2016Q2,prr,3,reports
+social,risperidone,physical examination procedures and organ system status,2008Q2,prr,3,reports
+social,rituxan vial,asthenic conditions,2011Q4,prr,3,reports
+social,rituxan vial,headaches nec,2013Q2,prr,3,reports
+social,rizatriptan,dyssomnias,2008Q4,prr,3,reports
+social,roflumilast,diarrhoea (excl infective),2016Q2,prr,3,reports
+social,roflumilast,nausea and vomiting symptoms,2015Q1,prr,3,reports
+social,ropinirole,nausea and vomiting symptoms,2011Q4,prr,3,reports
+social,rosiglitazone,physical examination procedures and organ system status,2010Q1,prr,3,reports
+social,rosuvastatin,asthenic conditions,2011Q3,prr,3,reports
+social,rosuvastatin,joint related signs and symptoms,2010Q3,prr,3,reports
+social,rosuvastatin,muscle pains,2009Q3,prr,3,reports
+social,ruxolitinib,physical examination procedures and organ system status,2019Q2,prr,3,reports
+social,"saphris tablet, sublingual",depressive disorders,2011Q3,prr,3,reports
+social,"saphris tablet, sublingual",dyssomnias,2013Q1,prr,3,reports
+social,saxenda pen injector,nausea and vomiting symptoms,2017Q1,prr,3,reports
+social,sertraline,anxiety symptoms,2007Q3,prr,3,reports
+social,sertraline,apocrine and eccrine gland disorders,2008Q1,prr,3,reports
+social,sertraline,depressive disorders,2007Q4,prr,3,reports
+social,sildenafil,anxiety symptoms,2015Q3,prr,3,reports
+social,sildenafil,headaches nec,2010Q4,prr,3,reports
+social,silodosin,cardiac signs and symptoms nec,2013Q3,prr,3,reports
+social,simvastatin,asthenic conditions,2008Q4,prr,3,reports
+social,simvastatin,gastrointestinal atonic and hypomotility disorders nec,2009Q3,prr,3,reports
+social,simvastatin,ischaemic coronary artery disorders,2011Q2,prr,3,reports
+social,simvastatin,joint related signs and symptoms,2008Q4,prr,3,reports
+social,simvastatin,muscle pains,2008Q3,prr,3,reports
+social,singulair granules in packet,anxiety symptoms,2009Q1,prr,3,reports
+social,singulair granules in packet,depressive disorders,2014Q3,prr,3,reports
+social,singulair granules in packet,headaches nec,2014Q1,prr,3,reports
+social,sitagliptin,headaches nec,2009Q2,prr,3,reports
+social,sitagliptin,joint related signs and symptoms,2017Q4,prr,3,reports
+social,sorafenib,diarrhoea (excl infective),2009Q1,prr,3,reports
+social,sorafenib,"rashes, eruptions and exanthems nec",2010Q1,prr,3,reports
+social,sotalol,asthenic conditions,2018Q2,prr,3,reports
+social,sotalol,cardiac signs and symptoms nec,2014Q3,prr,3,reports
+social,"spiriva capsule, with inhalation device",oral dryness and saliva altered,2015Q2,prr,3,reports
+social,spironolactone,alopecias,2012Q1,prr,3,reports
+social,spironolactone,cardiac signs and symptoms nec,2009Q1,prr,3,reports
+social,spironolactone,physical examination procedures and organ system status,2009Q1,prr,3,reports
+social,sucralfate,gastrointestinal atonic and hypomotility disorders nec,2013Q2,prr,3,reports
+social,sucralfate,oral dryness and saliva altered,2014Q2,prr,3,reports
+social,sulfamethoxazole,cardiac signs and symptoms nec,2009Q4,prr,3,reports
+social,sulfamethoxazole,nausea and vomiting symptoms,2009Q2,prr,3,reports
+social,sulfamethoxazole,"rashes, eruptions and exanthems nec",2009Q3,prr,3,reports
+social,"sulfamethoxazole-trimethoprim suspension, (final dose form)",asthenic conditions,2016Q4,prr,3,reports
+social,"sulfamethoxazole-trimethoprim suspension, (final dose form)",headaches nec,2009Q3,prr,3,reports
+social,"sulfamethoxazole-trimethoprim suspension, (final dose form)",nausea and vomiting symptoms,2011Q3,prr,3,reports
+social,sulfasalazine dr,headaches nec,2011Q4,prr,3,reports
+social,sumatriptan,headaches nec,2008Q2,prr,3,reports
+social,sunitinib,asthenic conditions,2011Q3,prr,3,reports
+social,sunitinib,diarrhoea (excl infective),2018Q1,prr,3,reports
+social,suprep,nausea and vomiting symptoms,2013Q1,prr,3,reports
+social,suvorexant,dyssomnias,2016Q3,prr,3,reports
+social,symbicort hfa aerosol with adapter,anxiety symptoms,2013Q1,prr,3,reports
+social,symbicort hfa aerosol with adapter,headaches nec,2008Q4,prr,3,reports
+social,tacrolimus,alopecias,2011Q1,prr,3,reports
+social,tacrolimus,headaches nec,2010Q1,prr,3,reports
+social,tadalafil,headaches nec,2009Q2,prr,3,reports
+social,tamoxifen,apocrine and eccrine gland disorders,2009Q1,prr,3,reports
+social,tamoxifen,asthenic conditions,2009Q3,prr,3,reports
+social,tamoxifen,joint related signs and symptoms,2008Q4,prr,3,reports
+social,tamoxifen,physical examination procedures and organ system status,2009Q1,prr,3,reports
+social,tamsulosin,cardiac signs and symptoms nec,2013Q2,prr,3,reports
+social,tamsulosin,disturbances in initiating and maintaining sleep,2016Q2,prr,3,reports
+social,tapentadol,apocrine and eccrine gland disorders,2011Q4,prr,3,reports
+social,tapentadol,cardiac signs and symptoms nec,2009Q3,prr,3,reports
+social,tapentadol,disturbances in initiating and maintaining sleep,2013Q4,prr,3,reports
+social,tapentadol,nausea and vomiting symptoms,2013Q2,prr,3,reports
+social,tarina fe,nausea and vomiting symptoms,2017Q4,prr,3,reports
+social,taxotere vial,asthenic conditions,2017Q1,prr,3,reports
+social,temazepam,anxiety symptoms,2011Q1,prr,3,reports
+social,temazepam,disturbances in initiating and maintaining sleep,2009Q2,prr,3,reports
+social,temazepam,headaches nec,2009Q1,prr,3,reports
+social,temozolomide,asthenic conditions,2011Q1,prr,3,reports
+social,temozolomide,gastrointestinal atonic and hypomotility disorders nec,2015Q1,prr,3,reports
+social,terazosin,cardiac signs and symptoms nec,2011Q3,prr,3,reports
+social,terbinafine,"rashes, eruptions and exanthems nec",2016Q2,prr,3,reports
+social,tetracycline,headaches nec,2015Q2,prr,3,reports
+social,ticagrelor,breathing abnormalities,2017Q4,prr,3,reports
+social,ticagrelor,ischaemic coronary artery disorders,2017Q4,prr,3,reports
+social,tizanidine,dyssomnias,2009Q1,prr,3,reports
+social,tizanidine,oral dryness and saliva altered,2008Q3,prr,3,reports
+social,"topamax capsule, sprinkle",alopecias,2008Q2,prr,3,reports
+social,"topamax capsule, sprinkle",headaches nec,2008Q1,prr,3,reports
+social,"topamax capsule, sprinkle",neurologic visual problems nec,2009Q3,prr,3,reports
+social,topiramate,alopecias,2009Q2,prr,3,reports
+social,topiramate,headaches nec,2009Q1,prr,3,reports
+social,topiramate,neurologic visual problems nec,2009Q1,prr,3,reports
+social,topiramate,suicidal and self-injurious behaviour,2016Q3,prr,3,reports
+social,tramadol,disturbances in initiating and maintaining sleep,2007Q4,prr,3,reports
+social,tramadol,dyssomnias,2009Q2,prr,3,reports
+social,tramadol,gastrointestinal atonic and hypomotility disorders nec,2007Q4,prr,3,reports
+social,tramadol,headaches nec,2008Q3,prr,3,reports
+social,tramadol,nausea and vomiting symptoms,2010Q2,prr,3,reports
+social,tranexamic acid,headaches nec,2012Q4,prr,3,reports
+social,"transderm-scop patch,transdermal 3 day",oral dryness and saliva altered,2010Q4,prr,3,reports
+social,tranylcypromine,disturbances in initiating and maintaining sleep,2019Q2,prr,3,reports
+social,trazodone,anxiety symptoms,2007Q4,prr,3,reports
+social,trazodone,disturbances in initiating and maintaining sleep,2008Q4,prr,3,reports
+social,trazodone,neurologic visual problems nec,2011Q2,prr,3,reports
+social,trazodone,oral dryness and saliva altered,2008Q4,prr,3,reports
+social,triazolam,anxiety symptoms,2011Q4,prr,3,reports
+social,triazolam,disturbances in initiating and maintaining sleep,2018Q2,prr,3,reports
+social,"trileptal suspension, (final dose form)",gastrointestinal atonic and hypomotility disorders nec,2013Q2,prr,3,reports
+social,"trileptal suspension, (final dose form)",nausea and vomiting symptoms,2010Q4,prr,3,reports
+social,tysabri vial,asthenic conditions,2010Q2,prr,3,reports
+social,valacyclovir,headaches nec,2011Q3,prr,3,reports
+social,valacyclovir,nausea and vomiting symptoms,2014Q1,prr,3,reports
+social,valproate,alopecias,2008Q3,prr,3,reports
+social,valproate,physical examination procedures and organ system status,2007Q4,prr,3,reports
+social,valproate,suicidal and self-injurious behaviour,2016Q4,prr,3,reports
+social,valsartan,asthenic conditions,2009Q3,prr,3,reports
+social,valsartan,cardiac signs and symptoms nec,2014Q1,prr,3,reports
+social,valsartan,headaches nec,2008Q2,prr,3,reports
+social,valsartan,joint related signs and symptoms,2008Q4,prr,3,reports
+social,valsartan,muscle pains,2009Q1,prr,3,reports
+social,vancomycin hcl vial,"rashes, eruptions and exanthems nec",2011Q3,prr,3,reports
+social,vardenafil,headaches nec,2008Q4,prr,3,reports
+social,varenicline,depressive disorders,2007Q4,prr,3,reports
+social,varenicline,gastrointestinal atonic and hypomotility disorders nec,2008Q1,prr,3,reports
+social,varenicline,nausea and vomiting symptoms,2007Q4,prr,3,reports
+social,venlafaxine,anxiety symptoms,2008Q2,prr,3,reports
+social,venlafaxine,apocrine and eccrine gland disorders,2007Q4,prr,3,reports
+social,venlafaxine,dermal and epidermal conditions nec,2009Q2,prr,3,reports
+social,venlafaxine,sexual function and fertility disorders nec,2012Q1,prr,3,reports
+social,venlafaxine,suicidal and self-injurious behaviour,2011Q2,prr,3,reports
+social,venofer vial,asthenic conditions,2016Q1,prr,3,reports
+social,venofer vial,headaches nec,2014Q2,prr,3,reports
+social,verapamil,gastrointestinal atonic and hypomotility disorders nec,2010Q1,prr,3,reports
+social,vidaza vial,gastrointestinal atonic and hypomotility disorders nec,2017Q1,prr,3,reports
+social,vienva,anxiety symptoms,2018Q2,prr,3,reports
+social,vilazodone,anxiety symptoms,2011Q4,prr,3,reports
+social,vilazodone,apocrine and eccrine gland disorders,2014Q1,prr,3,reports
+social,vilazodone,dermal and epidermal conditions nec,2012Q3,prr,3,reports
+social,vilazodone,diarrhoea (excl infective),2011Q3,prr,3,reports
+social,vilazodone,physical examination procedures and organ system status,2011Q4,prr,3,reports
+social,vilazodone,suicidal and self-injurious behaviour,2011Q4,prr,3,reports
+social,vitafol-ob dha,gastrointestinal atonic and hypomotility disorders nec,2013Q1,prr,3,reports
+social,"vivelle-dot patch, transdermal semiweekly",physical examination procedures and organ system status,2009Q2,prr,3,reports
+social,vortioxetine,gastrointestinal atonic and hypomotility disorders nec,2018Q1,prr,3,reports
+social,vortioxetine,physical examination procedures and organ system status,2019Q2,prr,3,reports
+social,warfarin,alopecias,2014Q1,prr,3,reports
+social,warfarin,asthenic conditions,2012Q4,prr,3,reports
+social,warfarin,diarrhoea (excl infective),2009Q1,prr,3,reports
+social,warfarin,neurologic visual problems nec,2012Q2,prr,3,reports
+social,welchol 625 mg tablet,gastrointestinal atonic and hypomotility disorders nec,2009Q4,prr,3,reports
+social,welchol 625 mg tablet,muscle pains,2009Q3,prr,3,reports
+social,xalatan drops,joint related signs and symptoms,2009Q2,prr,3,reports
+social,xarelto tablet antithrombin agents,asthenic conditions,2014Q1,prr,3,reports
+social,xarelto tablet antithrombin agents,joint related signs and symptoms,2014Q2,prr,3,reports
+social,"xulane patch, transdermal weekly",headaches nec,2014Q4,prr,3,reports
+social,yasmin 28,alopecias,2008Q1,prr,3,reports
+social,yasmin 28,depressive disorders,2009Q3,prr,3,reports
+social,yasmin 28,nausea and vomiting symptoms,2008Q4,prr,3,reports
+social,yasmin 28,physical examination procedures and organ system status,2008Q4,prr,3,reports
+social,ziprasidone,dyssomnias,2009Q1,prr,3,reports
+social,ziprasidone,physical examination procedures and organ system status,2008Q3,prr,3,reports
+social,ziprasidone,rate and rhythm disorders nec,2015Q1,prr,3,reports
+social,zithromax tablet,diarrhoea (excl infective),2015Q2,prr,3,reports
+social,zolmitriptan,dyssomnias,2009Q3,prr,3,reports
+social,zolmitriptan,headaches nec,2008Q4,prr,3,reports
+social,zolpidem,anxiety symptoms,2010Q3,prr,3,reports
+social,zolpidem,disturbances in initiating and maintaining sleep,2008Q3,prr,3,reports
+social,zolpidem,dyssomnias,2008Q4,prr,3,reports
+social,zyclara cream in packet topical immunomodulator - imidazoquinolinamines,headaches nec,2011Q3,prr,3,reports
