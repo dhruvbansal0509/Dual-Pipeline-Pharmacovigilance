@@ -1,0 +1,30 @@
+# Virtual environments & caches
+.DDA3/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Large raw datasets, databases & binary artifacts (not tracked in Git)
+Code/FAERSdata/
+Code/FAERSstage/
+Code/FAERSpanel/*.parquet
+Code/FAERSdet/*.parquet
+Code/FAERSml/**/*.parquet
+Code/FAERSoutput/*.parquet
+Code/FAERSoutput/*.html
+Code/FAERSresults/*.parquet
+Code/labels/*.parquet
+FAERSdb/*.duckdb
+Code/FAERSdb/*.duckdb
+*.parquet
+*.duckdb
+*.zip
+*.bak
+.done_*
+
+# Literature PDFs & scratch working files
+Papers/
+scratch/
+*.pptx
