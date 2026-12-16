@@ -1,0 +1,10 @@
+method,min_a,drug,pt,first_flag_quarter
+prr,3,x,nausea,2012Q3
+prr,5,x,nausea,2012Q4
+ic,3,x,nausea,2012Q3
+ic,5,x,nausea,2012Q4
+prr,3,x,vomiting,2012Q2
+prr,5,x,vomiting,2012Q4
+ic,3,x,vomiting,2012Q2
+ic,5,x,vomiting,2012Q4
+prr,3,z,tinnitus,2012Q3

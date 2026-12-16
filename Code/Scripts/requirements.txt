@@ -1,0 +1,8 @@
+duckdb>=1.2,<2
+pandas
+rapidfuzz
+requests
+beautifulsoup4
+lxml
+tqdm
+openpyxl

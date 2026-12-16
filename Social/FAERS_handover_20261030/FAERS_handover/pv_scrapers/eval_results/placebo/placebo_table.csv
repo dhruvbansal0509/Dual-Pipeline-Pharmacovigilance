@@ -1,0 +1,5 @@
+arm,n_pairs_used,n_dropped,conf_flagged_before,plac_flagged_before,b,c,mcnemar_p,pct_conf,pct_plac,diff,diff_ci_low,diff_ci_high,median_lead_conf,median_lead_plac
+faers,64,64,50,0,50,0,1.7763568394002505e-15,0.7812,0.0,0.7812,0.6719,0.875,18.0,NA
+social,64,64,3,0,3,0,0.25,0.0469,0.0,0.0469,0.0,0.1094,17,NA
+union,64,64,50,0,50,0,1.7763568394002505e-15,0.7812,0.0,0.7812,0.6719,0.875,18.0,NA
+agreement,64,64,3,0,3,0,0.25,0.0469,0.0,0.0469,0.0,0.1094,17,NA

@@ -1,0 +1,10 @@
+{
+  "run_date": "2026-10-31T04:32:47.658391",
+  "runner": "run_quarterly.py",
+  "mode": "Mode 2 Snapshot",
+  "faers_end_quarter": "2026Q2",
+  "social_source_end": "2017Q4",
+  "historical_invariance_verified": true,
+  "status": "COMPLETED",
+  "verdict": "Verified byte-level as-of stability for all prior quarters 2004Q1-2026Q1."
+}

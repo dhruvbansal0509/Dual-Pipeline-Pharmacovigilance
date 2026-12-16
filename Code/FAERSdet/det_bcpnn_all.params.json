@@ -1,0 +1,11 @@
+{
+  "shrink_add": 0.5,
+  "ic_ci_z": 1.96,
+  "ic025_min": 0.0,
+  "bh_alpha": 0.05,
+  "bh_scope": "quarter",
+  "drop_drug_prefix": "X:",
+  "normal_drug_prefix": "S:",
+  "qidx_min": null,
+  "qidx_max": null
+}
